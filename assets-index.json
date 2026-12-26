@@ -1,0 +1,75 @@
+[
+  {
+    "name": "发条邮车",
+    "slug": "mail-van-chestnut",
+    "category": "载具 / 玩具风",
+    "tags": [
+      "载具",
+      "玩具风",
+      "橡果邮路",
+      "邮政",
+      "AcornPost"
+    ],
+    "subtitle": "Chestnut · No. 7",
+    "origin": "AcornPost · 橡果邮路",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "src/motions.js",
+    "glbFile": "model.glb",
+    "factory": "createVan",
+    "defaultAction": "Drive",
+    "animations": [
+      {
+        "name": "Idle",
+        "label": "怠速待机",
+        "duration": 2.4
+      },
+      {
+        "name": "Drive",
+        "label": "巡航直行",
+        "duration": 0.8
+      },
+      {
+        "name": "TurnLeft",
+        "label": "左转行驶",
+        "duration": 0.8
+      },
+      {
+        "name": "TurnRight",
+        "label": "右转行驶",
+        "duration": 0.8
+      },
+      {
+        "name": "Brake",
+        "label": "刹车点头",
+        "duration": 1
+      },
+      {
+        "name": "WindUp",
+        "label": "蓄力上发条",
+        "duration": 2
+      }
+    ],
+    "camera": [
+      0.82,
+      0.31
+    ],
+    "actionViews": {
+      "WindUp": [
+        2.63
+      ],
+      "Brake": [
+        2.35
+      ]
+    },
+    "srcUrl": "assets/mail-van-chestnut/src/model.js",
+    "glbUrl": "assets/mail-van-chestnut/model.glb",
+    "motionsUrl": "assets/mail-van-chestnut/src/motions.js",
+    "previewUrl": "assets/mail-van-chestnut/preview.png",
+    "glbBytes": 3672036,
+    "stats": {
+      "triangles": 42972,
+      "meshes": 19
+    }
+  }
+]

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>模型图库</title>
+  <link rel="stylesheet" href="./gallery/style.css">
+  <link rel="stylesheet" href="./gallery/glass.css">
+  <link rel="icon" href="./gallery/bloom.svg">
+  <script type="importmap">
+    {"imports":{"three":"./shared/three/build/three.module.js","three/addons/":"./shared/three/examples/jsm/"}}
+  </script>
+</head>
+<body>
+  <aside>
+    <div class="brand"><img src="./gallery/bloom.svg" width="34" height="34" alt="">模型图库</div>
+    <h3>资料库</h3>
+    <nav id="library" aria-label="资料库"></nav>
+    <h3>我的相册</h3>
+    <nav id="albums" aria-label="我的相册"></nav>
+    <div class="foot"><a href="./docs/guide.md" target="_blank" id="guide"><i data-icon="book"></i>建模指南</a>
+      <button id="settingsBtn" popovertarget="settings"><i data-icon="gear"></i>设置</button>
+    </div>
+  </aside>
+  <button id="scrim" aria-label="收起侧栏"></button>
+  <main>
+    <header>
+      <button id="sidebar" title="切换侧栏"><i data-icon="sidebar"></i></button>
+      <button id="gridBtn" title="返回图库"><i data-icon="back"></i></button>
+      <strong id="title"></strong><span id="count"></span>
+      <div id="modes" hidden class="segment">
+          <button id="src" aria-label="Three.js 源码"><i data-icon="code"></i></button>
+          <button id="glb" aria-label="GLB 模型"><i data-icon="cube"></i></button>
+        </div>
+      <div class="spacer"></div>
+      <label class="search"><i data-icon="search"></i><input type="search" id="query" placeholder="搜索模型" aria-label="搜索模型"></label>
+      <button id="inspector" title="收起详情栏" aria-expanded="true"><i data-icon="sidebar"></i></button>
+    </header>
+    <section id="grid" hidden></section>
+    <section id="detail" hidden>
+      <div class="stage">
+        <div class="viewport"><canvas aria-label="模型预览，可拖动旋转或滚轮缩放"></canvas></div>
+        <button id="info" aria-controls="insights" aria-expanded="false" class="glass" title="模型详情"><i data-icon="info"></i></button>
+        <section id="chart" hidden>
+          <select id="track" aria-label="动作轨道"></select>
+          <svg viewBox="0 0 260 80" preserveAspectRatio="none"></svg>
+          <div id="legend"></div>
+        </section>
+        <button class="glass" id="reset" title="恢复视角"><i data-icon="reset"></i></button>
+        <div id="status" role="status"></div>
+        <div class="transport glass" hidden>
+          <button id="play" title="暂停"></button>
+          <span id="time"></span><input type="range" id="seek" min="0" max="1000" aria-label="播放进度">
+          <span id="duration"></span><div class="separator"></div>
+          <select id="speed" aria-label="播放速度"><option>0.25×</option><option>0.5×</option><option selected>1×</option><option>1.5×</option><option>2×</option></select>
+        </div>
+      </div>
+      <article>
+        <div class="name"><h1></h1><button id="favorite" title="收藏"><i data-icon="heart"></i></button></div>
+        <div id="subtitle"></div>
+        <div id="tags"></div>
+        <section id="motion">
+          <h2>动作<span id="total"></span></h2>
+          <div id="tracks"></div>
+        </section>
+        <section>
+          <h2>素材文件</h2>
+          <div id="files"></div>
+        </section>
+        <dl></dl>
+      </article>
+      <section id="insights" hidden aria-label="模型详情">
+        <div class="settingHead"><b>模型详情</b><button id="hideInfo" title="收起模型详情"><i data-icon="back"></i></button></div>
+        <div id="stats"></div>
+      </section>
+    </section>
+    <div id="empty" hidden role="status"></div>
+  </main>
+  <section id="settings" popover>
+    <div class="settingHead"><b>预览设置</b><button id="defaults">恢复默认</button></div>
+    <h3>外观与画布</h3>
+    <div class="prefs">
+      <label>外观<select id="theme"><option value="system">跟随系统</option><option value="light">浅色</option><option selected value="dark">深色</option></select></label>
+      <label>比例<select id="ratio"><option value="0">自适应</option><option value="1">1 : 1</option><option value="1.333333">4 : 3</option><option value="1.777778">16 : 9</option><option value=".5625">9 : 16</option></select></label>
+      <label>背景<select id="background"><option value="studio">柔光</option><option value="alpha">透明</option><option value="white">纯白</option><option value="dark">深色</option><option value="color">自定义</option></select></label>
+      <label>底色<input type="color" id="color" value="#e5eaf5"></label>
+      <label>曝光<input type="range" id="exposure" min=".25" max="1.8" step=".01" value=".94"></label>
+      <label>地面阴影<input type="checkbox" id="shadow" checked></label>
+    </div>
+    <h3>模型与动作</h3>
+    <div class="prefs">
+      <label>自动旋转<input type="checkbox" id="rotate"></label>
+      <label>参考网格<input type="checkbox" id="floorGrid"></label>
+      <label>坐标轴<input type="checkbox" id="axes"></label>
+      <label>线框<input type="checkbox" id="wire"></label>
+      <label>骨骼<small id="boneNote"></small><input type="checkbox" id="bones"></label>
+      <label>动作曲线<small id="curveNote"></small><input type="checkbox" id="curves"></label>
+    </div>
+    <button id="done" popovertarget="settings" popovertargetaction="hide">完成</button>
+  </section>
+  <dialog>
+    <div class="dialogHead"><button id="back"><i data-icon="back"></i>返回</button><b></b><a download title="下载文件"><i data-icon="download"></i></a></div>
+    <pre></pre>
+
+  </dialog>
+  <script type="module" src="./gallery/app.js"></script>
+</body>
+</html>

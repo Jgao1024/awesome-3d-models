@@ -1,0 +1,22 @@
+<!doctype html><meta charset="utf-8"><base href="../"><title>Preview</title>
+<script type="importmap">{"imports":{"three":"./shared/three/build/three.module.js","three/addons/":"./shared/three/examples/jsm/"}}</script>
+<style>body{margin:0;background:radial-gradient(ellipse at 50% 45%,#fff 18%,#e8edf8 96%)}canvas{display:block;width:100vw;height:100vh}</style>
+<canvas></canvas>
+<script type="module">
+import {viewer,readModel} from './gallery/viewer.js';
+const p=new URLSearchParams(location.search);
+const slug=p.get('slug')||'mail-van-chestnut';
+const asset=await (await fetch('./assets/'+slug+'/meta.json')).json();
+asset.glbUrl='./assets/'+slug+'/'+asset.glbFile;
+const canvas=document.querySelector('canvas');
+const view=viewer(canvas);
+const model=await readModel(asset,p.get('mode')||(asset.sourceEntry?'src':'glb'));
+view.show(model,asset);
+view.select(Math.max(0,model.clips.findIndex(c=>c.name===asset.defaultAction)));
+window.draw=(angle,time=0)=>{view.reset(angle);view.render(time)};
+requestAnimationFrame(()=>requestAnimationFrame(()=>{
+  draw(undefined,.13);
+  window.__shotDataUrl=canvas.toDataURL('image/png');
+  document.title='SHOT_READY';
+}));
+</script>
