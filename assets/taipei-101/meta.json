@@ -1,0 +1,31 @@
+{
+  "name": "台北101",
+  "slug": "taipei-101",
+  "category": "建筑 / 现代地标",
+  "tags": [
+    "建筑城市",
+    "建筑",
+    "高楼",
+    "台北",
+    "幕墙",
+    "现代建筑",
+    "地标",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "TAIPEI 101",
+  "origin": "中国台湾 · 台北信义｜公开建筑资料原创建模",
+  "sourceUrl": "https://www.taipei-101.com.tw/en/concept",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.38,
+    0.12
+  ],
+  "actionViews": {}
+}

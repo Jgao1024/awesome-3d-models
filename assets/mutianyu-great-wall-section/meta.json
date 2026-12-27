@@ -1,0 +1,31 @@
+{
+  "name": "慕田峪长城 · 山脊城墙与敌楼",
+  "slug": "mutianyu-great-wall-section",
+  "category": "建筑 / 中国古建",
+  "tags": [
+    "建筑城市",
+    "建筑",
+    "长城",
+    "明代",
+    "北京",
+    "山脊",
+    "古建筑",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Great Wall at Mutianyu · representative section",
+  "origin": "中国 · 北京怀柔｜代表性山脊段原创建模",
+  "sourceUrl": "https://english.beijing.gov.cn/travellinginbeijing/attractions/202603/t20260325_4566115.html",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.36,
+    0.27
+  ],
+  "actionViews": {}
+}

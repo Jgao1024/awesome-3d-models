@@ -1278,6 +1278,88 @@
     }
   },
   {
+    "name": "旧金山金门大桥",
+    "slug": "golden-gate-bridge",
+    "category": "建筑 / 桥梁",
+    "tags": [
+      "建筑城市",
+      "建筑",
+      "桥梁",
+      "悬索桥",
+      "旧金山",
+      "美国",
+      "地标",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Golden Gate Bridge · suspension span",
+    "origin": "美国 · 旧金山｜桥梁外观原创建模",
+    "sourceUrl": "https://www.goldengate.org/bridge/history-research/statistics-data/design-construction-stats/",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.48,
+      0.22
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/golden-gate-bridge/src/model.js",
+    "glbUrl": "assets/golden-gate-bridge/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/golden-gate-bridge/preview.png",
+    "glbBytes": 159948,
+    "stats": {
+      "triangles": 46744,
+      "meshes": 6,
+      "skins": 0
+    }
+  },
+  {
+    "name": "吉萨胡夫金字塔",
+    "slug": "great-pyramid-of-giza",
+    "category": "建筑 / 世界历史建筑",
+    "tags": [
+      "建筑城市",
+      "建筑",
+      "埃及",
+      "考古",
+      "金字塔",
+      "历史建筑",
+      "吉萨",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "The Great Pyramid of Giza · present exterior",
+    "origin": "埃及 · 吉萨｜公开古迹现况原创建模",
+    "sourceUrl": "https://egymonuments.gov.eg/monuments/the-great-pyramid/",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.65,
+      0.26
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/great-pyramid-of-giza/src/model.js",
+    "glbUrl": "assets/great-pyramid-of-giza/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/great-pyramid-of-giza/preview.png",
+    "glbBytes": 1432784,
+    "stats": {
+      "triangles": 199800,
+      "meshes": 4,
+      "skins": 0
+    }
+  },
+  {
     "name": "GT 赛车",
     "slug": "gt-race-car",
     "category": "汽车赛车",
@@ -1948,6 +2030,47 @@
     "stats": {
       "triangles": 127273,
       "meshes": 74,
+      "skins": 0
+    }
+  },
+  {
+    "name": "慕田峪长城 · 山脊城墙与敌楼",
+    "slug": "mutianyu-great-wall-section",
+    "category": "建筑 / 中国古建",
+    "tags": [
+      "建筑城市",
+      "建筑",
+      "长城",
+      "明代",
+      "北京",
+      "山脊",
+      "古建筑",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Great Wall at Mutianyu · representative section",
+    "origin": "中国 · 北京怀柔｜代表性山脊段原创建模",
+    "sourceUrl": "https://english.beijing.gov.cn/travellinginbeijing/attractions/202603/t20260325_4566115.html",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.36,
+      0.27
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/mutianyu-great-wall-section/src/model.js",
+    "glbUrl": "assets/mutianyu-great-wall-section/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/mutianyu-great-wall-section/preview.png",
+    "glbBytes": 1549784,
+    "stats": {
+      "triangles": 189020,
+      "meshes": 6,
       "skins": 0
     }
   },
@@ -2806,6 +2929,47 @@
     "stats": {
       "triangles": 88652,
       "meshes": 23,
+      "skins": 0
+    }
+  },
+  {
+    "name": "台北101",
+    "slug": "taipei-101",
+    "category": "建筑 / 现代地标",
+    "tags": [
+      "建筑城市",
+      "建筑",
+      "高楼",
+      "台北",
+      "幕墙",
+      "现代建筑",
+      "地标",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "TAIPEI 101",
+    "origin": "中国台湾 · 台北信义｜公开建筑资料原创建模",
+    "sourceUrl": "https://www.taipei-101.com.tw/en/concept",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.38,
+      0.12
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/taipei-101/src/model.js",
+    "glbUrl": "assets/taipei-101/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/taipei-101/preview.png",
+    "glbBytes": 623804,
+    "stats": {
+      "triangles": 152212,
+      "meshes": 7,
       "skins": 0
     }
   },

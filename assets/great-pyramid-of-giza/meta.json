@@ -1,0 +1,31 @@
+{
+  "name": "吉萨胡夫金字塔",
+  "slug": "great-pyramid-of-giza",
+  "category": "建筑 / 世界历史建筑",
+  "tags": [
+    "建筑城市",
+    "建筑",
+    "埃及",
+    "考古",
+    "金字塔",
+    "历史建筑",
+    "吉萨",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "The Great Pyramid of Giza · present exterior",
+  "origin": "埃及 · 吉萨｜公开古迹现况原创建模",
+  "sourceUrl": "https://egymonuments.gov.eg/monuments/the-great-pyramid/",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.65,
+    0.26
+  ],
+  "actionViews": {}
+}

@@ -1,0 +1,31 @@
+{
+  "name": "旧金山金门大桥",
+  "slug": "golden-gate-bridge",
+  "category": "建筑 / 桥梁",
+  "tags": [
+    "建筑城市",
+    "建筑",
+    "桥梁",
+    "悬索桥",
+    "旧金山",
+    "美国",
+    "地标",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Golden Gate Bridge · suspension span",
+  "origin": "美国 · 旧金山｜桥梁外观原创建模",
+  "sourceUrl": "https://www.goldengate.org/bridge/history-research/statistics-data/design-construction-stats/",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.48,
+    0.22
+  ],
+  "actionViews": {}
+}
