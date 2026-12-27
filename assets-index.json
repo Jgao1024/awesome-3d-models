@@ -1503,6 +1503,54 @@
     }
   },
   {
+    "name": "蘑菇云 · 灰烬之冠",
+    "slug": "mushroom-cloud",
+    "category": "自然特效",
+    "tags": [
+      "自然特效",
+      "云雾",
+      "程序化建模",
+      "动态模型",
+      "烟雾",
+      "蘑菇云"
+    ],
+    "subtitle": "Ash Crown · A cinematic cloud study",
+    "origin": "原创 · 虚构云雾艺术习作",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "src/motions.js",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "Billow",
+    "animations": [
+      {
+        "name": "Billow",
+        "label": "云冠翻卷（循环）",
+        "duration": 8
+      },
+      {
+        "name": "Unfurl",
+        "label": "烟柱舒展",
+        "duration": 7
+      }
+    ],
+    "camera": [
+      0.44,
+      0.16
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/mushroom-cloud/src/model.js",
+    "glbUrl": "assets/mushroom-cloud/model.glb",
+    "motionsUrl": "assets/mushroom-cloud/src/motions.js",
+    "previewUrl": "assets/mushroom-cloud/preview.png",
+    "glbBytes": 3178308,
+    "stats": {
+      "triangles": 87667,
+      "meshes": 76,
+      "skins": 0
+    }
+  },
+  {
     "name": "上海东方明珠广播电视塔",
     "slug": "oriental-pearl-tower",
     "category": "建筑 / 中国地标",
