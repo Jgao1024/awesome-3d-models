@@ -588,6 +588,44 @@
     }
   },
   {
+    "name": "宽吻海豚",
+    "slug": "bottlenose-dolphin",
+    "category": "动物 / 海洋生物",
+    "tags": [
+      "动物生物",
+      "写实动物",
+      "动物",
+      "自然",
+      "原创建模",
+      "静态模型",
+      "宽吻海豚"
+    ],
+    "subtitle": "Common Bottlenose Dolphin · Tursiops truncatus",
+    "origin": "物种外观原创模型",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.02,
+      0.14
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/bottlenose-dolphin/src/model.js",
+    "glbUrl": "assets/bottlenose-dolphin/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/bottlenose-dolphin/preview.png",
+    "glbBytes": 759004,
+    "stats": {
+      "triangles": 31894,
+      "meshes": 14,
+      "skins": 0
+    }
+  },
+  {
     "name": "巨石 01",
     "slug": "boulder-01",
     "category": "树木山石",
@@ -707,6 +745,43 @@
     "stats": {
       "triangles": 106296,
       "meshes": 30,
+      "skins": 0
+    }
+  },
+  {
+    "name": "焦糖浣熊咖啡师",
+    "slug": "caramel-raccoon-barista",
+    "category": "玩具 / 原创手办",
+    "tags": [
+      "玩具风",
+      "角色",
+      "原创手办",
+      "原创建模",
+      "静态模型",
+      "焦糖浣熊咖啡师"
+    ],
+    "subtitle": "Caramel Raccoon Barista · Original collectible",
+    "origin": "原创设计",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.32,
+      0.15
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/caramel-raccoon-barista/src/model.js",
+    "glbUrl": "assets/caramel-raccoon-barista/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/caramel-raccoon-barista/preview.png",
+    "glbBytes": 2288672,
+    "stats": {
+      "triangles": 96596,
+      "meshes": 16,
       "skins": 0
     }
   },
@@ -1278,6 +1353,82 @@
     }
   },
   {
+    "name": "大熊猫（坐姿）",
+    "slug": "giant-panda-realistic",
+    "category": "动物 / 野生动物",
+    "tags": [
+      "动物生物",
+      "写实动物",
+      "动物",
+      "自然",
+      "原创建模",
+      "静态模型",
+      "大熊猫（坐姿）"
+    ],
+    "subtitle": "Giant Panda · Ailuropoda melanoleuca",
+    "origin": "物种外观原创模型",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.34,
+      0.12
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/giant-panda-realistic/src/model.js",
+    "glbUrl": "assets/giant-panda-realistic/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/giant-panda-realistic/preview.png",
+    "glbBytes": 2967808,
+    "stats": {
+      "triangles": 124630,
+      "meshes": 13,
+      "skins": 0
+    }
+  },
+  {
+    "name": "长颈鹿",
+    "slug": "giraffe-realistic",
+    "category": "动物 / 野生动物",
+    "tags": [
+      "动物生物",
+      "写实动物",
+      "动物",
+      "自然",
+      "原创建模",
+      "静态模型",
+      "长颈鹿"
+    ],
+    "subtitle": "Giraffe · Giraffa",
+    "origin": "物种外观原创模型",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.41,
+      0.12
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/giraffe-realistic/src/model.js",
+    "glbUrl": "assets/giraffe-realistic/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/giraffe-realistic/preview.png",
+    "glbBytes": 1894996,
+    "stats": {
+      "triangles": 80743,
+      "meshes": 15,
+      "skins": 0
+    }
+  },
+  {
     "name": "旧金山金门大桥",
     "slug": "golden-gate-bridge",
     "category": "建筑 / 桥梁",
@@ -1356,6 +1507,44 @@
     "stats": {
       "triangles": 199800,
       "meshes": 4,
+      "skins": 0
+    }
+  },
+  {
+    "name": "绿海龟",
+    "slug": "green-sea-turtle",
+    "category": "动物 / 海洋生物",
+    "tags": [
+      "动物生物",
+      "写实动物",
+      "动物",
+      "自然",
+      "原创建模",
+      "静态模型",
+      "绿海龟"
+    ],
+    "subtitle": "Green sea turtle · Chelonia mydas",
+    "origin": "物种外观原创模型",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.39,
+      0.6
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/green-sea-turtle/src/model.js",
+    "glbUrl": "assets/green-sea-turtle/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/green-sea-turtle/preview.png",
+    "glbBytes": 2322484,
+    "stats": {
+      "triangles": 95476,
+      "meshes": 16,
       "skins": 0
     }
   },
