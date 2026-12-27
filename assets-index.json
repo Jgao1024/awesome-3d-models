@@ -1897,6 +1897,46 @@
     }
   },
   {
+    "name": "罗马斗兽场（现存遗址）",
+    "slug": "roman-colosseum",
+    "category": "建筑 / 世界地标",
+    "tags": [
+      "建筑城市",
+      "建筑",
+      "罗马",
+      "意大利",
+      "古罗马",
+      "世界地标",
+      "圆形竞技场",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Flavian Amphitheatre · Colosseum, Rome",
+    "origin": "意大利 · 罗马",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.23,
+      0.16
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/roman-colosseum/src/model.js",
+    "glbUrl": "assets/roman-colosseum/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/roman-colosseum/preview.png",
+    "glbBytes": 2105112,
+    "stats": {
+      "triangles": 237317,
+      "meshes": 43,
+      "skins": 0
+    }
+  },
+  {
     "name": "半写实动漫少女",
     "slug": "semi-realistic-anime-girl",
     "category": "二次元人物",
