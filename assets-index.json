@@ -938,6 +938,47 @@
     }
   },
   {
+    "name": "重庆洪崖洞（江岸吊脚楼群）",
+    "slug": "chongqing-hongyadong",
+    "category": "建筑 / 中国地标",
+    "tags": [
+      "建筑城市",
+      "建筑",
+      "重庆",
+      "洪崖洞",
+      "巴渝",
+      "中国地标",
+      "夜景",
+      "吊脚楼",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Hongyadong · Chongqing, Jialing River",
+    "origin": "中国 · 重庆渝中",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.32,
+      0.13
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/chongqing-hongyadong/src/model.js",
+    "glbUrl": "assets/chongqing-hongyadong/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/chongqing-hongyadong/preview.png",
+    "glbBytes": 2691616,
+    "stats": {
+      "triangles": 470073,
+      "meshes": 85,
+      "skins": 0
+    }
+  },
+  {
     "name": "混凝土路障",
     "slug": "concrete-road-barrier",
     "category": "树木山石",
