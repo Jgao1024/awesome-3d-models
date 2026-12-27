@@ -1,0 +1,33 @@
+{
+  "name": "巴黎圣母院",
+  "slug": "notre-dame-de-paris",
+  "category": "建筑 / 欧洲地标",
+  "tags": [
+    "建筑城市",
+    "建筑",
+    "欧洲",
+    "法国",
+    "巴黎",
+    "巴黎圣母院",
+    "哥特式",
+    "教堂",
+    "地标",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Notre-Dame de Paris · complete historical exterior",
+  "origin": "法国 · 巴黎西岱岛｜历史完整外观艺术重建",
+  "sourceUrl": "https://www.notredamedeparis.fr/en/understand/architecture/plans/",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.45,
+    0.22
+  ],
+  "actionViews": {}
+}
