@@ -1025,6 +1025,49 @@
     }
   },
   {
+    "name": "埃菲尔铁塔",
+    "slug": "eiffel-tower",
+    "category": "建筑 / 欧洲地标",
+    "tags": [
+      "建筑城市",
+      "建筑",
+      "原创建模",
+      "静态模型",
+      "法国",
+      "巴黎",
+      "埃菲尔铁塔",
+      "Eiffel Tower",
+      "地标",
+      "铁艺",
+      "工业建筑"
+    ],
+    "subtitle": "Tour Eiffel · Paris, 2017",
+    "origin": "法国 · 巴黎战神广场",
+    "credit": "原创程序化建模；2017 年日间外观研究，细部为近似重建",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.2,
+      0.045
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/eiffel-tower/src/model.js",
+    "glbUrl": "assets/eiffel-tower/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/eiffel-tower/preview.png",
+    "glbBytes": 4482436,
+    "stats": {
+      "triangles": 284894,
+      "meshes": 100,
+      "skins": 0
+    }
+  },
+  {
     "name": "伊丽莎白塔 · 大本钟",
     "slug": "elizabeth-tower",
     "category": "建筑 / 哥特复兴式",
