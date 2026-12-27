@@ -1871,6 +1871,48 @@
     }
   },
   {
+    "name": "北京天安门城楼",
+    "slug": "tiananmen",
+    "category": "建筑 / 中国古建",
+    "tags": [
+      "建筑城市",
+      "建筑",
+      "地标",
+      "中国古建",
+      "古建筑",
+      "北京",
+      "天安门",
+      "北京中轴线",
+      "中国",
+      "静态模型",
+      "原创建模"
+    ],
+    "subtitle": "Tiananmen Gate · Beijing",
+    "origin": "中国 · 北京",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.22,
+      0.13
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/tiananmen/src/model.js",
+    "glbUrl": "assets/tiananmen/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/tiananmen/preview.png",
+    "glbBytes": 7412184,
+    "stats": {
+      "triangles": 170801,
+      "meshes": 14,
+      "skins": 0
+    }
+  },
+  {
     "name": "复古大奖赛赛车",
     "slug": "vintage-grand-prix-race-car",
     "category": "汽车赛车",
