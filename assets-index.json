@@ -1900,6 +1900,46 @@
     }
   },
   {
+    "name": "上海迪士尼奇幻童话城堡",
+    "slug": "shanghai-enchanted-storybook-castle",
+    "category": "建筑 / 中国地标",
+    "tags": [
+      "建筑城市",
+      "建筑",
+      "上海",
+      "主题乐园",
+      "城堡",
+      "奇幻童话城堡",
+      "中国地标",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Enchanted Storybook Castle · Shanghai Disneyland",
+    "origin": "中国 · 上海浦东",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.23,
+      0.075
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/shanghai-enchanted-storybook-castle/src/model.js",
+    "glbUrl": "assets/shanghai-enchanted-storybook-castle/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/shanghai-enchanted-storybook-castle/preview.png",
+    "glbBytes": 2739592,
+    "stats": {
+      "triangles": 317442,
+      "meshes": 232,
+      "skins": 0
+    }
+  },
+  {
     "name": "上海中心大厦",
     "slug": "shanghai-tower",
     "category": "建筑城市",
