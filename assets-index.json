@@ -1,5 +1,988 @@
 [
   {
+    "name": "90年代蓝玻璃写字楼",
+    "slug": "1990s-blue-glass-office-block",
+    "category": "建筑城市",
+    "tags": [
+      "建筑城市",
+      "建筑",
+      "城市",
+      "现代",
+      "办公",
+      "玻璃幕墙",
+      "静态模型",
+      "polyfork.dev"
+    ],
+    "subtitle": "1990s Blue-Glass Office Block",
+    "origin": "polyfork.dev",
+    "credit": "Polyfork",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://polyfork.dev/asset/1990s-blue-glass-office-e2cd57",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.82,
+      0.35
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/1990s-blue-glass-office-block/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/1990s-blue-glass-office-block/preview.png",
+    "glbBytes": 461544,
+    "stats": {
+      "triangles": 4094,
+      "meshes": 3,
+      "skins": 0
+    }
+  },
+  {
+    "name": "土坯街区住宅",
+    "slug": "adobe-barrio-house",
+    "category": "建筑城市",
+    "tags": [
+      "建筑城市",
+      "建筑",
+      "住宅",
+      "街区",
+      "静态模型",
+      "polyfork.dev"
+    ],
+    "subtitle": "Adobe Barrio House",
+    "origin": "polyfork.dev",
+    "credit": "Polyfork",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://polyfork.dev/asset/adobe-barrio-house-73d549",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.82,
+      0.35
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/adobe-barrio-house/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/adobe-barrio-house/preview.png",
+    "glbBytes": 416456,
+    "stats": {
+      "triangles": 3630,
+      "meshes": 3,
+      "skins": 0
+    }
+  },
+  {
+    "name": "深肤色动漫少年",
+    "slug": "anime-boy-with-dark-skin",
+    "category": "二次元人物",
+    "tags": [
+      "二次元人物",
+      "角色",
+      "二次元",
+      "动漫",
+      "男性",
+      "展示动画",
+      "mint.gg"
+    ],
+    "subtitle": "Anime Boy with Dark Skin",
+    "origin": "mint.gg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://mint.gg/free-3d-models/anime-boy-with-dark-skin",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "Turntable",
+    "animations": [
+      {
+        "name": "Turntable",
+        "label": "展示旋转（自动生成）",
+        "duration": 8
+      }
+    ],
+    "camera": [
+      0.82,
+      0.2
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/anime-boy-with-dark-skin/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/anime-boy-with-dark-skin/preview.png",
+    "glbBytes": 1344856,
+    "stats": {
+      "triangles": 19958,
+      "meshes": 1,
+      "skins": 0
+    }
+  },
+  {
+    "name": "便装动漫少女",
+    "slug": "anime-girl-in-casual-clothes",
+    "category": "二次元人物",
+    "tags": [
+      "二次元人物",
+      "角色",
+      "二次元",
+      "动漫",
+      "女性",
+      "展示动画",
+      "mint.gg"
+    ],
+    "subtitle": "Anime Girl in Casual Clothes",
+    "origin": "mint.gg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://mint.gg/free-3d-models/anime-girl-in-casual-clothes",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "Turntable",
+    "animations": [
+      {
+        "name": "Turntable",
+        "label": "展示旋转（自动生成）",
+        "duration": 8
+      }
+    ],
+    "camera": [
+      0.82,
+      0.2
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/anime-girl-in-casual-clothes/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/anime-girl-in-casual-clothes/preview.png",
+    "glbBytes": 1700124,
+    "stats": {
+      "triangles": 18852,
+      "meshes": 1,
+      "skins": 0
+    }
+  },
+  {
+    "name": "动漫忍者少年",
+    "slug": "anime-ninja-boy",
+    "category": "二次元人物",
+    "tags": [
+      "二次元人物",
+      "角色",
+      "二次元",
+      "动漫",
+      "男性",
+      "忍者",
+      "展示动画",
+      "mint.gg"
+    ],
+    "subtitle": "Anime Ninja Boy",
+    "origin": "mint.gg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://mint.gg/free-3d-models/anime-ninja-boy",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "Turntable",
+    "animations": [
+      {
+        "name": "Turntable",
+        "label": "展示旋转（自动生成）",
+        "duration": 8
+      }
+    ],
+    "camera": [
+      0.82,
+      0.2
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/anime-ninja-boy/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/anime-ninja-boy/preview.png",
+    "glbBytes": 1571660,
+    "stats": {
+      "triangles": 19002,
+      "meshes": 1,
+      "skins": 0
+    }
+  },
+  {
+    "name": "动漫海盗",
+    "slug": "anime-pirate-character",
+    "category": "二次元人物",
+    "tags": [
+      "二次元人物",
+      "角色",
+      "二次元",
+      "动漫",
+      "海盗",
+      "展示动画",
+      "mint.gg"
+    ],
+    "subtitle": "Anime Pirate Character",
+    "origin": "mint.gg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://mint.gg/free-3d-models/anime-pirate-character",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "Turntable",
+    "animations": [
+      {
+        "name": "Turntable",
+        "label": "展示旋转（自动生成）",
+        "duration": 8
+      }
+    ],
+    "camera": [
+      0.82,
+      0.2
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/anime-pirate-character/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/anime-pirate-character/preview.png",
+    "glbBytes": 1561444,
+    "stats": {
+      "triangles": 19342,
+      "meshes": 1,
+      "skins": 0
+    }
+  },
+  {
+    "name": "公寓楼",
+    "slug": "apartment-block",
+    "category": "建筑城市",
+    "tags": [
+      "建筑城市",
+      "建筑",
+      "住宅",
+      "公寓",
+      "静态模型",
+      "polyfork.dev"
+    ],
+    "subtitle": "Apartment Block",
+    "origin": "polyfork.dev",
+    "credit": "Polyfork",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://polyfork.dev/asset/apartment-block-6445af",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.82,
+      0.35
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/apartment-block/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/apartment-block/preview.png",
+    "glbBytes": 324580,
+    "stats": {
+      "triangles": 2836,
+      "meshes": 1,
+      "skins": 0
+    }
+  },
+  {
+    "name": "公寓塔楼",
+    "slug": "apartment-tower",
+    "category": "建筑城市",
+    "tags": [
+      "建筑城市",
+      "建筑",
+      "住宅",
+      "公寓",
+      "高层",
+      "静态模型",
+      "polyfork.dev"
+    ],
+    "subtitle": "Apartment Tower",
+    "origin": "polyfork.dev",
+    "credit": "Polyfork",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://polyfork.dev/asset/apartment-tower-ceadb5",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.82,
+      0.35
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/apartment-tower/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/apartment-tower/preview.png",
+    "glbBytes": 240520,
+    "stats": {
+      "triangles": 2104,
+      "meshes": 2,
+      "skins": 0
+    }
+  },
+  {
+    "name": "装饰艺术转角公寓",
+    "slug": "art-deco-corner-apartment-building",
+    "category": "建筑城市",
+    "tags": [
+      "建筑城市",
+      "建筑",
+      "公寓",
+      "装饰艺术",
+      "转角",
+      "静态模型",
+      "polyfork.dev"
+    ],
+    "subtitle": "Art Deco Corner Apartment Building",
+    "origin": "polyfork.dev",
+    "credit": "Polyfork",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://polyfork.dev/asset/art-deco-corner-apartment-2d00cd",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.82,
+      0.35
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/art-deco-corner-apartment-building/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/art-deco-corner-apartment-building/preview.png",
+    "glbBytes": 440580,
+    "stats": {
+      "triangles": 3855,
+      "meshes": 2,
+      "skins": 0
+    }
+  },
+  {
+    "name": "装饰艺术退台塔楼",
+    "slug": "art-deco-setback-tower",
+    "category": "建筑城市",
+    "tags": [
+      "建筑城市",
+      "建筑",
+      "装饰艺术",
+      "高层",
+      "静态模型",
+      "polyfork.dev"
+    ],
+    "subtitle": "Art Deco Setback Tower",
+    "origin": "polyfork.dev",
+    "credit": "Polyfork",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://polyfork.dev/asset/art-deco-setback-tower-b3a788",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.82,
+      0.35
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/art-deco-setback-tower/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/art-deco-setback-tower/preview.png",
+    "glbBytes": 425320,
+    "stats": {
+      "triangles": 3712,
+      "meshes": 3,
+      "skins": 0
+    }
+  },
+  {
+    "name": "Barra 公寓大厦",
+    "slug": "barra-condominium-tower",
+    "category": "建筑城市",
+    "tags": [
+      "建筑城市",
+      "建筑",
+      "公寓",
+      "高层",
+      "现代",
+      "静态模型",
+      "polyfork.dev"
+    ],
+    "subtitle": "Barra Condominium Tower",
+    "origin": "polyfork.dev",
+    "credit": "Polyfork",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://polyfork.dev/asset/barra-condominium-tower-15a073",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.82,
+      0.35
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/barra-condominium-tower/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/barra-condominium-tower/preview.png",
+    "glbBytes": 467648,
+    "stats": {
+      "triangles": 4104,
+      "meshes": 3,
+      "skins": 0
+    }
+  },
+  {
+    "name": "带楼上住宅的街区商铺",
+    "slug": "barrio-shops-with-flats-above",
+    "category": "建筑城市",
+    "tags": [
+      "建筑城市",
+      "建筑",
+      "商业",
+      "街区",
+      "带动画",
+      "polyfork.dev"
+    ],
+    "subtitle": "Barrio Shops with Flats Above",
+    "origin": "polyfork.dev",
+    "credit": "Polyfork",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://polyfork.dev/asset/barrio-shops-with-flats-80cfa7",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "tick",
+    "animations": [
+      {
+        "name": "tick",
+        "label": "招牌与晾衣摆动",
+        "duration": 4
+      }
+    ],
+    "camera": [
+      0.82,
+      0.35
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/barrio-shops-with-flats-above/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/barrio-shops-with-flats-above/preview.png",
+    "glbBytes": 456760,
+    "stats": {
+      "triangles": 3915,
+      "meshes": 4,
+      "skins": 0
+    }
+  },
+  {
+    "name": "Barrio Yungay 联排住宅",
+    "slug": "barrio-yungay-townhouse",
+    "category": "建筑城市",
+    "tags": [
+      "建筑城市",
+      "建筑",
+      "住宅",
+      "联排",
+      "街区",
+      "静态模型",
+      "polyfork.dev"
+    ],
+    "subtitle": "Barrio Yungay Townhouse",
+    "origin": "polyfork.dev",
+    "credit": "Polyfork",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://polyfork.dev/asset/barrio-yungay-townhouse-619ec6",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.82,
+      0.35
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/barrio-yungay-townhouse/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/barrio-yungay-townhouse/preview.png",
+    "glbBytes": 299800,
+    "stats": {
+      "triangles": 2611,
+      "meshes": 2,
+      "skins": 0
+    }
+  },
+  {
+    "name": "蓝环章鱼",
+    "slug": "blue-ringed-octopus",
+    "category": "动物生物",
+    "tags": [
+      "动物生物",
+      "动物",
+      "海洋",
+      "写实",
+      "展示动画",
+      "mint.gg"
+    ],
+    "subtitle": "Blue-Ringed Octopus",
+    "origin": "mint.gg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://mint.gg/free-3d-models/blue-ringed-octopus",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "Turntable",
+    "animations": [
+      {
+        "name": "Turntable",
+        "label": "展示旋转（自动生成）",
+        "duration": 8
+      }
+    ],
+    "camera": [
+      0.82,
+      0.25
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/blue-ringed-octopus/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/blue-ringed-octopus/preview.png",
+    "glbBytes": 2012948,
+    "stats": {
+      "triangles": 19770,
+      "meshes": 1,
+      "skins": 0
+    }
+  },
+  {
+    "name": "巨石 01",
+    "slug": "boulder-01",
+    "category": "树木山石",
+    "tags": [
+      "树木山石",
+      "自然",
+      "岩石",
+      "写实",
+      "PBR",
+      "PolyHaven",
+      "静态模型",
+      "Poly Haven"
+    ],
+    "subtitle": "boulder_01",
+    "origin": "Poly Haven",
+    "credit": "Rico Cilliers",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://polyhaven.com/a/boulder_01",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.82,
+      0.35
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/boulder-01/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/boulder-01/preview.png",
+    "glbBytes": 5770992,
+    "stats": {
+      "triangles": 66122,
+      "meshes": 1,
+      "skins": 0
+    }
+  },
+  {
+    "name": "卡通宇航员",
+    "slug": "cartoon-astronaut-character",
+    "category": "二次元人物",
+    "tags": [
+      "二次元人物",
+      "角色",
+      "卡通",
+      "宇航员",
+      "科幻",
+      "展示动画",
+      "mint.gg"
+    ],
+    "subtitle": "Cartoon Astronaut Character",
+    "origin": "mint.gg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://mint.gg/free-3d-models/cartoon-astronaut-character",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "Turntable",
+    "animations": [
+      {
+        "name": "Turntable",
+        "label": "展示旋转（自动生成）",
+        "duration": 8
+      }
+    ],
+    "camera": [
+      0.82,
+      0.2
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/cartoon-astronaut-character/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/cartoon-astronaut-character/preview.png",
+    "glbBytes": 1591708,
+    "stats": {
+      "triangles": 19896,
+      "meshes": 1,
+      "skins": 0
+    }
+  },
+  {
+    "name": "卡通独角兽",
+    "slug": "cartoon-unicorn",
+    "category": "动物生物",
+    "tags": [
+      "动物生物",
+      "动物",
+      "幻想",
+      "卡通",
+      "展示动画",
+      "mint.gg"
+    ],
+    "subtitle": "Cartoon Unicorn",
+    "origin": "mint.gg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://mint.gg/free-3d-models/cartoon-unicorn",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "Turntable",
+    "animations": [
+      {
+        "name": "Turntable",
+        "label": "展示旋转（自动生成）",
+        "duration": 8
+      }
+    ],
+    "camera": [
+      0.82,
+      0.25
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/cartoon-unicorn/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/cartoon-unicorn/preview.png",
+    "glbBytes": 1480080,
+    "stats": {
+      "triangles": 19826,
+      "meshes": 1,
+      "skins": 0
+    }
+  },
+  {
+    "name": "Q版动漫少年手办",
+    "slug": "chibi-anime-boy-figurine",
+    "category": "二次元人物",
+    "tags": [
+      "二次元人物",
+      "角色",
+      "Q版",
+      "手办",
+      "动漫",
+      "男性",
+      "展示动画",
+      "mint.gg"
+    ],
+    "subtitle": "Chibi Anime Boy Figurine",
+    "origin": "mint.gg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://mint.gg/free-3d-models/chibi-anime-boy-figurine",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "Turntable",
+    "animations": [
+      {
+        "name": "Turntable",
+        "label": "展示旋转（自动生成）",
+        "duration": 8
+      }
+    ],
+    "camera": [
+      0.82,
+      0.2
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/chibi-anime-boy-figurine/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/chibi-anime-boy-figurine/preview.png",
+    "glbBytes": 1414316,
+    "stats": {
+      "triangles": 19110,
+      "meshes": 1,
+      "skins": 0
+    }
+  },
+  {
+    "name": "Q版动漫少女钥匙扣",
+    "slug": "chibi-anime-girl-keychain",
+    "category": "二次元人物",
+    "tags": [
+      "二次元人物",
+      "角色",
+      "Q版",
+      "钥匙扣",
+      "动漫",
+      "女性",
+      "展示动画",
+      "mint.gg"
+    ],
+    "subtitle": "Chibi Anime Girl Keychain",
+    "origin": "mint.gg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://mint.gg/free-3d-models/chibi-anime-girl-keychain",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "Turntable",
+    "animations": [
+      {
+        "name": "Turntable",
+        "label": "展示旋转（自动生成）",
+        "duration": 8
+      }
+    ],
+    "camera": [
+      0.82,
+      0.2
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/chibi-anime-girl-keychain/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/chibi-anime-girl-keychain/preview.png",
+    "glbBytes": 1612956,
+    "stats": {
+      "triangles": 19356,
+      "meshes": 1,
+      "skins": 0
+    }
+  },
+  {
+    "name": "Q版动漫男学生",
+    "slug": "chibi-anime-schoolboy",
+    "category": "二次元人物",
+    "tags": [
+      "二次元人物",
+      "角色",
+      "Q版",
+      "学生",
+      "动漫",
+      "男性",
+      "展示动画",
+      "mint.gg"
+    ],
+    "subtitle": "Chibi Anime Schoolboy",
+    "origin": "mint.gg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://mint.gg/free-3d-models/chibi-anime-schoolboy",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "Turntable",
+    "animations": [
+      {
+        "name": "Turntable",
+        "label": "展示旋转（自动生成）",
+        "duration": 8
+      }
+    ],
+    "camera": [
+      0.82,
+      0.2
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/chibi-anime-schoolboy/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/chibi-anime-schoolboy/preview.png",
+    "glbBytes": 1420908,
+    "stats": {
+      "triangles": 18628,
+      "meshes": 1,
+      "skins": 0
+    }
+  },
+  {
+    "name": "混凝土路障",
+    "slug": "concrete-road-barrier",
+    "category": "树木山石",
+    "tags": [
+      "树木山石",
+      "街道",
+      "路障",
+      "混凝土",
+      "PBR",
+      "PolyHaven",
+      "静态模型",
+      "Poly Haven"
+    ],
+    "subtitle": "concrete_road_barrier",
+    "origin": "Poly Haven",
+    "credit": "Amal Kumar",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://polyhaven.com/a/concrete_road_barrier",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.82,
+      0.35
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/concrete-road-barrier/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/concrete-road-barrier/preview.png",
+    "glbBytes": 3749748,
+    "stats": {
+      "triangles": 60928,
+      "meshes": 1,
+      "skins": 0
+    }
+  },
+  {
+    "name": "混凝土路障 02",
+    "slug": "concrete-road-barrier-02",
+    "category": "树木山石",
+    "tags": [
+      "树木山石",
+      "街道",
+      "路障",
+      "混凝土",
+      "PBR",
+      "PolyHaven",
+      "静态模型",
+      "Poly Haven"
+    ],
+    "subtitle": "concrete_road_barrier_02",
+    "origin": "Poly Haven",
+    "credit": "Amal Kumar",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://polyhaven.com/a/concrete_road_barrier_02",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.82,
+      0.35
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/concrete-road-barrier-02/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/concrete-road-barrier-02/preview.png",
+    "glbBytes": 2927052,
+    "stats": {
+      "triangles": 23822,
+      "meshes": 1,
+      "skins": 0
+    }
+  },
+  {
+    "name": "橡皮鸭",
+    "slug": "duck",
+    "category": "官方测试模型",
+    "tags": [
+      "官方测试模型",
+      "道具",
+      "卡通",
+      "Draco",
+      "展示动画",
+      "polyfork.dev"
+    ],
+    "subtitle": "Duck",
+    "origin": "polyfork.dev",
+    "credit": "Polyfork",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://polyfork.dev/asset/duck-base",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "Turntable",
+    "animations": [
+      {
+        "name": "Turntable",
+        "label": "展示旋转（自动生成）",
+        "duration": 8
+      }
+    ],
+    "camera": [
+      0.82,
+      0.28
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/duck/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/duck/preview.png",
+    "glbBytes": 33884,
+    "stats": {
+      "triangles": 4212,
+      "meshes": 1,
+      "skins": 0
+    }
+  },
+  {
     "name": "伊丽莎白塔 · 大本钟",
     "slug": "elizabeth-tower",
     "category": "建筑 / 哥特复兴式",
@@ -42,7 +1025,143 @@
     "glbBytes": 6852804,
     "stats": {
       "triangles": 329200,
-      "meshes": 26
+      "meshes": 26,
+      "skins": 0
+    }
+  },
+  {
+    "name": "女骑士",
+    "slug": "female-knight-in-armor",
+    "category": "角色人物",
+    "tags": [
+      "角色人物",
+      "角色",
+      "女性",
+      "骑士",
+      "奇幻",
+      "展示动画",
+      "mint.gg"
+    ],
+    "subtitle": "Female Knight in Armor",
+    "origin": "mint.gg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://mint.gg/free-3d-models/female-knight-in-armor",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "Turntable",
+    "animations": [
+      {
+        "name": "Turntable",
+        "label": "展示旋转（自动生成）",
+        "duration": 8
+      }
+    ],
+    "camera": [
+      0.82,
+      0.2
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/female-knight-in-armor/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/female-knight-in-armor/preview.png",
+    "glbBytes": 2115924,
+    "stats": {
+      "triangles": 19508,
+      "meshes": 1,
+      "skins": 0
+    }
+  },
+  {
+    "name": "GT 赛车",
+    "slug": "gt-race-car",
+    "category": "汽车赛车",
+    "tags": [
+      "汽车赛车",
+      "载具",
+      "汽车",
+      "赛车",
+      "展示动画",
+      "mint.gg"
+    ],
+    "subtitle": "GT Race Car",
+    "origin": "mint.gg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://mint.gg/free-3d-models/gt-race-car",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "Turntable",
+    "animations": [
+      {
+        "name": "Turntable",
+        "label": "展示旋转（自动生成）",
+        "duration": 8
+      }
+    ],
+    "camera": [
+      0.82,
+      0.22
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/gt-race-car/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/gt-race-car/preview.png",
+    "glbBytes": 1942264,
+    "stats": {
+      "triangles": 18848,
+      "meshes": 1,
+      "skins": 0
+    }
+  },
+  {
+    "name": "提灯",
+    "slug": "lantern",
+    "category": "官方测试模型",
+    "tags": [
+      "官方测试模型",
+      "道具",
+      "复古",
+      "Khronos",
+      "PBR",
+      "展示动画",
+      "Khronos glTF Sample Assets"
+    ],
+    "subtitle": "Lantern",
+    "origin": "Khronos glTF Sample Assets",
+    "credit": "sbtron（Microsoft）、Frank Galligan",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Lantern",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "Turntable",
+    "animations": [
+      {
+        "name": "Turntable",
+        "label": "展示旋转（自动生成）",
+        "duration": 8
+      }
+    ],
+    "camera": [
+      0.82,
+      0.28
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/lantern/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/lantern/preview.png",
+    "glbBytes": 9565692,
+    "stats": {
+      "triangles": 5394,
+      "meshes": 3,
+      "skins": 0
     }
   },
   {
@@ -82,7 +1201,8 @@
     "glbBytes": 2394860,
     "stats": {
       "triangles": 245124,
-      "meshes": 261
+      "meshes": 261,
+      "skins": 0
     }
   },
   {
@@ -155,7 +1275,146 @@
     "glbBytes": 3672036,
     "stats": {
       "triangles": 42972,
-      "meshes": 19
+      "meshes": 19,
+      "skins": 0
+    }
+  },
+  {
+    "name": "Michelle",
+    "slug": "michelle",
+    "category": "角色人物",
+    "tags": [
+      "角色人物",
+      "角色",
+      "女性",
+      "舞蹈",
+      "带骨骼",
+      "带动画",
+      "three.js",
+      "three.js examples"
+    ],
+    "subtitle": "桑巴舞角色",
+    "origin": "three.js examples",
+    "license": "见 three.js 仓库",
+    "licenseUrl": "https://github.com/mrdoob/three.js/blob/dev/examples/models/gltf/Michelle.glb",
+    "sourceUrl": "https://github.com/mrdoob/three.js/blob/dev/examples/models/gltf/Michelle.glb",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "SambaDance",
+    "animations": [
+      {
+        "name": "SambaDance",
+        "label": "桑巴舞",
+        "duration": 18.2333
+      },
+      {
+        "name": "TPose",
+        "label": "T 姿势",
+        "duration": 0.0667
+      }
+    ],
+    "camera": [
+      0.82,
+      0.2
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/michelle/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/michelle/preview.png",
+    "glbBytes": 3276888,
+    "stats": {
+      "triangles": 28106,
+      "meshes": 1,
+      "skins": 1
+    }
+  },
+  {
+    "name": "模块化铁丝网围栏",
+    "slug": "modular-chainlink-fence",
+    "category": "树木山石",
+    "tags": [
+      "树木山石",
+      "街道",
+      "围栏",
+      "模块化",
+      "PBR",
+      "PolyHaven",
+      "静态模型",
+      "Poly Haven"
+    ],
+    "subtitle": "modular_chainlink_fence",
+    "origin": "Poly Haven",
+    "credit": "James Ray Cock、Amal Kumar",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://polyhaven.com/a/modular_chainlink_fence",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.82,
+      0.35
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/modular-chainlink-fence/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/modular-chainlink-fence/preview.png",
+    "glbBytes": 7274880,
+    "stats": {
+      "triangles": 89232,
+      "meshes": 20,
+      "skins": 0
+    }
+  },
+  {
+    "name": "肌肉动漫男角色",
+    "slug": "muscular-anime-man-character",
+    "category": "二次元人物",
+    "tags": [
+      "二次元人物",
+      "角色",
+      "二次元",
+      "动漫",
+      "男性",
+      "肌肉",
+      "展示动画",
+      "mint.gg"
+    ],
+    "subtitle": "Muscular Anime Man Character",
+    "origin": "mint.gg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://mint.gg/free-3d-models/muscular-anime-man-character",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "Turntable",
+    "animations": [
+      {
+        "name": "Turntable",
+        "label": "展示旋转（自动生成）",
+        "duration": 8
+      }
+    ],
+    "camera": [
+      0.82,
+      0.2
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/muscular-anime-man-character/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/muscular-anime-man-character/preview.png",
+    "glbBytes": 1428692,
+    "stats": {
+      "triangles": 18964,
+      "meshes": 1,
+      "skins": 0
     }
   },
   {
@@ -195,7 +1454,248 @@
     "glbBytes": 7539848,
     "stats": {
       "triangles": 147328,
-      "meshes": 44
+      "meshes": 44,
+      "skins": 0
+    }
+  },
+  {
+    "name": "海盗船长",
+    "slug": "pirate-captain-character",
+    "category": "角色人物",
+    "tags": [
+      "角色人物",
+      "角色",
+      "男性",
+      "海盗",
+      "展示动画",
+      "mint.gg"
+    ],
+    "subtitle": "Pirate Captain Character",
+    "origin": "mint.gg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://mint.gg/free-3d-models/pirate-captain-character",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "Turntable",
+    "animations": [
+      {
+        "name": "Turntable",
+        "label": "展示旋转（自动生成）",
+        "duration": 8
+      }
+    ],
+    "camera": [
+      0.82,
+      0.2
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/pirate-captain-character/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/pirate-captain-character/preview.png",
+    "glbBytes": 1626444,
+    "stats": {
+      "triangles": 19254,
+      "meshes": 1,
+      "skins": 0
+    }
+  },
+  {
+    "name": "Ready Player Me 虚拟角色",
+    "slug": "readyplayer-me",
+    "category": "角色人物",
+    "tags": [
+      "角色人物",
+      "角色",
+      "虚拟形象",
+      "带骨骼",
+      "three.js",
+      "展示动画",
+      "three.js examples"
+    ],
+    "subtitle": "readyplayer.me",
+    "origin": "three.js examples",
+    "license": "见 three.js 仓库",
+    "licenseUrl": "https://github.com/mrdoob/three.js/blob/dev/examples/models/gltf/readyplayer.me.glb",
+    "sourceUrl": "https://github.com/mrdoob/three.js/blob/dev/examples/models/gltf/readyplayer.me.glb",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "Turntable",
+    "animations": [
+      {
+        "name": "Turntable",
+        "label": "展示旋转（自动生成）",
+        "duration": 8
+      }
+    ],
+    "camera": [
+      0.82,
+      0.2
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/readyplayer-me/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/readyplayer-me/preview.png",
+    "glbBytes": 1840316,
+    "stats": {
+      "triangles": 15817,
+      "meshes": 10,
+      "skins": 1
+    }
+  },
+  {
+    "name": "红色跑车",
+    "slug": "red-sports-car",
+    "category": "汽车赛车",
+    "tags": [
+      "汽车赛车",
+      "载具",
+      "汽车",
+      "跑车",
+      "展示动画",
+      "mint.gg"
+    ],
+    "subtitle": "Red Sports Car",
+    "origin": "mint.gg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://mint.gg/free-3d-models/red-sports-car",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "Turntable",
+    "animations": [
+      {
+        "name": "Turntable",
+        "label": "展示旋转（自动生成）",
+        "duration": 8
+      }
+    ],
+    "camera": [
+      0.82,
+      0.22
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/red-sports-car/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/red-sports-car/preview.png",
+    "glbBytes": 1855064,
+    "stats": {
+      "triangles": 19408,
+      "meshes": 1,
+      "skins": 0
+    }
+  },
+  {
+    "name": "半写实动漫少女",
+    "slug": "semi-realistic-anime-girl",
+    "category": "二次元人物",
+    "tags": [
+      "二次元人物",
+      "角色",
+      "二次元",
+      "动漫",
+      "女性",
+      "半写实",
+      "展示动画",
+      "mint.gg"
+    ],
+    "subtitle": "Semi Realistic Anime Girl",
+    "origin": "mint.gg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://mint.gg/free-3d-models/semi-realistic-anime-girl",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "Turntable",
+    "animations": [
+      {
+        "name": "Turntable",
+        "label": "展示旋转（自动生成）",
+        "duration": 8
+      }
+    ],
+    "camera": [
+      0.82,
+      0.2
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/semi-realistic-anime-girl/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/semi-realistic-anime-girl/preview.png",
+    "glbBytes": 2023348,
+    "stats": {
+      "triangles": 19968,
+      "meshes": 1,
+      "skins": 0
+    }
+  },
+  {
+    "name": "Soldier",
+    "slug": "soldier",
+    "category": "角色人物",
+    "tags": [
+      "角色人物",
+      "角色",
+      "男性",
+      "士兵",
+      "带骨骼",
+      "带动画",
+      "three.js",
+      "three.js examples"
+    ],
+    "subtitle": "士兵",
+    "origin": "three.js examples",
+    "license": "见 three.js 仓库",
+    "licenseUrl": "https://github.com/mrdoob/three.js/blob/dev/examples/models/gltf/Soldier.glb",
+    "sourceUrl": "https://github.com/mrdoob/three.js/blob/dev/examples/models/gltf/Soldier.glb",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "Idle",
+    "animations": [
+      {
+        "name": "Idle",
+        "label": "待机",
+        "duration": 1.9667
+      },
+      {
+        "name": "Run",
+        "label": "奔跑",
+        "duration": 0.7
+      },
+      {
+        "name": "TPose",
+        "label": "T 姿势",
+        "duration": 0.0333
+      },
+      {
+        "name": "Walk",
+        "label": "行走",
+        "duration": 1.0333
+      }
+    ],
+    "camera": [
+      0.82,
+      0.2
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/soldier/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/soldier/preview.png",
+    "glbBytes": 2160468,
+    "stats": {
+      "triangles": 11376,
+      "meshes": 2,
+      "skins": 2
     }
   },
   {
@@ -235,7 +1735,53 @@
     "glbBytes": 3898796,
     "stats": {
       "triangles": 472792,
-      "meshes": 80
+      "meshes": 80,
+      "skins": 0
+    }
+  },
+  {
+    "name": "复古大奖赛赛车",
+    "slug": "vintage-grand-prix-race-car",
+    "category": "汽车赛车",
+    "tags": [
+      "汽车赛车",
+      "载具",
+      "汽车",
+      "赛车",
+      "复古",
+      "展示动画",
+      "mint.gg"
+    ],
+    "subtitle": "Vintage Grand Prix Race Car",
+    "origin": "mint.gg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://mint.gg/free-3d-models/vintage-grand-prix-race-car",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "Turntable",
+    "animations": [
+      {
+        "name": "Turntable",
+        "label": "展示旋转（自动生成）",
+        "duration": 8
+      }
+    ],
+    "camera": [
+      0.82,
+      0.22
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/vintage-grand-prix-race-car/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/vintage-grand-prix-race-car/preview.png",
+    "glbBytes": 2038768,
+    "stats": {
+      "triangles": 19712,
+      "meshes": 1,
+      "skins": 0
     }
   },
   {
@@ -273,7 +1819,53 @@
     "glbBytes": 5377836,
     "stats": {
       "triangles": 120516,
-      "meshes": 11
+      "meshes": 11,
+      "skins": 0
+    }
+  },
+  {
+    "name": "水瓶",
+    "slug": "water-bottle",
+    "category": "官方测试模型",
+    "tags": [
+      "官方测试模型",
+      "道具",
+      "Khronos",
+      "PBR",
+      "展示动画",
+      "Khronos glTF Sample Assets"
+    ],
+    "subtitle": "WaterBottle",
+    "origin": "Khronos glTF Sample Assets",
+    "credit": "Microsoft",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/WaterBottle",
+    "sourceEntry": "",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "defaultAction": "Turntable",
+    "animations": [
+      {
+        "name": "Turntable",
+        "label": "展示旋转（自动生成）",
+        "duration": 8
+      }
+    ],
+    "camera": [
+      0.82,
+      0.28
+    ],
+    "actionViews": {},
+    "srcUrl": null,
+    "glbUrl": "assets/water-bottle/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/water-bottle/preview.png",
+    "glbBytes": 8968128,
+    "stats": {
+      "triangles": 4510,
+      "meshes": 1,
+      "skins": 0
     }
   }
 ]

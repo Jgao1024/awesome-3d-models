@@ -39,7 +39,7 @@ function readStats(doc) {
     for (const child of node.children ?? []) visit(child);
   };
   for (const node of doc.scenes?.[doc.scene ?? 0]?.nodes ?? []) visit(node);
-  return { triangles, meshes };
+  return { triangles, meshes, skins: doc.skins?.length || 0 };
 }
 
 export async function buildIndex() {

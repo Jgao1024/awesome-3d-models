@@ -1,0 +1,35 @@
+{
+  "name": "Ready Player Me 虚拟角色",
+  "slug": "readyplayer-me",
+  "category": "角色人物",
+  "tags": [
+    "角色人物",
+    "角色",
+    "虚拟形象",
+    "带骨骼",
+    "three.js",
+    "展示动画",
+    "three.js examples"
+  ],
+  "subtitle": "readyplayer.me",
+  "origin": "three.js examples",
+  "license": "见 three.js 仓库",
+  "licenseUrl": "https://github.com/mrdoob/three.js/blob/dev/examples/models/gltf/readyplayer.me.glb",
+  "sourceUrl": "https://github.com/mrdoob/three.js/blob/dev/examples/models/gltf/readyplayer.me.glb",
+  "sourceEntry": "",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "defaultAction": "Turntable",
+  "animations": [
+    {
+      "name": "Turntable",
+      "label": "展示旋转（自动生成）",
+      "duration": 8
+    }
+  ],
+  "camera": [
+    0.82,
+    0.2
+  ],
+  "actionViews": {}
+}

@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 // 为 assets/ 下所有模型自动渲染模型目录内的 preview.png（图库缩略图），并刷新 assets-index.json 。
 // 用法：node tools/render_previews.mjs        （自动启动临时本地服务器 + 无头 Chrome，跑完自动关闭）
+//       node tools/render_previews.mjs --missing  只渲染还没有 preview.png 的模型
+//       node tools/render_previews.mjs <slug>...  只渲染指定模型
 
 import { spawn } from 'node:child_process';
 import fs from 'node:fs';
@@ -24,7 +26,11 @@ function findChrome() {
 async function main() {
   await buildIndex();
   const index = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets-index.json'), 'utf8'));
-  const targets = index.filter((a) => a.glbUrl || a.srcUrl);
+  const args = process.argv.slice(2);
+  const missingOnly = args.includes('--missing');
+  const slugs = new Set(args.filter((arg) => !arg.startsWith('--')));
+  const targets = index.filter((a) => (a.glbUrl || a.srcUrl) &&
+    (!missingOnly && !slugs.size || missingOnly && !a.previewUrl || slugs.has(a.slug)));
   if (!targets.length) { console.log('没有可渲染的资产'); return; }
 
   // 启动本地静态服务（随机可用端口）
@@ -45,7 +51,9 @@ async function main() {
   const profile = fs.mkdtempSync(path.join(tmpdir(),'asset-render-'));
   const chrome = spawn(findChrome(), [
     '--headless=new', `--remote-debugging-port=${dbgPort}`, `--user-data-dir=${profile}`,
-    '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--window-size=960,640', 'about:blank',
+    '--no-sandbox', '--disable-dev-shm-usage', '--disable-crash-reporter', '--disable-breakpad',
+    '--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader',
+    '--disable-features=Vulkan', '--window-size=960,640', 'about:blank',
   ], { stdio: 'ignore' });
 
   try {
@@ -67,7 +75,12 @@ async function main() {
       if (msg.id && pending.has(msg.id)) { pending.get(msg.id)(msg); pending.delete(msg.id); }
     });
     const send = (method, params = {}) => new Promise((res) => {
-      const id = ++idSeq; pending.set(id, res); ws.send(JSON.stringify({ id, method, params }));
+      const id = ++idSeq;
+      const timer = setTimeout(() => {
+        if (pending.has(id)) { pending.delete(id); res({ timeout: true, method }); }
+      }, 30000);
+      pending.set(id, (msg) => { clearTimeout(timer); res(msg); });
+      ws.send(JSON.stringify({ id, method, params }));
     });
     await send('Page.enable');
 

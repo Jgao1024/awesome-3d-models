@@ -1,0 +1,31 @@
+{
+  "name": "巨石 01",
+  "slug": "boulder-01",
+  "category": "树木山石",
+  "tags": [
+    "树木山石",
+    "自然",
+    "岩石",
+    "写实",
+    "PBR",
+    "PolyHaven",
+    "静态模型",
+    "Poly Haven"
+  ],
+  "subtitle": "boulder_01",
+  "origin": "Poly Haven",
+  "credit": "Rico Cilliers",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "sourceUrl": "https://polyhaven.com/a/boulder_01",
+  "sourceEntry": "",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.82,
+    0.35
+  ],
+  "actionViews": {}
+}

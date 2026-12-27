@@ -1,0 +1,31 @@
+{
+  "name": "混凝土路障",
+  "slug": "concrete-road-barrier",
+  "category": "树木山石",
+  "tags": [
+    "树木山石",
+    "街道",
+    "路障",
+    "混凝土",
+    "PBR",
+    "PolyHaven",
+    "静态模型",
+    "Poly Haven"
+  ],
+  "subtitle": "concrete_road_barrier",
+  "origin": "Poly Haven",
+  "credit": "Amal Kumar",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "sourceUrl": "https://polyhaven.com/a/concrete_road_barrier",
+  "sourceEntry": "",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.82,
+    0.35
+  ],
+  "actionViews": {}
+}

@@ -1,0 +1,30 @@
+{
+  "name": "装饰艺术转角公寓",
+  "slug": "art-deco-corner-apartment-building",
+  "category": "建筑城市",
+  "tags": [
+    "建筑城市",
+    "建筑",
+    "公寓",
+    "装饰艺术",
+    "转角",
+    "静态模型",
+    "polyfork.dev"
+  ],
+  "subtitle": "Art Deco Corner Apartment Building",
+  "origin": "polyfork.dev",
+  "credit": "Polyfork",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "sourceUrl": "https://polyfork.dev/asset/art-deco-corner-apartment-2d00cd",
+  "sourceEntry": "",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.82,
+    0.35
+  ],
+  "actionViews": {}
+}

@@ -1,0 +1,34 @@
+{
+  "name": "GT 赛车",
+  "slug": "gt-race-car",
+  "category": "汽车赛车",
+  "tags": [
+    "汽车赛车",
+    "载具",
+    "汽车",
+    "赛车",
+    "展示动画",
+    "mint.gg"
+  ],
+  "subtitle": "GT Race Car",
+  "origin": "mint.gg",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "sourceUrl": "https://mint.gg/free-3d-models/gt-race-car",
+  "sourceEntry": "",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "defaultAction": "Turntable",
+  "animations": [
+    {
+      "name": "Turntable",
+      "label": "展示旋转（自动生成）",
+      "duration": 8
+    }
+  ],
+  "camera": [
+    0.82,
+    0.22
+  ],
+  "actionViews": {}
+}

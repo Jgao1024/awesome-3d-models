@@ -1,0 +1,30 @@
+{
+  "name": "Barrio Yungay 联排住宅",
+  "slug": "barrio-yungay-townhouse",
+  "category": "建筑城市",
+  "tags": [
+    "建筑城市",
+    "建筑",
+    "住宅",
+    "联排",
+    "街区",
+    "静态模型",
+    "polyfork.dev"
+  ],
+  "subtitle": "Barrio Yungay Townhouse",
+  "origin": "polyfork.dev",
+  "credit": "Polyfork",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "sourceUrl": "https://polyfork.dev/asset/barrio-yungay-townhouse-619ec6",
+  "sourceEntry": "",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.82,
+    0.35
+  ],
+  "actionViews": {}
+}

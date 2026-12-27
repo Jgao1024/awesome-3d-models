@@ -2,12 +2,20 @@ import * as T from 'three';
 
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
 import { loadSource } from '../shared/source.js';
+
+const dracoPath = new URL('../shared/three/examples/jsm/libs/draco/gltf/', import.meta.url).href;
 
 export async function readModel(asset, mode) {
   if (mode === 'src') return loadSource(asset, new URL('./assets/'+asset.slug+'/',document.baseURI));
   const { GLTFLoader } = await import('three/addons/loaders/GLTFLoader.js');
-  const gltf = await new GLTFLoader().loadAsync(asset.glbUrl);
+  const loader = new GLTFLoader();
+  // 部分 GLB（如 Draco 压缩的 duck）需要解码器；普通 GLB 不会请求这些文件。
+  const draco = new DRACOLoader();
+  draco.setDecoderPath(dracoPath);
+  loader.setDRACOLoader(draco);
+  const gltf = await loader.loadAsync(asset.glbUrl);
   return {root:gltf.scene, clips:gltf.animations};
 }
 
@@ -109,7 +117,11 @@ export function viewer(canvas, invalidate=()=>{}) {
   function fitDistance(){
     const width = Math.max(size.x,size.z);
     const h = Math.max(size.y*1.38,width*1.39/camera.aspect);
-    return h/(2*Math.tan(camera.fov*Math.PI/360)) + width*.5;
+    const dist = h/(2*Math.tan(camera.fov*Math.PI/360)) + width*.5;
+    // 高楼的取景距离可能超过默认远裁剪面，按模型尺寸放宽，避免被裁掉。
+    camera.far = Math.max(150, dist*4);
+    camera.updateProjectionMatrix();
+    return dist;
   }
   function reset(yaw=angle, pitch=elevation) {
     if (!model) return;

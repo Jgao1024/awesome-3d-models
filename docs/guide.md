@@ -55,7 +55,8 @@ python3 tools/serve.py
 - meta.json 的 animations 用来声明动作名、中文标签和预览时长；实际时长由工具从源码或 GLB 读取。源码工厂返回的 animations 是 AnimationClip 数组，也可以放在 root.animations。静态模型可留空。单独编写动作时，设置 motionsFile 为 src/motions.js，导出 createAnimations(model)，返回完整的片段数组。该函数优先于模型自带的片段。
 - 片段使用稳定且唯一的名称。可在动作模块导出 labels，将英文片段名映射到中文。动画目标节点也要有唯一、稳定的名字，如 WheelFL。不要在导出时依靠随机 UUID。
 - 可选的 camera 是以弧度表示的初始方位角和仰角，如 [0.82, 0.31]。actionViews 中某个动作名对应的数组首项是推荐方位角。邮车在上发条时转向车尾。
-- gallery/albums.js 保存相册匹配规则。以标签、分类或 slug 选片，同一模型可以进入多个相册。收藏和预览偏好保存在当前浏览器。
+- gallery/albums.js 保存主题相册的匹配规则。以标签、分类或 slug 选片，同一模型可以进入多个相册。带有动画、静态模型、带骨骼角色、有源码、仅 GLB 由资料库根据索引的 `animations`、`stats.skins` 和 `srcUrl` 自动识别，不放在手工相册中。收藏和预览偏好保存在当前浏览器。
+- 可选的 origin、credit、license、licenseUrl、sourceUrl 记录素材来源与授权，图库会在详情中显示。
 
 ### 添加可识别的动作
 
@@ -86,12 +87,45 @@ export function createModel() {
 
 邮车按每秒 30 帧采样到最后一帧，把位移写成 VectorKeyframeTrack，把旋转写成 QuaternionKeyframeTrack。相邻四元数保持同一半球，循环起止姿态一致。判断是否省略轨道时与静止姿态比较。左转时前轮从头到尾保持偏角，若只比较第一帧和后续帧，这个偏角就会丢失。
 
+## 只有 GLB 的收藏模型
+
+没有源码的素材同样放在 `assets/<slug>/`，目录里放 `meta.json`、`model.glb`、`preview.png`、`glb-info.json`。`meta.json` 省略 `sourceEntry`（或留空），`motionsFile` 留空，`glbFile` 指向 GLB。图库打开这类模型时默认使用 GLB 模式，源码按钮禁用，动作列表直接读取 GLB 的 `animations`。
+
+没有动作的模型仍会显示详情和文件下载，播放条隐藏，动作区显示“此模型仅包含静态网格，没有内置动作。”。索引里的 `animations` 为空数组，搜索、相册和详情不会因此报错。带骨骼但没有动作片段的模型（如 readyplayer.me）按同样方式处理。
+
+### 外部引用的 glTF
+
+Poly Haven 等站点提供的 `.gltf` 往往把 `.bin` 和贴图放在外部。按原相对路径补齐依赖文件后运行：
+
+```sh
+node tools/pack_gltf.mjs path/to/model.gltf assets/<slug>/model.glb
+```
+
+工具会把所有缓冲区和图片写入 GLB 的 BIN 块，并更新 bufferView 与 buffer.byteLength。打包后的 GLB 不再依赖外部文件，可以直接放进图库。
+
+### Draco 压缩
+
+图库的 GLB 加载器已配置 DRACOLoader，解码器位于 `shared/three/examples/jsm/libs/draco/gltf/`。只有使用 `KHR_draco_mesh_compression` 的模型才会请求这些文件，普通 GLB 不受影响。
+
+### 给静态模型加展示旋转
+
+`tools/add_turntable.mjs` 直接向 GLB 追加一段 8 秒的 `Turntable` 动作（绕 Y 轴旋转 360°），不重新导出网格、贴图和蒙皮，原有内容保持不变。已有动作的模型会被跳过。
+
+```sh
+node tools/add_turntable.mjs <slug>...
+node tools/index.mjs
+```
+
+工具会同步在 `meta.json` 里补上 `Turntable` 动作、默认动作和“展示动画”标签，并移除“静态模型”标签。只给适合展示旋转的模型加动作即可；建筑、地形等静态素材可以保留原样，图库同样兼容。
+
 ## 导出、检查和发布
 
 ```sh
 node tools/export.mjs mail-van-chestnut
 node tools/render_previews.mjs
 ```
+
+只渲染还没有缩略图或指定的模型：`node tools/render_previews.mjs --missing`、`node tools/render_previews.mjs <slug>...`。
 
 导出器读取工厂和动作，调用 GLTFExporter.parseAsync(root, { binary: true, animations: clips })，再用 GLTFLoader 回读并校验片段、轨道和网格。确认后写入 GLB，并刷新模型目录的 glb-info.json 与根目录 assets-index.json。提交源码、meta.json、GLB、preview.png、glb-info.json 与 assets-index.json。
 

@@ -1,0 +1,30 @@
+{
+  "name": "Barra 公寓大厦",
+  "slug": "barra-condominium-tower",
+  "category": "建筑城市",
+  "tags": [
+    "建筑城市",
+    "建筑",
+    "公寓",
+    "高层",
+    "现代",
+    "静态模型",
+    "polyfork.dev"
+  ],
+  "subtitle": "Barra Condominium Tower",
+  "origin": "polyfork.dev",
+  "credit": "Polyfork",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "sourceUrl": "https://polyfork.dev/asset/barra-condominium-tower-15a073",
+  "sourceEntry": "",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.82,
+    0.35
+  ],
+  "actionViews": {}
+}

@@ -1,0 +1,31 @@
+{
+  "name": "90年代蓝玻璃写字楼",
+  "slug": "1990s-blue-glass-office-block",
+  "category": "建筑城市",
+  "tags": [
+    "建筑城市",
+    "建筑",
+    "城市",
+    "现代",
+    "办公",
+    "玻璃幕墙",
+    "静态模型",
+    "polyfork.dev"
+  ],
+  "subtitle": "1990s Blue-Glass Office Block",
+  "origin": "polyfork.dev",
+  "credit": "Polyfork",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "sourceUrl": "https://polyfork.dev/asset/1990s-blue-glass-office-e2cd57",
+  "sourceEntry": "",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.82,
+    0.35
+  ],
+  "actionViews": {}
+}

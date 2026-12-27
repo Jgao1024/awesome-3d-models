@@ -1,0 +1,35 @@
+{
+  "name": "橡皮鸭",
+  "slug": "duck",
+  "category": "官方测试模型",
+  "tags": [
+    "官方测试模型",
+    "道具",
+    "卡通",
+    "Draco",
+    "展示动画",
+    "polyfork.dev"
+  ],
+  "subtitle": "Duck",
+  "origin": "polyfork.dev",
+  "credit": "Polyfork",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "sourceUrl": "https://polyfork.dev/asset/duck-base",
+  "sourceEntry": "",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "defaultAction": "Turntable",
+  "animations": [
+    {
+      "name": "Turntable",
+      "label": "展示旋转（自动生成）",
+      "duration": 8
+    }
+  ],
+  "camera": [
+    0.82,
+    0.28
+  ],
+  "actionViews": {}
+}

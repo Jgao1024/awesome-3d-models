@@ -1,0 +1,31 @@
+{
+  "name": "模块化铁丝网围栏",
+  "slug": "modular-chainlink-fence",
+  "category": "树木山石",
+  "tags": [
+    "树木山石",
+    "街道",
+    "围栏",
+    "模块化",
+    "PBR",
+    "PolyHaven",
+    "静态模型",
+    "Poly Haven"
+  ],
+  "subtitle": "modular_chainlink_fence",
+  "origin": "Poly Haven",
+  "credit": "James Ray Cock、Amal Kumar",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "sourceUrl": "https://polyhaven.com/a/modular_chainlink_fence",
+  "sourceEntry": "",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.82,
+    0.35
+  ],
+  "actionViews": {}
+}

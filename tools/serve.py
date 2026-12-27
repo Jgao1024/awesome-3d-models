@@ -14,6 +14,11 @@ class Handler(SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, directory=str(ROOT), **kwargs)
 
+    def end_headers(self):
+        # 本地预览避免浏览器沿用旧的索引与缩略图缓存。
+        self.send_header('Cache-Control', 'no-cache')
+        super().end_headers()
+
     def log_message(self, *args):
         pass
 

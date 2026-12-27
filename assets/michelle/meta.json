@@ -1,0 +1,39 @@
+{
+  "name": "Michelle",
+  "slug": "michelle",
+  "category": "角色人物",
+  "tags": [
+    "角色人物",
+    "角色",
+    "女性",
+    "舞蹈",
+    "带骨骼",
+    "带动画",
+    "three.js",
+    "three.js examples"
+  ],
+  "subtitle": "桑巴舞角色",
+  "origin": "three.js examples",
+  "license": "见 three.js 仓库",
+  "licenseUrl": "https://github.com/mrdoob/three.js/blob/dev/examples/models/gltf/Michelle.glb",
+  "sourceUrl": "https://github.com/mrdoob/three.js/blob/dev/examples/models/gltf/Michelle.glb",
+  "sourceEntry": "",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "defaultAction": "SambaDance",
+  "animations": [
+    {
+      "name": "SambaDance",
+      "label": "桑巴舞"
+    },
+    {
+      "name": "TPose",
+      "label": "T 姿势"
+    }
+  ],
+  "camera": [
+    0.82,
+    0.2
+  ],
+  "actionViews": {}
+}

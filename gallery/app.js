@@ -18,6 +18,10 @@ const collections = [
   {name:'所有模型', icon:'cube', match:()=>true},
   {name:'个人收藏', icon:'heart', match:a=>favorites.has(a.slug)},
   {name:'带有动画', icon:'film', match:a=>a.animations.length>0},
+  {name:'静态模型', icon:'cube', match:a=>!a.animations.length},
+  {name:'带骨骼角色', icon:'bone', match:a=>(a.stats?.skins||0)>0},
+  {name:'有源码', icon:'code', match:a=>!!a.srcUrl},
+  {name:'仅 GLB', icon:'file', match:a=>!a.srcUrl},
   ...albums
 ];
 let all=[], results=[], collection=collections[0], current, view, model;
@@ -175,16 +179,37 @@ function filesFor(a) {
     $('#files').append(row);
   }
 }
+function sourceInfo(a) {
+  const rows = [['来源', a.origin], ['作者', a.credit], ['授权', a.license]].filter(([, value]) => value);
+  $('#origin').hidden = !rows.length && !a.sourceUrl;
+  const box = $('#originInfo');
+  box.replaceChildren();
+  for (const [label, value] of rows) {
+    const row = el('div');
+    row.append(el('span', label), el('b', value));
+    box.append(row);
+  }
+  if (a.sourceUrl) {
+    const link = el('a', '查看原始页面');
+    link.href = a.sourceUrl;
+    link.target = '_blank';
+    link.rel = 'noopener';
+    box.append(link);
+  }
+}
 function openAsset(a) {
   if (!a) return;
   current=a;
   layout(true);
   $('h1').textContent=a.name;
   $('#subtitle').textContent=a.subtitle||'';
-  $('#tags').replaceChildren(...(a.category||'').split(' / ').filter(Boolean).map(s=>el('span',s)));
+  const chips=[...new Set([...(a.category||'').split(' / ').filter(Boolean),...(a.tags||[])])];
+  $('#tags').replaceChildren(...chips.map(s=>el('span',s)));
   favoriteState();
+  sourceInfo(a);
   filesFor(a);
   $('#src').disabled=!a.srcUrl;
+  $('#src').title=a.srcUrl?'Three.js 源码':'此模型仅提供 GLB，没有源码';
   $('#glb').disabled=!a.glbUrl;
   action=a.defaultAction;
   playing=true;
@@ -268,14 +293,22 @@ async function switchMode(next,keep=true) {
     $('#tracks').replaceChildren();
     $('#total').textContent=model.clips.length;
     const labels=new Map(current.animations.map(c=>[c.name,c.label]));
-    model.clips.forEach((c,i)=>{
-      const button=el('button');
-      button.append(icon(c.name),model.labels?.[c.name]||labels.get(c.name)||c.name||'动作 '+(i+1),el('small',+c.duration.toFixed(2)+' s'));
-      button.title=c.name;
-      button.onclick=()=>choose(i);
-      $('#tracks').append(button);
-    });
-    $('#motion').hidden=$('.transport').hidden=!model.clips.length;
+    if (model.clips.length) {
+      model.clips.forEach((c,i)=>{
+        const button=el('button');
+        button.append(icon(c.name),model.labels?.[c.name]||labels.get(c.name)||c.name||'动作 '+(i+1),el('small',+c.duration.toFixed(2)+' s'));
+        button.title=c.name;
+        button.onclick=()=>choose(i);
+        $('#tracks').append(button);
+      });
+    } else {
+      const note=el('p','此模型仅包含静态网格，没有内置动作。');
+      note.className='motionNote';
+      $('#tracks').append(note);
+      length=0;
+    }
+    $('#motion').hidden=false;
+    $('.transport').hidden=!model.clips.length;
     const index=model.clips.findIndex(c=>c.name===action);
     choose(Math.max(index,0),index===-1);
     $('#status').textContent='';
@@ -305,7 +338,7 @@ document.onkeydown=e=>{
   if(e.key==='ArrowRight'||e.key==='ArrowLeft') openAsset(results[results.indexOf(current)+(e.key==='ArrowRight'?1:-1)]);
 };
 try {
-  all=await (await fetch('./assets-index.json')).json();
+  all=await (await fetch('./assets-index.json',{cache:'no-store'})).json();
   filter();
   if(results.length===1) openAsset(results[0]);
   else browse();

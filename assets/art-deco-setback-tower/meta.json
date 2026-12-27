@@ -1,0 +1,29 @@
+{
+  "name": "装饰艺术退台塔楼",
+  "slug": "art-deco-setback-tower",
+  "category": "建筑城市",
+  "tags": [
+    "建筑城市",
+    "建筑",
+    "装饰艺术",
+    "高层",
+    "静态模型",
+    "polyfork.dev"
+  ],
+  "subtitle": "Art Deco Setback Tower",
+  "origin": "polyfork.dev",
+  "credit": "Polyfork",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "sourceUrl": "https://polyfork.dev/asset/art-deco-setback-tower-b3a788",
+  "sourceEntry": "",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.82,
+    0.35
+  ],
+  "actionViews": {}
+}

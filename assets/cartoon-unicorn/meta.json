@@ -1,0 +1,34 @@
+{
+  "name": "卡通独角兽",
+  "slug": "cartoon-unicorn",
+  "category": "动物生物",
+  "tags": [
+    "动物生物",
+    "动物",
+    "幻想",
+    "卡通",
+    "展示动画",
+    "mint.gg"
+  ],
+  "subtitle": "Cartoon Unicorn",
+  "origin": "mint.gg",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "sourceUrl": "https://mint.gg/free-3d-models/cartoon-unicorn",
+  "sourceEntry": "",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "defaultAction": "Turntable",
+  "animations": [
+    {
+      "name": "Turntable",
+      "label": "展示旋转（自动生成）",
+      "duration": 8
+    }
+  ],
+  "camera": [
+    0.82,
+    0.25
+  ],
+  "actionViews": {}
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Soldier",
+  "slug": "soldier",
+  "category": "角色人物",
+  "tags": [
+    "角色人物",
+    "角色",
+    "男性",
+    "士兵",
+    "带骨骼",
+    "带动画",
+    "three.js",
+    "three.js examples"
+  ],
+  "subtitle": "士兵",
+  "origin": "three.js examples",
+  "license": "见 three.js 仓库",
+  "licenseUrl": "https://github.com/mrdoob/three.js/blob/dev/examples/models/gltf/Soldier.glb",
+  "sourceUrl": "https://github.com/mrdoob/three.js/blob/dev/examples/models/gltf/Soldier.glb",
+  "sourceEntry": "",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "defaultAction": "Idle",
+  "animations": [
+    {
+      "name": "Idle",
+      "label": "待机"
+    },
+    {
+      "name": "Run",
+      "label": "奔跑"
+    },
+    {
+      "name": "TPose",
+      "label": "T 姿势"
+    },
+    {
+      "name": "Walk",
+      "label": "行走"
+    }
+  ],
+  "camera": [
+    0.82,
+    0.2
+  ],
+  "actionViews": {}
+}

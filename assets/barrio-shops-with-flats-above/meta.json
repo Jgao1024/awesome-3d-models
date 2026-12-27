@@ -1,0 +1,34 @@
+{
+  "name": "带楼上住宅的街区商铺",
+  "slug": "barrio-shops-with-flats-above",
+  "category": "建筑城市",
+  "tags": [
+    "建筑城市",
+    "建筑",
+    "商业",
+    "街区",
+    "带动画",
+    "polyfork.dev"
+  ],
+  "subtitle": "Barrio Shops with Flats Above",
+  "origin": "polyfork.dev",
+  "credit": "Polyfork",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "sourceUrl": "https://polyfork.dev/asset/barrio-shops-with-flats-80cfa7",
+  "sourceEntry": "",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "defaultAction": "tick",
+  "animations": [
+    {
+      "name": "tick",
+      "label": "招牌与晾衣摆动"
+    }
+  ],
+  "camera": [
+    0.82,
+    0.35
+  ],
+  "actionViews": {}
+}

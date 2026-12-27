@@ -1,0 +1,35 @@
+{
+  "name": "水瓶",
+  "slug": "water-bottle",
+  "category": "官方测试模型",
+  "tags": [
+    "官方测试模型",
+    "道具",
+    "Khronos",
+    "PBR",
+    "展示动画",
+    "Khronos glTF Sample Assets"
+  ],
+  "subtitle": "WaterBottle",
+  "origin": "Khronos glTF Sample Assets",
+  "credit": "Microsoft",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "sourceUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/WaterBottle",
+  "sourceEntry": "",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "defaultAction": "Turntable",
+  "animations": [
+    {
+      "name": "Turntable",
+      "label": "展示旋转（自动生成）",
+      "duration": 8
+    }
+  ],
+  "camera": [
+    0.82,
+    0.28
+  ],
+  "actionViews": {}
+}
