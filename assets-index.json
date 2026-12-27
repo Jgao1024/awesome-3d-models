@@ -2023,6 +2023,46 @@
     }
   },
   {
+    "name": "上海外滩海关大楼",
+    "slug": "shanghai-customs-house",
+    "category": "建筑 / 中国地标",
+    "tags": [
+      "建筑城市",
+      "建筑",
+      "上海",
+      "外滩",
+      "海关大楼",
+      "钟楼",
+      "中国地标",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Customs House · Shanghai, 1927",
+    "origin": "中国 · 上海黄浦",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.3,
+      0.11
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/shanghai-customs-house/src/model.js",
+    "glbUrl": "assets/shanghai-customs-house/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/shanghai-customs-house/preview.png",
+    "glbBytes": 1065944,
+    "stats": {
+      "triangles": 109334,
+      "meshes": 57,
+      "skins": 0
+    }
+  },
+  {
     "name": "上海迪士尼奇幻童话城堡",
     "slug": "shanghai-enchanted-storybook-castle",
     "category": "建筑 / 中国地标",
