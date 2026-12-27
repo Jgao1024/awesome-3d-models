@@ -15,7 +15,13 @@ const lerp=(a,b,t)=>a.map((v,i)=>mix(v,b[i],t));
 const sequence=(a,b,spacing)=>{const n=Math.max(1,Math.ceil((b-a)/spacing));return Array.from({length:n+1},(_,i)=>mix(a,b,i/n));};
 function table(rows,pos,col=1){
   if(pos<=rows[0][0])return rows[0][col];
-  for(let k=1;k<rows.length;k++)if(pos<=rows[k][0])return mix(rows[k-1][col],rows[k][col],(pos-rows[k-1][0])/(rows[k][0]-rows[k-1][0]));
+  for(let k=1;k<rows.length;k++)if(pos<=rows[k][0]){
+    const a=rows[k-1],b=rows[k],h=b[0]-a[0],t=(pos-a[0])/h,d=(b[col]-a[col])/h;
+    const slope=(p,q)=>(p*q<=0)?0:2*p*q/(p+q);
+    const d0=k>1?slope(d,(a[col]-rows[k-2][col])/(a[0]-rows[k-2][0])):d;
+    const d1=k+1<rows.length?slope(d,(rows[k+1][col]-b[col])/(rows[k+1][0]-b[0])):d;
+    return (2*t*t*t-3*t*t+1)*a[col]+(t*t*t-2*t*t+t)*h*d0+(-2*t*t*t+3*t*t)*b[col]+(t*t*t-t*t)*h*d1;
+  }
   return rows.at(-1)[col];
 }
 // Breadth curves at successive waterlines. A fine entrance, long parallel body
@@ -37,17 +43,17 @@ function wetWidth(x,level){
   const a=table(lv,level,1),b=table(lv,level,2);
   return waterPoint(clip((x-a)/(b-a),0,1),level,1)[2];
 }
-const PAL={
-  black:['Blue-black topside enamel',0x222931,.68,.09], red:['Dry red-oxide antifouling',0x813d32,.88,.025],
-  plate:['Steel lap in shadow',0x303940,.72,.1], seam:['Subtle shell plate butt',0x292f35,.76,.08], shelter:['Weathered ivory under the covered promenade',0x969a91,.84,.035], tape:['Ochre sheer line and lettering',0xbfa05d,.61,.15],
-  white:['Warm white marine enamel',0xe1ded3,.66,.075], shade:['Recessed white and sill',0xbcbcb5,.73,.07],
-  dark:['Sooted iron and black coating',0x22292e,.78,.10], soot:['Deep flue or sheltered cavity',0x141b20,.89,.035],
-  glass:['Weather-screen grey glass',0x586d74,.27,.23], glass2:['Grey-green shaded glazing',0x3c5158,.33,.19],
-  port:['Deadlight rim, rubbed steel',0x767770,.58,.24], brass:['Aged brass',0xa38753,.5,.44],
-  deck:['Scrubbed weather deck',0xc0a784,.88,0], deck2:['Alternate timber boards',0xb79c77,.9,0], join:['Plank caulking',0x74634e,.86,.025],
-  wood:['Oiled teak',0x825d3f,.67,.06], buff:['White Star buff, approximate',0xc59462,.73,.035],
-  buffSeam:['Funnel bands',0xb48760,.7,.08], wire:['Galvanised standing rigging',0x515756,.68,.24],
-  boat:['Lifeboat exterior enamel',0xddd8c9,.74,.05], canvas:['Stowed canvas and boat covers',0xbdb19a,.93,0],
+const PAL={ coal:['Coal-dust edge below rim',0x24292b,.68,.075],roof:['Painted light grey canvas over deckhouses',0xd8d9d2,.86,.02], sill:['Dark varnished teak glazing rebates',0x6c5644,.55,.08], anchor:['Painted forged iron',0x20272a,.6,.2],
+  black:['Blue-black topside enamel',0x111619,.43,.12], red:['Dry red-oxide antifouling',0x87352e,.69,.055],
+  plate:['Steel lap in shadow',0x1c2226,.54,.14], seam:['Subtle shell plate butt',0x1a1d21,.56,.10], shelter:['Weathered ivory under the covered promenade',0x707a7c,.77,.035], tape:['Ochre sheer line and lettering',0xbfa05d,.61,.15],
+  white:['Warm white marine enamel',0xf1f0eb,.58,.02], shade:['Recessed white and sill',0xcbd0cc,.66,.06],
+  dark:['Sooted iron and black coating',0x15191b,.52,.12], soot:['Deep flue or sheltered cavity',0x0e161b,.88,.015],
+  glass:['Weather-screen grey glass',0x34434a,.20,.22], glass2:['Grey-green shaded glazing',0x222c32,.28,.13],
+  port:['Deadlight rim, rubbed steel',0x363b3a,.59,.24], brass:['Aged brass',0xa38753,.5,.44],
+  deck:['Scrubbed weather deck',0xb8aa93,.88,0], deck2:['Alternate timber boards',0xb3a58f,.9,0], join:['Plank caulking',0x847a65,.86,.025],
+  wood:['Oiled teak',0x70533b,.65,.03], buff:['White Star buff, approximate',0xc18a52,.54,.04],
+  buffSeam:['Funnel bands',0xb78350,.57,.08], wire:['Galvanised standing rigging',0x75787a,.52,.23],
+  boat:['Lifeboat exterior enamel',0xe9e7df,.64,.03], canvas:['Stowed canvas and boat covers',0xd3d0c5,.91,0],
   bronze:['Dulled manganese bronze',0x9b7951,.54,.47], green:['Starboard running lamp',0x436f61,.36,.1],
   signalRed:['Port running lamp',0x99443c,.38,.1], light:['Deck lamp',0xd3bf92,.42,.15]
 };
@@ -69,6 +75,8 @@ export function createModel(){
   }
   function begin(name){end();part=new T.Group();part.name=name;root.add(part);bucket=new Map();}
   function geom(m,pts,idx){
+    // GLB stores float32; reject collapsed triangle tips in that exact precision.
+    pts=pts.map(p=>p.map(Math.fround));
     let t=bucket.get(m);if(!t)bucket.set(m,t={p:[],i:[]});const o=t.p.length/3;
     for(const p of pts)t.p.push(p[0],p[1],p[2]);
     // Equal end stations at stem/keel become one triangle, not zero-area faces.
@@ -98,7 +106,7 @@ export function createModel(){
     const out=ring(r),ids=[];if(!inner){for(let j=1;j<n-1;j++)ids.push(0,j,j+1);geom(m,out,ids);}
     else {for(let j=0;j<n;j++){let k=(j+1)%n;ids.push(j,k,n+k,j,n+k,n+j);}geom(m,out.concat(ring(inner)),ids);}
   }
-  const stations=sequence(0,1,.0125).concat(breadth.map(b=>b[0])).sort((a,b)=>a-b).filter((n,i,a)=>i===0||n-a[i-1]>.0001);
+  const stations=sequence(0,1,.00625).concat(breadth.map(b=>b[0])).sort((a,b)=>a-b).filter((n,i,a)=>i===0||n-a[i-1]>.0001);
   begin('Hull_RivetedShellAndSheer');
   for(const s of sides){
     for(const [mat,levels] of [['red',lv.filter(r=>r[0]<=WL).map(r=>r[0])],['black',[WL,13.5,16,19.73]]]){
@@ -114,18 +122,28 @@ export function createModel(){
       grid('seam',[[pos(x,borders[j]),pos(x+.023,borders[j])],[pos(x,borders[j+1]),pos(x+.023,borders[j+1])]],s<0);
     }
     const shadeBand=(m,x0,x1,base,offset,h,extra=0)=>grid(m,[offset,offset+h].map(d=>sequence(x0,x1,1.5).map(x=>[x,base(x)+d,s*(width(x)+extra)])),s<0);
-    shadeBand('tape',-H,H,cY,-.1,.16,.03);
+    shadeBand('tape',-H,H,cY,-.14,.22,.035);
   }
   const keel=stations.map(u=>waterPoint(u,0,1));grid('red',[keel.map(p=>[p[0],0,-p[2]]),keel]); 
   // Cambered weather decks, with lengthwise timber tones. Avoid a photo texture
   // (which would give changing resolution, and different source/GLB results).
   function deck(x0,x1,Y,W,material='deck',n=26,depth=.22){
-    const X=sequence(x0,x1,2.2);const at=(x,t,dy=0)=>[x,Y(x)+.105*(1-t*t)+dy,W(x)*t];
-    for(let j=0;j<n;j++){const a=2*j/n-1,b=2*(j+1)/n-1;grid(material==='deck'&&j%5===2?'deck2':material,[X.map(x=>at(x,a)),X.map(x=>at(x,b))],true);}
+    const X=sequence(x0,x1,2.55);const at=(x,t,dy=0)=>[x,Y(x)+.105*(1-t*t)+dy,W(x)*t];
+    // Staggered planks. Pale scrubbed wood instead of wide colored stripes.
+    const boards=material==='deck'?Math.min(84,Math.max(22,Math.ceil(W((x0+x1)/2)*2/.29))):n;
+    for(let j=0;j<boards;j++){const a=2*j/boards-1,b=2*(j+1)/boards-1;
+      grid(material==='deck'&&((j*7+j*j)%19===3||j%13===5)?'deck2':material,[X.map(x=>at(x,a)),X.map(x=>at(x,b))],true);
+      if(material==='deck'&&x1-x0<190&&j!==0){
+        const seam=.010/Math.max(1,W((x0+x1)/2));
+        grid('join',[X.map(x=>at(x,a,.004)),X.map(x=>at(x,a+seam,.004))],true);
+      }
+    }
     for(const s of sides)grid('shade',[X.map(x=>at(x,s,-depth)),X.map(x=>at(x,s))],s<0);
     for(const x of [x0,x1]){const w=W(x);if(w>.05)box('shade',x,Y(x)-depth/2,0,.05,depth,2*w);}
   }
-  deck(-H,H,cY,width);
+  deck(-H,H,cY,width,'roof',6);
+  deck(-96.37,-81.26,x=>cY(x)+.012,width,'deck');
+  deck(87.23,102.48,x=>cY(x)+.012,width,'deck');
   // Side shells on the two raised ends enclose the recessed forward & after wells.
   function raisedEnd(x0,x1){
     const X=sequence(x0,x1,1.1);
@@ -144,10 +162,17 @@ export function createModel(){
   function hullPort(x,v,s,r=.21){
     const w=wetWidth(x,v),d=.12,j=(wetWidth(x+d,v)-wetWidth(x-d,v))/(2*d);
     const e=mul(unit([1,0,s*j]),s),up=[0,1,0],nn=unit(cross(e,up));const p=[x,v+sheer(x)*clip((v-WL)/(19.73-WL),0,1),s*w],center=add(p,mul(nn,.04));
-    disk('port',center,e,up,r*1.23,10,r*.86);disk('soot',add(center,mul(nn,-.008)),e,up,r*.94,10);
+    disk('port',center,e,up,r*1.09,16,r*.86);disk('soot',add(center,mul(nn,.006)),e,up,r*.87,16);
   }
   for(const s of sides)for(const [h,x0,x1,pitch,r] of [[17.95,-114,116,2.08,.24],[15.17,-103,116,2.31,.214],[12.24,-102,111,2.87,.182]]){
     let n=0;for(let x=x0;x<x1;x+=pitch,n++){if((n%23===11||n%23===12)||(h<13&&((x>-56&&x<-43)||(x>36&&x<43))))continue;hullPort(x,h,s,r);}
+  }
+  for(const side of sides)for(const [x,h,doorW,doorH] of [[-77.5,17.0,1.8,1.85],[-70.6,17.0,1.45,1.82],[58.2,17.0,1.55,1.86],[-53,14.34,1.6,1.85],[73,14.3,1.55,1.81],[-100,17.2,1.9,1.82]]){
+    const z0=wetWidth(x,h),slope=(wetWidth(x+.1,h)-wetWidth(x-.1,h))/.2;
+    const pt=(u,v,extra=.046)=>[x+u,h+sheer(x)*clip((h-WL)/(19.73-WL),0,1)+v,side*(z0+slope*u+extra)];
+    const w=doorW/2,d=doorH/2;quad('plate',pt(-w,-d),pt(w,-d),pt(w,d),pt(-w,d));
+    quad('black',pt(-w+.075,-d+.075,.052),pt(w-.075,-d+.075,.052),pt(w-.075,d-.075,.052),pt(-w+.075,d-.075,.052));
+    line('port',[pt(.2,-.04,.083),pt(.45,-.04,.083)],.027,6);
   }
   // Paired bilge keels, visible when inspected from underneath.
   for(const s of sides){const X=sequence(-74,65,3.6);grid('red',[X.map(x=>[x,2.6,s*(wetWidth(x,2.6)-.03)]),X.map(x=>[x,2.17,s*(wetWidth(x,2.6)+.74*Math.min(1,(x+75)/9,(66-x)/9))])],s>0);}
@@ -185,42 +210,73 @@ export function createModel(){
     }
     // Glazed forward 192-foot A-deck screen. Geometry at the edge is
     // open aft: the viewer can look past the real columns to the inner wall.
-    const x0=-75.5,x1=x0+58.52,X=sequence(x0,x1,1.82);
+    const x0=-75.5,x1=x0+58.52,X=sequence(x0,x1,1.35);
     const outside=x=>AW(x)-.06;
-    for(const [a,b] of [[.0,.88],[2.49,2.84]])grid('white',[X.map(x=>[x,aY(x)+a,s*outside(x)]),X.map(x=>[x,aY(x)+b,s*outside(x)])],s<0);
+    for(const [a,b] of [[.0,1.00],[2.23,2.84]])grid('white',[X.map(x=>[x,aY(x)+a,s*outside(x)]),X.map(x=>[x,aY(x)+b,s*outside(x)])],s<0);
     for(let i=0;i<X.length-1;i++){
-      const x=(X[i]+X[i+1])*.5,w=X[i+1]-X[i];pane(i%7<3?'glass':'glass2',x,aY(x)+1.69,s,outside,w-.10,1.56,.00);
-      pane('white',X[i],aY(X[i])+1.68,s,outside,.115,1.79,.035);
+      const x=(X[i]+X[i+1])*.5,w=X[i+1]-X[i];const fw=x<-43?.34:.255;
+      pane(i%7<3?'glass':'glass2',x,aY(x)+1.62,s,outside,w-fw,1.17,.014);
+      pane('white',X[i],aY(X[i])+1.63,s,outside,fw,1.24,.026);
+      pane('shade',x,aY(x)+.999,s,outside,w-.050,.065,.040);
+      if(x<-46&&i%2===0)pane('white',x,aY(x)+1.61,s,outside,.055,1.14,.034);
     }
     // Slender columns, low white bulwark and three horizontal rails in the open portion.
-    const open=sequence(x1,66.25,2.69);
-    for(const x of open)box('white',x,(aY(x)+boatY(x))/2,s*(AW(x)-.16),.125,boatY(x)-aY(x),.19);
+    const open=sequence(x1,66.25,2.02);
+    for(const x of open)box('white',x,(aY(x)+boatY(x))/2,s*(AW(x)-.16),.165,boatY(x)-aY(x),.24);
     grid('white',[open.map(x=>[x,aY(x),s*AW(x)]),open.map(x=>[x,aY(x)+.49,s*AW(x)])],s<0);
     for(const h of [.76,1.05])line(h>1?'wood':'white',open.map(x=>[x,aY(x)+h,s*AW(x)]),h>1?.065:.035);
   }
   // Deckhouse front with wheelhouse windows, projecting bridge wings and
   // open wing cabs. Black apron under hood, individual mullions above sill.
-  const by=boatY(-75.7);box('white',-72.7,by+1.39,0,6.3,2.78,22.3);
-  for(let z=-10.26;z<=10.28;z+=1.58)box('glass2',-75.87,by+1.86,z,.09,1.14,1.4);
-  box('white',-72.99,by+2.88,0,6.9,.21,22.84);box('wood',-75.94,by+1.22,0,.14,.12,22.45);
-  // Front faces are pierced on all three levels; doors and bridge wing
-  // returns avoid a featureless stack of solid faces in a bow view.
-  for(const [xx,yy,w] of [[-81.36,cY(-81.25),9.65],[-77.12,bY(-77.0),9.0],[-74.11,aY(-74),8.00]]){
-    for(const z of sequence(-w,w,2.42))box('glass2',xx,yy+1.55,z,.062,.94,1.14);
-    box('wood',xx-.016,yy+1.05,0,.076,2.05,.82);
+  const by=boatY(-75.7),front=-76.4,wide=10.45;
+  // Navigational shelter sweeps around the ends; distinct front-pane frames,
+  // open wings and enclosed officers' deckhouse behind instead of a monolithic slab.
+  function bridgeX(z){const q=Math.abs(z)/wide;return front+1.70*Math.pow(q,4);}
+  const zrow=sequence(-wide,wide,.6);const sideRear=-69.35;
+  const ring=(y,edge=0)=>zrow.map(z=>[bridgeX(z)-edge,y,z*(1+edge*.04)]);
+  for(const [h0,h1,mat] of [[0,1.06,'white'],[1.06,2.38,'shade'],[2.38,2.72,'white']]){
+    grid(mat,[ring(by+h0),ring(by+h1)],false);
   }
-  for(const s of sides){for(const x of [-74.7,-72.9,-71.1])box('glass2',x,by+1.88,s*11.18,1.28,1.11,.055);
-    const z=s*12.54;box('white',-73.8,by+.22,z,3.75,.42,4.02);box('white',-75.5,by+.72,z,.27,.88,4.07);
-    box('wood',-75.5,by+1.18,z,.31,.09,4.12);box('white',-73.75,by+.76,s*14.48,3.6,.91,.18);
-    box('wood',-73.75,by+1.23,s*14.48,3.6,.09,.21);
-    box(s<0?'green':'signalRed',-74.2,by+1.43,s*14.50,.36,.25,.14);
+  const glassZ=sequence(-10.05,10.05,1.38);
+  for(let j=0;j<glassZ.length-1;j++){
+    const a=glassZ[j]+.08,b=glassZ[j+1]-.08,g=(z,h,e)=>[bridgeX(z)-e,by+h,z];
+    quad('sill',g(a,1.15,.033),g(b,1.15,.033),g(b,2.29,.033),g(a,2.29,.033));
+    quad(j%4===1?'glass':'glass2',g(a+.053,1.205,.042),g(b-.053,1.205,.042),g(b-.053,2.24,.042),g(a+.053,2.24,.042));
+    if(j>0)quad('white',g(a-.115,1.06,.048),g(a+.03,1.06,.048),g(a+.03,2.39,.048),g(a-.115,2.39,.048));
   }
-
+  grid('white',[ring(by,.19),zrow.map(z=>[sideRear,by,z*1.014])]);
+  const roof=ring(by+2.73,.29),rear=zrow.map(z=>[sideRear+.22,by+2.73,z*1.016]);grid('roof',[roof,rear],true);
+  line('white',roof.map(p=>[p[0],p[1]-.04,p[2]]),.105,7);
+  for(const ss of sides){
+    const zs=ss*wide,xx=bridgeX(zs);
+    quad('white',[xx,by,zs],[sideRear,by,zs],[sideRear,by+2.67,zs],[xx,by+2.67,zs]);
+    for(let x=xx+.7;x<sideRear-.54;x+=1.22)box('glass2',x,by+1.79,zs+ss*.024,1.03,1.02,.045);
+    const zz=ss*12.24;
+    box('white',-73.75,by+.14,zz,4.3,.29,4.22);
+    const r=[[xx-.34,by+.18,zs],[xx-.24,by+.18,ss*13.8],[-74.5,by+.18,ss*14.47],[-71.40,by+.18,ss*14.47]];
+    for(let i=1;i<r.length;i++){
+      const a=r[i-1],b=r[i];
+      quad('white',a,b,add(b,[0,.92,0]),add(a,[0,.92,0]));
+      line('wood',[add(a,[0,.95,0]),add(b,[0,.95,0])],.065,6);
+    }
+    box(ss<0?'green':'signalRed',-74.2,by+1.29,ss*14.48,.30,.24,.14);
+    // Angular glazed returns on the bridge deck ends, as on the 1912 photos.
+    const by2=bY(-77.0);
+    quad('glass2',[-77.04,by2+1.34,ss*8.4],[-77.04,by2+1.34,ss*12.35],[-77.04,by2+2.32,ss*12.35],[-77.04,by2+2.32,ss*8.4]);
+    for(let z=8.4;z<12.4;z+=.83)box('white',-77.10,by2+1.82,ss*z,.062,1.06,.11);
+    const ay=aY(-74);
+    quad('glass2',[-74.19,ay+1.21,ss*7.9],[-74.19,ay+1.21,ss*12.22],[-74.19,ay+2.4,ss*12.22],[-74.19,ay+2.4,ss*7.9]);
+    for(let z=8.1;z<12.2;z+=.9)box('white',-74.22,ay+1.8,ss*z,.062,1.25,.12);
+  }
+  for(const [xx,yy,w] of [[-81.36,cY(-81.25),9.65],[-77.12,bY(-77.0),7.0],[-74.11,aY(-74),6.4]]){
+    for(const z of sequence(-w,w,2.42))box('glass2',xx,yy+1.55,z,.062,.94,1.06);
+    box('wood',xx-.016,yy+1.05,0,.076,2.05,.78);
+  }
 
   begin('WeatherDecks_FittingsAndFurniture');
   // Enclosed deckhouses on the boat deck, with individually glazed windows,
   // inset doors, a restrained roof overhang and raised coamings.
-  function topHouse(x0,x1,z,w,h,typ='deck'){
+  function topHouse(x0,x1,z,w,h,typ='roof'){
     const x=(x0+x1)*.5,y=boatY(x),d=x1-x0;
     box('white',x,y+h/2,z,d,h,w);box('shade',x,y+.18,z,d+.05,.36,w+.06);
     box('white',x,y+h+.065,z,d+.37,.16,w+.31);box(typ,x,y+h+.158,z,d+.19,.05,w+.15);
@@ -301,6 +357,14 @@ export function createModel(){
     box('glass2',x+dir*.812,y+2.40,z,.055,.57,.90);
   }
   for(const s of sides){crane(-83.3,cY(-83.3)+.1,s*7.65,-1);crane(90.1,cY(90.1)+.1,s*7.45,1);crane(104.3,bY(104.3)+.1,s*6.65,-1);crane(72.4,aY(72.4)+.1,s*11.42,1);}
+  function deckLight(x,y,z,dir){upright('shade',x,y,z,1.27,.046,.041,7);rod('white',[x,y+1.22,z],[x+.28*dir,y+1.22,z],.039,.039,7);box('light',x+.30*dir,y+1.15,z,.18,.17,.19);}
+  for(const ss of sides)for(let x=-61;x<66;x+=9.7)deckLight(x,boatY(x)+.10,ss*10.06,ss);
+  for(const ss of sides){
+    for(const x of [-63,-51,-28,-12,13,27,40,53,66]){const y=boatY(x);box('white',x,y+.27,ss*7.95,1.18,.52,.71);box('dark',x,y+.55,ss*7.95,1.08,.08,.57);}
+    // Small boat-deck bulkhead posts and doors, with proper rails near edges.
+    for(let x=-70;x<=66;x+=6.72){const y=boatY(x);box('shade',x,y+.1,ss*10.7,.66,.20,.58);line('white',[[x,y+.2,ss*10.7],[x,y+.64,ss*10.7]],.055,7);}
+  }
+  for(const x of [-117,-109]){const y=bY(x);upright('anchor',x,y+.1,0,.78,.30,.36,12);upright('plate',x,y+.87,0,.11,.39,.37,12);}
   // Light docking bridge across the poop, with a pair of telegraph pedestals.
   const dock=bY(106.0);for(const z of [-8,-3.8,3.8,8])rod('white',[106.5,dock+.05,z],[106.5,dock+2.14,z],.13,.105);
   box('white',106.5,dock+2.26,0,2.26,.25,17.7);box('deck',106.5,dock+2.42,0,2.23,.08,17.64);
@@ -312,20 +376,20 @@ export function createModel(){
   const funnels=[-60.9,-25.4,10.1,45.6];
   const ovalR=(cx,base,y,rx,rz)=>Array.from({length:33},(_,i)=>[cx+(y-base)/6+rx*Math.cos(TAU*i/32),y,rz*Math.sin(TAU*i/32)]);
   for(let j=0;j<4;j++){
-    const cx=funnels[j],base=boatY(cx)+(j===0?2.76:2.09),top=50.72,rx=3.77,rz=2.87;
+    const cx=funnels[j],base=boatY(cx)+(j===0?2.76:2.09),top=51.65,rx=3.77,rz=2.92;
     const shell=(m,y1,y2,a,b,c=a,d=b,rev=false)=>grid(m,[ovalR(cx,base,y1,a,b),ovalR(cx,base,y2,c,d)],!rev);
     shell('white',base-.68,base+.06,rx+.48,rz+.46);
-    shell('buff',base+.04,top-5.62,rx,rz);shell('dark',top-5.62,top,rx,rz);
+    shell('buff',base+.04,top-5.49,rx,rz);shell('coal',top-5.49,top-5.29,rx,rz);shell('dark',top-5.29,top,rx,rz);
     shell('plate',top-.22,top+.005,rx+.07,rz+.07);shell('dark',top+.005,top+.005,rx+.07,rz+.07,rx-.32,rz-.31);
     shell('soot',top-3.15,top+.005,rx-.32,rz-.31,rx-.32,rz-.31,true);
     let inside=ovalR(cx,base,top-3.10,rx-.32,rz-.31);geom('soot',inside.slice(0,-1),Array.from({length:30},(_,k)=>[0,k+2,k+1]).flat());
-    for(let y=base+2.46;y<top-5.75;y+=2.48)shell('buffSeam',y,y+.072,rx+.022,rz+.022);
+    for(let y=base+2.46;y<top-5.75;y+=2.48)shell('buffSeam',y,y+.042,rx+.012,rz+.012);
     for(const z of [-.82,.82]){const xx=cx+(top-base)/6;line('dark',[[xx-rx*.74,top-1.13,z],[xx+rx*.72,top-1.13,z]],.102,6);}
     for(const d of [-1,1]){const y2=top+(j===3?-.55:.25);rod('buffSeam',[cx+d*(rx+.15),base+.08,0],[cx+(y2-base)/6+d*(rx+.15),y2,0],.125,.119,9);}
     if(j<3){const yy=top-7.6;const q=[cx+(yy-base)/6-rx-.27,yy,0];for(const z of [-.39,0,.39])upright('brass',q[0],q[1],z,.67,.12,.17);}
     for(const s of sides)for(const d of [-1,1]){
       const up=top-6.2;const r=[cx+(up-base)/6+d*rx*.62,up,s*rz*.80],foot=[cx+d*8.3,boatY(cx+d*8.3)+.15,s*8.18];
-      line('wire',[r,foot],.057,6);
+      line('wire',[r,foot],.009,6);
     }
   }
   begin('Twenty_Boats_and_Welin_Davits');
@@ -339,27 +403,27 @@ export function createModel(){
       const mk=(height,breadth)=>tvalues.map(t=>[x+t*len/2,y+height+sheerB(t),z+side*half*breadth*profile(t)]);
       if(collapsed){grid('canvas',[mk(.06,.78),mk(.34,1)],side<0);grid('wood',[mk(.32,1),mk(.43,1)],side<0);}
       else{
-        grid('boat',[mk(.04,.08),mk(.30,.58),mk(.72,.9),mk(1.02,1)],side<0);
-        grid('wood',[mk(1.01,1.01),mk(1.13,1.012)],side<0);grid('canvas',[mk(.5,.55),mk(1.0,.94)],side>0);
+        grid('boat',[mk(.02,.07),mk(.22,.51),mk(.65,.88),mk(1.15,1)],side<0);
+        grid('wood',[mk(1.13,1.00),mk(1.19,1.009)],side<0);grid('canvas',[mk(.5,.55),mk(1.12,.94)],side>0);
       }
     }
     for(const t of (collapsed?[-.56,-.22,.22,.56]:[-.66,-.43,-.19,.05,.29,.53,.72])){
       const depth=half*profile(t)*1.78;box('wood',x+t*len/2,y+(collapsed?.42:.85),z,.22,.11,Math.max(.2,depth));
     }
-    if(covered||collapsed){for(const s of sides){grid('canvas',[tvalues.map(t=>[x+t*len/2,y+(collapsed?.43:1.06)+sheerB(t),z+s*half*profile(t)*.97]),tvalues.map(t=>[x+t*len/2,y+(collapsed?.48:1.26)+sheerB(t),z])],s<0);}
-      for(const t of [-.64,-.24,.24,.64])line('join',[[x+t*len/2,y+(collapsed?.45:1.08)+sheerB(t),z-half*profile(t)*.96],[x+t*len/2,y+(collapsed?.50:1.28)+sheerB(t),z],[x+t*len/2,y+(collapsed?.45:1.08)+sheerB(t),z+half*profile(t)*.96]],.034,5);
+    if(covered||collapsed){for(const s of sides){grid('canvas',[tvalues.map(t=>[x+t*len/2,y+(collapsed?.43:1.17)+sheerB(t),z+s*half*profile(t)*.97]),tvalues.map(t=>[x+t*len/2,y+(collapsed?.48:1.38)+sheerB(t),z])],s<0);}
+      for(const t of [-.64,-.24,.24,.64])line('join',[[x+t*len/2,y+(collapsed?.45:1.19)+sheerB(t),z-half*profile(t)*.96],[x+t*len/2,y+(collapsed?.50:1.4)+sheerB(t),z],[x+t*len/2,y+(collapsed?.45:1.19)+sheerB(t),z+half*profile(t)*.96]],.034,5);
     }else {for(const t of [-.70,0,.68]){const d=half*profile(t);box('deck2',x+t*len/2,y+.48,z,.57,.10,1.1*d);}}
   }
   for(const s of sides){
     const configs=[[-68.2,7.62,'cutter'],[-57.7,9.14,'ordinary'],[-46.5,9.14,'ordinary'],[-35.3,9.14,'ordinary'],[27.4,9.14,'ordinary'],[38.7,9.14,'ordinary'],[50.0,9.14,'ordinary'],[61.3,9.14,'ordinary']];
     for(const [n,[x,len,style]] of configs.entries()){
       const y=boatY(x),out=style==='cutter'?13.74:11.95,z=s*out,w=style==='cutter'?2.26:2.74;
-      lifeboat(x,y+.59,z,len,w,style, n===2||n===5||n===6);
+      lifeboat(x,y+.82,z,len,w,style,style==='ordinary');
       for(const end of [-1,1]){
         const px=x+end*len*.375,iz=s*(out-1.38),oz=s*out;
         upright('shade',px,y+.04,iz,1.48,.21,.16);
         const path=[[px,y+1.20,iz],[px+end*.04,y+1.98,iz+s*.10],[px+end*.15,y+2.52,iz+s*.37],[px+end*.22,y+2.78,oz-s*.37],[px+end*.16,y+2.79,oz],[px+end*.06,y+2.57,oz+.03*s]];
-        line('white',path,.103,7);rod('wire',path.at(-1),[px,y+1.57,oz],.034,.034,5);
+        line('white',path,.082,7);rod('wire',path.at(-1),[px,y+1.83,oz],.009,.009,5);
         box('wood',px,y+.35,oz,.37,.53,1.48);
       }
     }
@@ -382,14 +446,14 @@ export function createModel(){
   for(const s of sides)for(const x of [-102,112])cowl(x,bY(x)+.12,s*3.35,.92,x<0?1:-1);
   for(const s of sides){
     // Shell hawse aperture and the distinctive dark bow anchor seated against the shell.
-    const xx=-121.2,level=17.5,J=(wetWidth(xx+.08,level)-wetWidth(xx-.08,level))/.16;
+    const xx=-125.0,level=17.38,J=(wetWidth(xx+.08,level)-wetWidth(xx-.08,level))/.16;
     const e=unit(mul([1,0,s*J],s)),f=[0,1,0],nn=unit(cross(e,f)),p=[xx,level+sheer(xx)*.76,s*(wetWidth(xx,level)+.13)];
-    disk('plate',p,e,f,.83,20);disk('soot',add(p,mul(nn,.025)),e,f,.63,20);
+    disk('anchor',p,e,f,.95,24);disk('soot',add(p,mul(nn,.025)),e,f,.76,24);
     const anchorBase=add(add(p,mul(nn,.18)),[-.57,-2.01,0]);
-    rod('dark',add(p,mul(nn,.16)),anchorBase,.17,.145,8);
+    rod('anchor',add(p,mul(nn,.16)),anchorBase,.23,.18,12);
     for(const dx of [-1,1]){
       const a=add(anchorBase,mul(e,dx*.34)),b=add(add(anchorBase,mul(e,dx*1.15)),[0,.36,0]);
-      line('dark',[anchorBase,a,b],.18,8);
+      line('anchor',[anchorBase,a,b],.22,10);
       const tip=add(add(anchorBase,mul(e,dx*1.31)),[0,.91,0]);
       geom('plate',[b,add(b,mul(e,dx*.38)),tip,add(b,mul(nn,.30))],[0,1,2,0,2,3,1,3,2]);
     }
@@ -403,31 +467,36 @@ export function createModel(){
   for(let i=0;i<2;i++){
     const [x,y,top]=mastDefs[i],aft=(h)=>x+(h-y)/6.4;
     const start=[x,y,0],q1=[aft(y+16),y+16,0],q2=[aft(top-8),top-8,0],q3=[aft(top),top,0];
-    rod('buffSeam',start,q1,.68,.48,16);rod('buffSeam',q1,q2,.48,.24,14);rod('wood',q2,q3,.245,.105,12);
-    const footY=i?bY(x):bY(x);upright('shade',x,footY+.04,0,.35,.9,.73);
+    rod('buffSeam',start,q1,.52,.37,16);rod('buffSeam',q1,q2,.37,.19,14);rod('buffSeam',q2,q3,.19,.075,12);
+    const footY=bY(x);upright('shade',x,footY+.04,0,.35,.9,.73);
     for(const h of [y+8,y+14,top-15])upright('dark',aft(h),h,0,.14,h>50?.326:.54);
     for(const ss of sides){
       const high=[aft(top-9.9),top-9.9,ss*.16],mid=[aft(y+20),y+20,ss*.29];
-      const j=i?90:-87;line('wire',[high,[j,cY(j)+.29,ss*(width(j)-.55)]],.062,6);
-      line('wire',[mid,[j+ss*.85,cY(j)+.25,ss*(width(j)-.63)]],.065,6);
-      line('wire',[[aft(top-17),top-17,ss*.14],[i?100:-112,i?cY(100)+.18:bY(-112)+.24,ss*(i?6:4.1)]],.049,5);
+      const j=i?90:-87;line('wire',[high,[j,cY(j)+.29,ss*(width(j)-.55)]],.012,6);
+      line('wire',[mid,[j+ss*.85,cY(j)+.25,ss*(width(j)-.63)]],.012,6);
+      line('wire',[[aft(top-17),top-17,ss*.14],[i?100:-112,i?cY(100)+.18:bY(-112)+.24,ss*(i?6:4.1)]],.009,5);
     }
     const cap=[aft(top),top,0],susp=[aft(top-2),top-2,0],boomx=aft(top-4.4),yy=top-4.4;
-    rod('wood',[boomx,yy,-2.35],[boomx,yy,2.35],.091,.091,7);for(const s of sides)line('wire',[susp,[boomx,yy,s*2.30]],.036,5);
-    mastTops.push([boomx,yy]);line('wire',[cap,i?[129,bY(129)+.4,0]:[-132.6,bY(-132.6)+.5,0]],.065,6);
+    const endpoint=boomx+(i?-1:1)*10.2, aerialY=yy-.61;
+    rod('wire',[endpoint,aerialY,-2.21],[endpoint,aerialY,2.21],.027,.027,7);
+    for(const s of sides)line('wire',[susp,[endpoint,aerialY,s*2.14]],.008,5);
+    // Short cargo derricks and very slender hoist/standing lines below.
+    if(i===0)for(const s of sides){const a=[x+.63,y+4.5,0],b=[x+10.0,y+1.0,s*4.2];rod('white',a,b,.15,.11,9);line('wire',[[aft(y+14),y+14,0],b],.008,5);}
+    if(i===1)for(const s of sides){const a=[x+.3,y+5.9,0],b=[x+8,y+.8,s*5.1];rod('white',a,b,.13,.10,8);line('wire',[[aft(y+15),y+15,0],b],.008,5);}
+    mastTops.push([endpoint,aerialY]);line('wire',[[aft(top-16.4),top-16.4,0],i?[129,bY(129)+.4,0]:[-132.6,bY(-132.6)+.5,0]],.012,6);
     if(!i){
-      const h=39.5,mx=aft(h)-.59;upright('buffSeam',mx,h,0,.43,.60,1.04,20);upright('buff',mx,h+.4,0,1.13,1.02,1.07,20);upright('wood',mx,h+1.51,0,.15,1.12,1.11,20);
+      const h=39.5,mx=aft(h)-.59;upright('white',mx,h,0,.43,.60,.94,24);upright('white',mx,h+.4,0,1.13,.92,.97,24);upright('white',mx,h+1.51,0,.10,1.01,1.0,24);
       // A crow's nest was on the foremast only.
       for(const h0 of [h+1.47,h+1.69])rod('dark',[mx-.53,h0,-.04],[mx-.53,h0,.04],.09,.09,5);
     }
   }
   for(const z of [-2.13,-.71,.71,2.13]){
-    const pts=sequence(0,1,.1).map(t=>[mix(mastTops[0][0],mastTops[1][0],t),mix(mastTops[0][1],mastTops[1][1],t)-1.65*4*t*(1-t),z]);line('wire',pts,.050,5);
+    const pts=sequence(0,1,.1).map(t=>[mix(mastTops[0][0],mastTops[1][0],t),mix(mastTops[0][1],mastTops[1][1],t)-1.65*4*t*(1-t),z]);line('wire',pts,.0034,6);
   }
-  for(const z of [-.71,.71])line('wire',[[-46.0,mastTops[0][1]-1.15,z],[-47.2,boatY(-47.2)+3.27,z]],.037,5);
+  for(const z of [-.71,.71])line('wire',[[-46.0,mastTops[0][1]-1.15,z],[-47.2,boatY(-47.2)+3.27,z]],.0058,5);
   // Small red house pennant, with a white star made of original vector faces.
   // Its pose, like the set of the running rigging, is illustrative.
-  const pos=[mastTops[1][0]+.46,72.40,0];
+  const pos=[mastDefs[1][0]+(72.40-mastDefs[1][1])/6.4+.035,72.40,0];
   function flagPoint(u,v,back=0){return [pos[0]+u*2.55,pos[1]-v*1.02+.095*Math.sin(u*3.4),.18*Math.sin(u*4.9)+back];}
   const flag=[flagPoint(0,0),flagPoint(.42,.02),flagPoint(1,0),flagPoint(.75,.5),flagPoint(1,1),flagPoint(.42,.98),flagPoint(0,1)];
   geom('signalRed',flag,[0,1,5,0,5,6,1,2,3,1,3,5,5,3,4]);

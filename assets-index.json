@@ -1702,18 +1702,18 @@
     "defaultAction": "",
     "animations": [],
     "camera": [
-      -0.46,
-      0.24
+      -0.72,
+      0.1
     ],
     "actionViews": {},
     "srcUrl": "assets/rms-titanic/src/model.js",
     "glbUrl": "assets/rms-titanic/model.glb",
     "motionsUrl": null,
     "previewUrl": "assets/rms-titanic/preview.png",
-    "glbBytes": 3336212,
+    "glbBytes": 5548680,
     "stats": {
-      "triangles": 99289,
-      "meshes": 66,
+      "triangles": 170857,
+      "meshes": 74,
       "skins": 0
     }
   },
