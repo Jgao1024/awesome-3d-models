@@ -1,0 +1,33 @@
+{
+  "name": "北京故宫太和殿",
+  "slug": "hall-of-supreme-harmony",
+  "category": "建筑 / 中国古建",
+  "tags": [
+    "建筑城市",
+    "建筑",
+    "古建筑",
+    "中国古建",
+    "中国",
+    "北京",
+    "故宫",
+    "太和殿",
+    "地标",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Hall of Supreme Harmony · Forbidden City",
+  "origin": "中国 · 北京故宫｜公开建筑资料原创建模",
+  "sourceUrl": "https://www.dpm.org.cn/explore/building/236465.html",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.13,
+    0.14
+  ],
+  "actionViews": {}
+}
