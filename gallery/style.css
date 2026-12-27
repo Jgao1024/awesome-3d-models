@@ -70,6 +70,8 @@ h1{font-size:21px;letter-spacing:.3px;margin:0;line-height:1.35}
 #favorite[aria-pressed=true] svg,#grid div>svg:last-child:not(:only-child){color:#fa385b;fill:currentColor}
 #subtitle{margin-top:4px;color:var(--muted);font-size:14px}
 #tags{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0 22px}
+#tags .category-link{display:inline-flex;text-decoration:none}
+#tags .category-link:hover span,#tags .category-link:focus-visible span{color:var(--blue);text-decoration:underline}
 #tags span{border-radius:6px;background:#e9e9ee;color:#626771;padding:4px 9px;font-size:12px;white-space:nowrap}
 article section,dl{margin:0 0 22px}
 h2{font-size:13px;margin:0 0 9px;font-weight:620;display:flex;align-items:center;gap:8px}

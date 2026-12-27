@@ -171,6 +171,8 @@ export function viewer(canvas, invalidate=()=>{}) {
     });
     model=null;
     clip=action=null;
+    // 离开模型或切换深层链接时立即清除上一模型的绘图缓冲区。
+    renderer.clear();
   }
   function show(next,asset,keepView=false) {
     clear();

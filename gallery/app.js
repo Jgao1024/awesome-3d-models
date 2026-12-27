@@ -1,6 +1,7 @@
 import { settings, capabilities, plot, playhead, inspect } from './settings.js';
-import { albums } from './albums.js';
+import { albums } from './albums.js?v=20261227-3';
 import { icon } from './icons.js';
+import { home, parseRoute, routeHash, categoryNames } from './routes.js';
 
 
 const $ = selector => document.querySelector(selector);
@@ -15,18 +16,73 @@ const favoriteKey = 'model-gallery:favorites';
 let favorites = new Set();
 try { favorites = new Set(JSON.parse(localStorage.getItem(favoriteKey) || '[]')); } catch {}
 const collections = [
-  {name:'所有模型', icon:'cube', match:()=>true},
-  {name:'个人收藏', icon:'heart', match:a=>favorites.has(a.slug)},
-  {name:'带有动画', icon:'film', match:a=>a.animations.length>0},
-  {name:'静态模型', icon:'cube', match:a=>!a.animations.length},
-  {name:'带骨骼角色', icon:'bone', match:a=>(a.stats?.skins||0)>0},
-  {name:'有源码', icon:'code', match:a=>!!a.srcUrl},
-  {name:'仅 GLB', icon:'file', match:a=>!a.srcUrl},
-  ...albums
+  {type:'category', id:'all', name:'所有模型', icon:'cube', match:()=>true},
+  {type:'category', id:'favorites', name:'个人收藏', icon:'heart', match:a=>favorites.has(a.slug)},
+  {type:'category', id:'animated', name:'带有动画', icon:'film', match:a=>a.animations.length>0},
+  {type:'category', id:'static', name:'静态模型', icon:'cube', match:a=>!a.animations.length},
+  {type:'category', id:'rigged', name:'带骨骼角色', icon:'bone', match:a=>(a.stats?.skins||0)>0},
+  {type:'category', id:'source', name:'有源码', icon:'code', match:a=>!!a.srcUrl},
+  {type:'category', id:'glb', name:'仅 GLB', icon:'file', match:a=>!a.srcUrl},
+  ...albums.map(album=>({...album,type:'album'}))
 ];
 let all=[], results=[], collection=collections[0], current, view, model;
 let mode='src', request=0, action='', elapsed=0, length=0, playing=true, frame=0;
 let prefs, selected;
+let ready=false, appliedHash=null;
+const listRoute = () => ({type:collection.type,id:collection.id,q:$('#query').value});
+function findCollection(route) {
+  if (route?.type === 'classification') {
+    const match = a => a.category === route.id || categoryNames(a).includes(route.id);
+    return all.some(match) ? {type:route.type,id:route.id,name:route.id,match} : null;
+  }
+  return collections.find(c=>c.type===route?.type && c.id===route.id);
+}
+function restoreList(route) {
+  const item=findCollection(route) || collections[0];
+  collection=item;
+  $('#query').value=item.type===route?.type && item.id===route?.id ? route.q : '';
+  filter();
+}
+function dismissRouteOverlays() {
+  document.body.classList.remove('overlay');
+  if ($('dialog').open) $('dialog').close();
+  showInfo(false);
+}
+// 模型 URL 与打开它的相册/搜索无关；本次浏览的返回上下文保存在当前历史项。
+// 复制模型链接给别人不会携带私人收藏或搜索条件。
+function applyRoute() {
+  if (!ready) return;
+  let route=parseRoute(location.hash);
+  const asset=route?.type==='model' && all.find(a=>a.slug===route.id);
+  if (!asset && !findCollection(route)) route=home();
+  const hash=routeHash(route);
+  if (location.hash!==hash) history.replaceState(asset && history.state?.galleryModel===asset.slug ? history.state : null,'',hash);
+  // 历史遍历可能同时触发 popstate 和 hashchange。避免重复加载同一个模型。
+  if (appliedHash===hash) return;
+  appliedHash=hash;
+  dismissRouteOverlays();
+  if (asset) {
+    const state=history.state;
+    const back=state?.galleryModel===asset.slug ? parseRoute(state.galleryReturn || '') : home();
+    restoreList(findCollection(back)?back:home());
+    renderAsset(asset);
+  } else {
+    restoreList(route);
+    browse();
+  }
+}
+function navigate(route,replace=false) {
+  if (!ready) return;
+  const hash=routeHash(route);
+  if (location.hash===hash) { applyRoute(); return; }
+  const state=route.type==='model' ? {galleryModel:route.id,galleryReturn:routeHash(listRoute())} : null;
+  history[replace?'replaceState':'pushState'](state,'',hash);
+  applyRoute();
+}
+const returnToList = () => navigate(listRoute());
+function openAsset(asset) {
+  if (asset) navigate({type:'model',id:asset.slug});
+}
 function configure(){
   capabilities(model);
   if(model) view.configure(prefs);
@@ -56,7 +112,7 @@ function navigation() {
   for (const item of collections) {
     const button=el('button');
     const items=all.filter(item.match);
-    pressed(button,item===collection);
+    pressed(button,item.type===collection.type && item.id===collection.id);
     if (item.icon || !items[0]?.previewUrl) button.append(icon(item.icon||'album'));
     else {
       const preview=el('img');
@@ -66,10 +122,8 @@ function navigation() {
     }
     button.append(item.name,el('small',items.length));
     button.onclick=()=>{
-      collection=item;
       document.body.classList.remove('overlay');
-      $('#query').value='';
-      browse();
+      navigate({type:item.type,id:item.id,q:''});
     };
     $(item.icon?'#library':'#albums').append(button);
   }
@@ -84,7 +138,7 @@ function filter() {
   navigation();
 }
 function layout(detail) {
-  $('#empty').hidden=!!results.length;
+  $('#empty').hidden=detail || !!results.length;
   $('#modes').hidden=!detail;
   $('#detail').hidden=!detail;
   $('#grid').hidden=detail;
@@ -96,11 +150,12 @@ function browse() {
   ++request;
   stopFrame();
   view?.clear();
+  current=null;
   model=null;
   selected=null;
   configure();
-  filter();
   layout(false);
+  document.title=collection.id==='all' ? '模型图库' : collection.name+' · 模型图库';
   $('#empty').textContent=$('#query').value?'没有匹配的模型':'这里还没有模型';
   $('#grid').replaceChildren();
   for (const asset of results) {
@@ -119,14 +174,15 @@ function browse() {
     $('#grid').append(button);
   }
 }
-$('#gridBtn').onclick=browse;
+$('#gridBtn').onclick=returnToList;
 $('#inspector').onclick=()=>{
   if(!$('#insights').hidden){showInfo(false);return;}
   const hidden=$('#detail').classList.toggle('wide');
   $('#inspector').title=hidden?'显示详情栏':'收起详情栏';
   $('#inspector').setAttribute('aria-expanded',!hidden);
 };
-$('#query').oninput=browse;
+// 连续输入只替换当前列表历史项；从模型详情开始搜索时保留模型历史。
+$('#query').oninput=()=>navigate(listRoute(),!current);
 $('#query').onkeydown=e=>{ if(e.key==='Enter' && results.length) openAsset(results[0]); };
 
 function favoriteState() {
@@ -140,7 +196,7 @@ $('#favorite').onclick=()=>{
   try { localStorage.setItem(favoriteKey,JSON.stringify([...favorites])); } catch {}
   favoriteState();
   filter();
-  if (!results.includes(current)) browse();
+  if (!results.includes(current) && collection.id==='favorites' && collection.type==='category') returnToList();
 };
 
 async function readText(url,title) {
@@ -197,14 +253,34 @@ function sourceInfo(a) {
     box.append(link);
   }
 }
-function openAsset(a) {
-  if (!a) return;
+function renderAsset(a) {
+  view?.clear();
+  model=null;
+  selected=null;
   current=a;
+  document.title=a.name+' · 模型图库';
+  $('article dl').replaceChildren();
   layout(true);
   $('h1').textContent=a.name;
   $('#subtitle').textContent=a.subtitle||'';
-  const chips=[...new Set([...(a.category||'').split(' / ').filter(Boolean),...(a.tags||[])])];
-  $('#tags').replaceChildren(...chips.map(s=>el('span',s)));
+  const names=categoryNames(a);
+  const chips=[...new Set([...names,...(a.tags||[])])];
+  $('#tags').replaceChildren(...chips.map(name=>{
+    const chip=el('span',name);
+    if (!names.includes(name)) return chip;
+    const route={type:'classification',id:name};
+    const link=el('a');
+    link.className='category-link';
+    link.href=routeHash(route);
+    link.title='查看分类：'+name;
+    link.append(chip);
+    link.onclick=e=>{
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button!==0) return;
+      e.preventDefault();
+      navigate(route);
+    };
+    return link;
+  }));
   favoriteState();
   sourceInfo(a);
   filesFor(a);
@@ -276,11 +352,22 @@ async function switchMode(next,keep=true) {
   $('#motion').hidden=$('.transport').hidden=true;
   $('#status').textContent='加载中…';
   try {
-    const { viewer, readModel } = await import('./viewer.js');
+    const { viewer, readModel } = await import('./viewer.js?v=20261227-3');
     if (id!==request) return;
     view??=viewer($('canvas'),invalidate);
-    const loaded=await readModel(current,mode);
-    if(id!==request) return;
+    const loaded=await readModel(current,next);
+    if(id!==request) {
+      // 路由已切走，释放迟到的加载结果，不允许它覆盖当前详情。
+      loaded.root.traverse(o=>{
+        if (!o.isMesh) return;
+        o.geometry?.dispose();
+        for (const mat of [].concat(o.material)) {
+          for (const value of Object.values(mat)) if (value?.isTexture) value.dispose();
+          mat.dispose();
+        }
+      });
+      return;
+    }
     model=loaded;
     view.show(model,current,previous);
     selected=null;
@@ -326,22 +413,28 @@ $('#glb').onclick=()=>switchMode('glb');
 $('#play').onclick=()=>{playing=!playing;playback();};
 $('#seek').oninput=e=>{playing=false;elapsed=length*e.target.value/1000;playback();};
 document.onkeydown=e=>{
-  if($('dialog').open || e.target.matches('input,select')) return;
+  if($('dialog').open || e.target.matches?.('input,select')) return;
   if(e.key==='Escape') {
     if($('#settings').matches(':popover-open')) return;
     if(!$('#insights').hidden) showInfo(false);
     else if(document.body.classList.contains('overlay')) showMenu();
-    else browse();
+    else if(current) returnToList();
   }
   if (!model) return;
-  if(e.code==='Space' && !e.target.matches('button')) {e.preventDefault();$('#play').click();}
-  if(e.key==='ArrowRight'||e.key==='ArrowLeft') openAsset(results[results.indexOf(current)+(e.key==='ArrowRight'?1:-1)]);
+  if(e.code==='Space' && !e.target.matches?.('button')) {e.preventDefault();$('#play').click();}
+  if(e.key==='ArrowRight'||e.key==='ArrowLeft') {
+    const index=results.indexOf(current);
+    if (index>=0) openAsset(results[index+(e.key==='ArrowRight'?1:-1)]);
+  }
 };
+window.addEventListener('popstate',applyRoute);
+window.addEventListener('hashchange',applyRoute);
 try {
-  all=await (await fetch('./assets-index.json',{cache:'no-store'})).json();
-  filter();
-  if(results.length===1) openAsset(results[0]);
-  else browse();
+  const response=await fetch('./assets-index.json',{cache:'no-store'});
+  if (!response.ok) throw new Error('索引读取失败 '+response.status);
+  all=await response.json();
+  ready=true;
+  applyRoute();
 } catch(err) {
   $('#empty').hidden=false;
   $('#empty').textContent='无法加载图库索引，请通过本地服务或 GitHub Pages 打开。';
