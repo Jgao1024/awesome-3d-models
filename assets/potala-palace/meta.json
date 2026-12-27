@@ -1,0 +1,33 @@
+{
+  "name": "拉萨布达拉宫",
+  "slug": "potala-palace",
+  "category": "建筑 / 中国古建",
+  "tags": [
+    "建筑城市",
+    "建筑",
+    "地标",
+    "中国古建",
+    "西藏",
+    "拉萨",
+    "布达拉宫",
+    "红宫",
+    "白宫",
+    "藏式建筑",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Potala Palace · Marpo Ri, Lhasa",
+  "origin": "中国 · 西藏拉萨",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    -0.18,
+    0.18
+  ],
+  "actionViews": {}
+}
