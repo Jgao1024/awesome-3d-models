@@ -1,0 +1,17 @@
+{
+  "name": "天坛祈年殿",
+  "slug": "temple-of-heaven",
+  "category": "建筑 / 中国古建",
+  "tags": ["建筑", "地标", "中国古建", "北京", "天坛", "祈谷坛", "古建筑", "建筑城市", "静态模型", "原创建模"],
+  "subtitle": "Hall of Prayer for Good Harvests",
+  "origin": "中国 · 北京",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [0.155, 0.163],
+  "actionViews": {}
+}

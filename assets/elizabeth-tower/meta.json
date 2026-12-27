@@ -1,0 +1,19 @@
+{
+  "name": "伊丽莎白塔 · 大本钟",
+  "slug": "elizabeth-tower",
+  "category": "建筑 / 哥特复兴式",
+  "tags": ["建筑城市", "建筑", "原创建模", "展示动画", "英国", "伦敦", "地标", "威斯敏斯特", "钟楼", "Big Ben"],
+  "subtitle": "Elizabeth Tower · Westminster",
+  "origin": "英国 · 伦敦",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "TwelveHours",
+  "animations": [
+    { "name": "TwelveHours", "label": "十二小时快进", "duration": 30 }
+  ],
+  "camera": [0.453, 0.08],
+  "actionViews": {}
+}

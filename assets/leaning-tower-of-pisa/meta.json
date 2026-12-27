@@ -1,0 +1,17 @@
+{
+  "name": "比萨斜塔",
+  "slug": "leaning-tower-of-pisa",
+  "category": "建筑 / 意大利罗曼式",
+  "tags": ["建筑城市", "建筑", "原创建模", "静态模型", "意大利", "地标", "比萨", "钟楼", "罗曼式", "奇迹广场"],
+  "subtitle": "Torre pendente di Pisa",
+  "origin": "意大利 · 托斯卡纳",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [0.225, 0.091],
+  "actionViews": {}
+}

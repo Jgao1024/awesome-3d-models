@@ -1,0 +1,17 @@
+{
+  "name": "上海东方明珠广播电视塔",
+  "slug": "oriental-pearl-tower",
+  "category": "建筑 / 中国地标",
+  "tags": ["建筑城市", "建筑", "原创建模", "静态模型", "上海", "陆家嘴", "东方明珠", "电视塔", "地标", "中国"],
+  "subtitle": "Oriental Pearl Radio & Television Tower",
+  "origin": "中国 · 上海浦东",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [0.178, 0.061],
+  "actionViews": {}
+}

@@ -1,0 +1,17 @@
+{
+  "name": "胡桃木阁楼藏书室",
+  "slug": "walnut-loft-library",
+  "category": "室内设计 / 书房",
+  "tags": ["室内设计", "原创建模", "静态模型", "阁楼", "书房", "图书馆", "家具", "建筑城市"],
+  "subtitle": "The Walnut Library",
+  "origin": "住宅室内 · 阅读空间",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [0.476, 0.361],
+  "actionViews": {}
+}

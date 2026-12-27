@@ -1,5 +1,91 @@
 [
   {
+    "name": "伊丽莎白塔 · 大本钟",
+    "slug": "elizabeth-tower",
+    "category": "建筑 / 哥特复兴式",
+    "tags": [
+      "建筑城市",
+      "建筑",
+      "原创建模",
+      "展示动画",
+      "英国",
+      "伦敦",
+      "地标",
+      "威斯敏斯特",
+      "钟楼",
+      "Big Ben"
+    ],
+    "subtitle": "Elizabeth Tower · Westminster",
+    "origin": "英国 · 伦敦",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "TwelveHours",
+    "animations": [
+      {
+        "name": "TwelveHours",
+        "label": "十二小时快进",
+        "duration": 30
+      }
+    ],
+    "camera": [
+      0.453,
+      0.08
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/elizabeth-tower/src/model.js",
+    "glbUrl": "assets/elizabeth-tower/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/elizabeth-tower/preview.png",
+    "glbBytes": 6852804,
+    "stats": {
+      "triangles": 329200,
+      "meshes": 26
+    }
+  },
+  {
+    "name": "比萨斜塔",
+    "slug": "leaning-tower-of-pisa",
+    "category": "建筑 / 意大利罗曼式",
+    "tags": [
+      "建筑城市",
+      "建筑",
+      "原创建模",
+      "静态模型",
+      "意大利",
+      "地标",
+      "比萨",
+      "钟楼",
+      "罗曼式",
+      "奇迹广场"
+    ],
+    "subtitle": "Torre pendente di Pisa",
+    "origin": "意大利 · 托斯卡纳",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.225,
+      0.091
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/leaning-tower-of-pisa/src/model.js",
+    "glbUrl": "assets/leaning-tower-of-pisa/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/leaning-tower-of-pisa/preview.png",
+    "glbBytes": 2394860,
+    "stats": {
+      "triangles": 245124,
+      "meshes": 261
+    }
+  },
+  {
     "name": "发条邮车",
     "slug": "mail-van-chestnut",
     "category": "载具 / 玩具风",
@@ -70,6 +156,124 @@
     "stats": {
       "triangles": 42972,
       "meshes": 19
+    }
+  },
+  {
+    "name": "上海东方明珠广播电视塔",
+    "slug": "oriental-pearl-tower",
+    "category": "建筑 / 中国地标",
+    "tags": [
+      "建筑城市",
+      "建筑",
+      "原创建模",
+      "静态模型",
+      "上海",
+      "陆家嘴",
+      "东方明珠",
+      "电视塔",
+      "地标",
+      "中国"
+    ],
+    "subtitle": "Oriental Pearl Radio & Television Tower",
+    "origin": "中国 · 上海浦东",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.178,
+      0.061
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/oriental-pearl-tower/src/model.js",
+    "glbUrl": "assets/oriental-pearl-tower/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/oriental-pearl-tower/preview.png",
+    "glbBytes": 7539848,
+    "stats": {
+      "triangles": 147328,
+      "meshes": 44
+    }
+  },
+  {
+    "name": "天坛祈年殿",
+    "slug": "temple-of-heaven",
+    "category": "建筑 / 中国古建",
+    "tags": [
+      "建筑",
+      "地标",
+      "中国古建",
+      "北京",
+      "天坛",
+      "祈谷坛",
+      "古建筑",
+      "建筑城市",
+      "静态模型",
+      "原创建模"
+    ],
+    "subtitle": "Hall of Prayer for Good Harvests",
+    "origin": "中国 · 北京",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.155,
+      0.163
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/temple-of-heaven/src/model.js",
+    "glbUrl": "assets/temple-of-heaven/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/temple-of-heaven/preview.png",
+    "glbBytes": 3898796,
+    "stats": {
+      "triangles": 472792,
+      "meshes": 80
+    }
+  },
+  {
+    "name": "胡桃木阁楼藏书室",
+    "slug": "walnut-loft-library",
+    "category": "室内设计 / 书房",
+    "tags": [
+      "室内设计",
+      "原创建模",
+      "静态模型",
+      "阁楼",
+      "书房",
+      "图书馆",
+      "家具",
+      "建筑城市"
+    ],
+    "subtitle": "The Walnut Library",
+    "origin": "住宅室内 · 阅读空间",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.476,
+      0.361
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/walnut-loft-library/src/model.js",
+    "glbUrl": "assets/walnut-loft-library/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/walnut-loft-library/preview.png",
+    "glbBytes": 5377836,
+    "stats": {
+      "triangles": 120516,
+      "meshes": 11
     }
   }
 ]
