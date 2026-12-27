@@ -1,0 +1,17 @@
+{
+  "name": "广州塔（小蛮腰）",
+  "slug": "canton-tower",
+  "category": "建筑 / 中国地标",
+  "tags": ["建筑城市", "建筑", "原创建模", "静态模型", "广州", "海珠", "广州塔", "小蛮腰", "电视塔", "地标", "中国"],
+  "subtitle": "Canton Tower · Guangzhou",
+  "origin": "中国 · 广州海珠",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [0.27, 0.085],
+  "actionViews": {}
+}
