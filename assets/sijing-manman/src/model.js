@@ -44,56 +44,88 @@ function bodyFront(p,x,y){
  const u=(y-p.cy)/p.h,fx=1+p.k*u,fz=1+p.kz*u;
  return p.rz*fz*Math.sqrt(Math.max(.0001,1-u*u-sq(x/(p.rx*fx))));
 }
-const armL=sweep([[-.61,1.55,.015],[-.92,1.49,.035],[-1.16,1.54,.10]], [.164,.149,.154]);
-const armR=sweep([[.62,1.55,.015],[.92,1.54,.055],[1.19,1.60,.135]], [.164,.145,.155]);
-const Vleft=sweep([[-1.28,1.72,.15],[-1.40,1.91,.20],[-1.46,2.05,.225]], [.095,.102,.098]);
-const Vright=sweep([[-1.10,1.75,.15],[-1.06,1.97,.23],[-1.025,2.105,.245]], [.099,.104,.100]);
-const folded1=sweep([[-1.365,1.61,.21],[-1.32,1.68,.29],[-1.22,1.69,.30]], [.090,.092,.083]);
-const folded2=sweep([[-1.31,1.48,.18],[-1.26,1.52,.245],[-1.16,1.56,.285]], [.088,.092,.084]);
-const leftThumb=sweep([[-1.05,1.54,.21],[-1.12,1.63,.31],[-1.24,1.67,.32]], [.104,.095,.091]);
-const thumbR=sweep([[1.10,1.65,.15],[1.06,1.79,.215],[1.085,1.875,.245]], [.10,.092,.09]);
-const fingersR=[
- sweep([[1.22,1.69,.15],[1.37,1.79,.19],[1.45,1.785,.25]], [.091,.095,.089]),
- sweep([[1.28,1.61,.15],[1.43,1.65,.19],[1.50,1.62,.255]], [.096,.091,.090]),
- sweep([[1.24,1.52,.16],[1.39,1.51,.19],[1.44,1.47,.245]], [.091,.088,.085]),
- sweep([[1.18,1.47,.16],[1.28,1.39,.18],[1.34,1.39,.22]], [.079,.080,.077])
+// V3: the fingers are exact constant-radius capsules: cylindrical shaft + two
+// hemispherical caps. No chain of overlapping little balls, no variable-width
+// mud-like finger shafts. The palm/root alone gets a small blending fillet.
+const armL=sweep([[-.62,1.55,.015],[-.93,1.49,.045],[-1.12,1.52,.125]],[.152,.105,.107]);
+const armR=sweep([[.62,1.55,.015],[.94,1.53,.045],[1.11,1.59,.125]],[.152,.105,.107]);
+const roundCapsule=(a,b,r)=>capsule(a,b,r,r);
+const raisedL=[
+ roundCapsule([-1.33,1.716,.158],[-1.53,2.065,.183],.096),
+ roundCapsule([-1.175,1.720,.161],[-1.115,2.207,.185],.098)
 ];
-function handL(x,y,z){let d=ellipsoid(x,y,z,-1.205,1.605,.14,.205,.22,.172);
- d=blend(d,Vleft(x,y,z),.083);d=blend(d,Vright(x,y,z),.083);
- d=blend(d,folded1(x,y,z),.046);d=blend(d,folded2(x,y,z),.043);d=blend(d,leftThumb(x,y,z),.062);
+// Two clearly defined curled digits (pinky and ring) under the thumb.
+const curledL=[
+ roundCapsule([-1.445,1.565,.196],[-1.335,1.596,.239],.082),
+ roundCapsule([-1.396,1.420,.175],[-1.273,1.444,.225],.078)
+];
+const thumbL=roundCapsule([-1.102,1.601,.235],[-1.332,1.662,.289],.093);
+function handL(x,y,z){
+ let d=orientedEllipsoid(x,y,z,-1.245,1.536,.165,.205,.212,.156,-.20);
+ for(const f of raisedL)d=blend(d,f(x,y,z),.032);
+ for(const f of curledL)d=blend(d,f(x,y,z),.025);
+ return blend(d,thumbL(x,y,z),.026);
+}
+// Palm open to the right in the reference. Thumb points upward, fingers fan
+// out in four regular rounded pads with distinct seams between their tips.
+const thumbR=roundCapsule([1.105,1.690,.170],[1.075,1.914,.213],.073);
+const fingersR=[
+ roundCapsule([1.245,1.743,.166],[1.450,1.762,.193],.062),
+ roundCapsule([1.279,1.644,.175],[1.530,1.637,.227],.063),
+ roundCapsule([1.256,1.533,.172],[1.461,1.516,.224],.060),
+ roundCapsule([1.192,1.432,.170],[1.348,1.426,.214],.058)
+];
+function handR(x,y,z){
+ let d=orientedEllipsoid(x,y,z,1.195,1.570,.165,.204,.216,.151,.18);
+ d=blend(d,thumbR(x,y,z),.032);
+ for(const f of fingersR)d=blend(d,f(x,y,z),.025);
  return d;
 }
-function handR(x,y,z){let d=ellipsoid(x,y,z,1.18,1.59,.15,.205,.205,.185);
- d=blend(d,thumbR(x,y,z),.071);for(let i=0;i<fingersR.length;i++)d=blend(d,fingersR[i](x,y,z),.048);return d;
+// Preserve V2 upper leg/body shape. Rework only the lower footprint into
+// outward-facing, lower-profile oval feet with rounded toe and heel.
+const legL=sweep([[-.28,.94,.035],[-.32,.63,.015],[-.39,.275,.07]], [.23,.197,.169]);
+const legR=sweep([[.28,.94,.035],[.32,.63,.015],[.39,.275,.07]], [.23,.197,.169]);
+function footOval(x,y,z,sign){
+ const cx=sign*.480,cy=.122,cz=.105,angle=sign*.35,co=Math.cos(angle),si=Math.sin(angle);
+ const dx=x-cx,dz=z-cz;
+ return ellipsoid(co*dx+si*dz,y-cy,-si*dx+co*dz,0,0,0,.344,.136,.263);
 }
-const legL=sweep([[-.28,.94,.035],[-.32,.63,.015],[-.39,.29,.07]], [.23,.197,.182]);
-const legR=sweep([[.28,.94,.035],[.32,.63,.015],[.39,.29,.07]], [.23,.197,.182]);
-function feet(x,y,z){let a=blend(legL(x,y,z),ellipsoid(x,y,z,-.44,.145,.15,.302,.165,.335),.15);
- let b=blend(legR(x,y,z),ellipsoid(x,y,z,.44,.145,.15,.302,.165,.335),.15);
- // Very gently planar soles; they do not look like flared plates from the side.
- return Math.max(Math.min(a,b),-.012-y);
+function feet(x,y,z){
+ let a=blend(legL(x,y,z),footOval(x,y,z,-1),.152),
+     b=blend(legR(x,y,z),footOval(x,y,z,1),.152);
+ // Softened sole plane (smooth maximum) prevents the previous bulbous shoe.
+ return -blend(-Math.min(a,b),y+.004,.018);
 }
+// Reference head crest is a second small water drop, NOT a thick extension
+// of the large head. Reference front measurements: bulb at rows 20–70 has
+// x width ~100–115 px; neck at rows 85–105 has x width only 17–29 px.
+// Fit a smooth asymmetric drop rather than directly lofting raster rows: the
+// latter creates a visible shading ridge where the nearly horizontal bottom
+// of the small bulb narrows rapidly into its neck.
+const stemCurves=[];
+{
+ const A=[-.229,2.652,0],B=[-.278,2.86,0],C=[-.137,2.982,.005];
+ function station(t){const u=1-t;return A.map((a,i)=>u*u*a+2*u*t*B[i]+t*t*C[i])}
+ function radius(t){return .041+.008*t+.020*t*t-.010*Math.sin(Math.PI*t)}
+ for(let i=0;i<10;i++)stemCurves.push(capsule(station(i/10),station((i+1)/10),radius(i/10),radius((i+1)/10)));
+}
+function stem(x,y,z){let d=stemCurves[0](x,y,z);for(let i=1;i<stemCurves.length;i++)d=blend(d,stemCurves[i](x,y,z),.010);return d}
 function crest(x,y,z){
- // The tucked base and pulled-up crest have broad, continuous round sections.
- // Two softly fused oblique lobes form one bending drop, not a stalk + bead.
- const base=orientedEllipsoid(x,y,z,-.075,2.665,-.015,.224,.258,.227,.08);
- const arc=orientedEllipsoid(x,y,z,.02,2.825,.009,.28,.195,.209,.86);
- const tip=orientedEllipsoid(x,y,z,.224,2.965,.02,.285,.185,.205,.34);
- return blend(blend(base,arc,.205),tip,.18);
+ // A true rounded ellipsoidal water drop: narrow, curved tip pointing down-left
+ // towards its stalk; full bulb rises upward and right from the tip.
+ const angle=.48,co=Math.cos(angle),si=Math.sin(angle),dx=x-.057,dy=y-3.052,
+ u=(co*dx+si*dy)/.306,v=-si*dx+co*dy,f=1+.28*clamp(u,-1.2,1.2);
+ const bulb=(Math.sqrt(u*u+sq(v/(.176*f))+sq((z-.004)/(.191*f)))-1)*.176;
+ return blend(bulb,stem(x,y,z),.069);
 }
 function skinField(p,x,y,z){
+ // The accepted V2 bodySigned() / body profile / face remain unchanged.
  let d=bodySigned(p,x,y,z);
- if(y<1.49)d=blend(d,feet(x,y,z),.26);
- if(y>2.17)d=blend(d,crest(x,y,z),.185);
- if(y>1.13&&y<2.39){
-   if(x<-.40){
-    const s=.94,hx=-1.205+(x+1.305)/s,hy=1.605+(y-1.605)/s,hz=.14+(z-.14)/s;
-    d=blend(d,blend(armL(x,y,z),s*handL(hx,hy,hz),.12),.14);
-   }
-   if(x>.40){
-    const s=.91,hx=1.18+(x-1.27)/s,hy=1.59+(y-1.59)/s,hz=.15+(z-.15)/s;
-    d=blend(d,blend(armR(x,y,z),s*handR(hx,hy,hz),.12),.14);
-   }
+ if(y<1.49)d=blend(d,feet(x,y,z),.245);
+ if(y>2.56)d=blend(d,crest(x,y,z),.042);
+ if(y>1.10&&y<2.39){
+  if(x<-.40)d=blend(d,blend(armL(x,y,z),handL(x,y,z),.052),.126);
+  if(x>.40)d=blend(d,blend(armR(x,y,z),handR(x,y,z),.052),.126);
  }
  return d;
 }
@@ -188,10 +220,10 @@ function face(root,p){
  line(root,p,'Right smile dimple',[[.365,1.746],[.371,1.768],[.39,1.775]],.008,ink);
 }
 export function createStudy(which='drop',step=.0225){
- const p=studies[which],root=new T.Group();root.name='Màn Màn — 2026 rounded sculpture study';
+ const p=studies[which],root=new T.Group();root.name='Màn Màn — 2026 V3 reference-proportioned sculpture';
  const vinyl=material(0xffffff,.43,.15);vinyl.vertexColors=true;
  const body=new T.Mesh(sculpt(p,step),vinyl);body.name='Continuous inflated aqua sculpture';root.add(body);
  face(root,p);
  return {root,animations:[]};
 }
-export function createModel(){return createStudy('drop',.0245)}
+export function createModel(){return createStudy('drop',.0215)}
