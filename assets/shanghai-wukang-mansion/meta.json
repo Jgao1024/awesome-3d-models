@@ -1,0 +1,18 @@
+{
+  "name": "上海武康大楼",
+  "slug": "shanghai-wukang-mansion",
+  "category": "建筑城市",
+  "tags": ["建筑城市", "建筑", "原创建模", "静态模型", "中国", "上海", "徐汇", "武康路", "邬达克", "诺曼底公寓", "历史建筑", "骑楼", "红砖", "法国文艺复兴式"],
+  "subtitle": "Wukang Mansion · Normandie Apartments, Shanghai",
+  "origin": "中国上海 · 淮海中路与武康路交叉口，邬达克设计。参照历史平面、修缮立面及街景照片原创建模。",
+  "sourceUrl": "https://sghexport.shobserver.com/html/baijiahao/2021/04/27/418852.html",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [-0.104, 0.165],
+  "actionViews": {}
+}
