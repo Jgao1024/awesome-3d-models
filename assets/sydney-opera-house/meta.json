@@ -1,0 +1,17 @@
+{
+  "name": "悉尼歌剧院",
+  "slug": "sydney-opera-house",
+  "category": "建筑 / 世界地标",
+  "tags": ["建筑城市", "建筑", "地标", "澳大利亚", "悉尼", "世界遗产", "现代主义建筑", "原创建模", "静态模型"],
+  "subtitle": "Sydney Opera House · Bennelong Point",
+  "origin": "澳大利亚 · 悉尼",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [-1.03, 0.24],
+  "actionViews": {}
+}
