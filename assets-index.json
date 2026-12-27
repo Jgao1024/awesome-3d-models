@@ -1958,9 +1958,9 @@
       "水滴",
       "㵘㵘"
     ],
-    "subtitle": "Màn Màn · 三维软胶雕塑推演",
+    "subtitle": "Màn Màn · V2 圆润水滴雕塑",
     "origin": "上海市松江区泗泾第三小学",
-    "credit": "依据学校团支部2018年发布的公开正面设计图独立雕塑建模。背面、厚度及软胶材质属于推演，不声称是官方实物；吉祥物形象权利归原权利人。",
+    "credit": "根据学校团支部2018年公开正面设计图独立重制V2。采用饱满水滴主体、连续弯滴头冠与圆润掌指，背面、厚度及软胶材质为推断，不声称是官方实物；形象权利归原权利人。",
     "sourceUrl": "https://www.sohu.com/a/247202488_258965",
     "threeVersionLocked": "0.186.1",
     "sourceEntry": "src/model.js",
@@ -1970,17 +1970,17 @@
     "defaultAction": "",
     "animations": [],
     "camera": [
-      0.19,
-      0.06
+      0.27,
+      0.045
     ],
     "actionViews": {},
     "srcUrl": "assets/sijing-manman/src/model.js",
     "glbUrl": "assets/sijing-manman/model.glb",
     "motionsUrl": null,
     "previewUrl": "assets/sijing-manman/preview.png",
-    "glbBytes": 5101596,
+    "glbBytes": 7888672,
     "stats": {
-      "triangles": 174836,
+      "triangles": 273364,
       "meshes": 17,
       "skins": 0
     }
