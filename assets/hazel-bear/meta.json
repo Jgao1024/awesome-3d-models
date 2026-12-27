@@ -1,0 +1,28 @@
+{
+  "name": "榛果小熊 · 原创手办",
+  "slug": "hazel-bear",
+  "category": "角色 / 原创手办",
+  "tags": [
+    "角色",
+    "动物",
+    "小熊",
+    "原创IP",
+    "手办",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Hazel Bear · original collectible",
+  "origin": "原创角色设计与程序曲面雕塑",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.26,
+    0.16
+  ],
+  "actionViews": {}
+}
