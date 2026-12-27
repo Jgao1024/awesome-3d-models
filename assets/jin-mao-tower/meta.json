@@ -1,0 +1,33 @@
+{
+  "name": "上海金茂大厦",
+  "slug": "jin-mao-tower",
+  "category": "建筑城市",
+  "tags": [
+    "建筑城市",
+    "建筑",
+    "原创建模",
+    "静态模型",
+    "中国",
+    "上海",
+    "陆家嘴",
+    "摩天大楼",
+    "地标",
+    "渐进式宝塔塔楼"
+  ],
+  "subtitle": "Jin Mao Tower · Lujiazui",
+  "origin": "中国 · 上海浦东陆家嘴｜公开建筑资料原创建模",
+  "credit": "建筑设计 · SOM",
+  "sourceUrl": "https://www.som.com/projects/jin-mao-tower/",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.32,
+    0.1
+  ],
+  "actionViews": {}
+}

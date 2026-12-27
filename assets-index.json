@@ -1204,6 +1204,49 @@
     }
   },
   {
+    "name": "上海金茂大厦",
+    "slug": "jin-mao-tower",
+    "category": "建筑城市",
+    "tags": [
+      "建筑城市",
+      "建筑",
+      "原创建模",
+      "静态模型",
+      "中国",
+      "上海",
+      "陆家嘴",
+      "摩天大楼",
+      "地标",
+      "渐进式宝塔塔楼"
+    ],
+    "subtitle": "Jin Mao Tower · Lujiazui",
+    "origin": "中国 · 上海浦东陆家嘴｜公开建筑资料原创建模",
+    "credit": "建筑设计 · SOM",
+    "sourceUrl": "https://www.som.com/projects/jin-mao-tower/",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.32,
+      0.1
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/jin-mao-tower/src/model.js",
+    "glbUrl": "assets/jin-mao-tower/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/jin-mao-tower/preview.png",
+    "glbBytes": 604580,
+    "stats": {
+      "triangles": 165676,
+      "meshes": 18,
+      "skins": 0
+    }
+  },
+  {
     "name": "提灯",
     "slug": "lantern",
     "category": "官方测试模型",
@@ -1895,6 +1938,49 @@
     "glbBytes": 21556100,
     "stats": {
       "triangles": 700004,
+      "meshes": 15,
+      "skins": 0
+    }
+  },
+  {
+    "name": "上海环球金融中心",
+    "slug": "shanghai-world-financial-center",
+    "category": "建筑城市",
+    "tags": [
+      "建筑城市",
+      "建筑",
+      "原创建模",
+      "静态模型",
+      "中国",
+      "上海",
+      "陆家嘴",
+      "摩天大楼",
+      "地标",
+      "贯通梯形开口"
+    ],
+    "subtitle": "Shanghai World Financial Center · Lujiazui",
+    "origin": "中国 · 上海浦东陆家嘴｜公开建筑资料原创建模",
+    "credit": "建筑设计 · KPF",
+    "sourceUrl": "https://www.swfc-shanghai.com/about_intro.php?l=en",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.32,
+      0.1
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/shanghai-world-financial-center/src/model.js",
+    "glbUrl": "assets/shanghai-world-financial-center/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/shanghai-world-financial-center/preview.png",
+    "glbBytes": 546092,
+    "stats": {
+      "triangles": 128882,
       "meshes": 15,
       "skins": 0
     }
