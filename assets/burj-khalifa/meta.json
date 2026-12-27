@@ -1,0 +1,17 @@
+{
+ "name":"迪拜哈利法塔",
+ "slug":"burj-khalifa",
+ "category":"建筑 / 世界地标",
+ "tags":["建筑城市","建筑","地标","阿联酋","迪拜","摩天大楼","现代建筑","原创建模","静态模型"],
+ "subtitle":"Burj Khalifa · Dubai",
+ "origin":"阿联酋 · 迪拜",
+ "threeVersionLocked":"0.186.1",
+ "sourceEntry":"src/model.js",
+ "motionsFile":"",
+ "glbFile":"model.glb",
+ "factory":"createModel",
+ "defaultAction":"",
+ "animations":[],
+ "camera":[0.64,0.12],
+ "actionViews":{}
+}

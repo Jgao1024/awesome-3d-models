@@ -629,6 +629,46 @@
     }
   },
   {
+    "name": "迪拜哈利法塔",
+    "slug": "burj-khalifa",
+    "category": "建筑 / 世界地标",
+    "tags": [
+      "建筑城市",
+      "建筑",
+      "地标",
+      "阿联酋",
+      "迪拜",
+      "摩天大楼",
+      "现代建筑",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Burj Khalifa · Dubai",
+    "origin": "阿联酋 · 迪拜",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.64,
+      0.12
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/burj-khalifa/src/model.js",
+    "glbUrl": "assets/burj-khalifa/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/burj-khalifa/preview.png",
+    "glbBytes": 2029400,
+    "stats": {
+      "triangles": 34552,
+      "meshes": 16,
+      "skins": 0
+    }
+  },
+  {
     "name": "广州塔（小蛮腰）",
     "slug": "canton-tower",
     "category": "建筑 / 中国地标",
