@@ -1,0 +1,17 @@
+{
+ "name":"Aster 月面探索员",
+ "slug":"lunar-field-explorer",
+ "category":"玩具 / 原创手办",
+ "tags":["玩具风","角色","太空探索","宇航员","Q版","原创手办","静态模型"],
+ "subtitle":"Aster · Original Lunar Field Explorer",
+ "origin":"原创设计",
+ "threeVersionLocked":"0.186.1",
+ "sourceEntry":"src/model.js",
+ "motionsFile":"",
+ "glbFile":"model.glb",
+ "factory":"createModel",
+ "defaultAction":"",
+ "animations":[],
+ "camera":[-0.34,0.13],
+ "actionViews":{}
+}

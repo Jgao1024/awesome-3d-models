@@ -1535,6 +1535,44 @@
     }
   },
   {
+    "name": "Aster 月面探索员",
+    "slug": "lunar-field-explorer",
+    "category": "玩具 / 原创手办",
+    "tags": [
+      "玩具风",
+      "角色",
+      "太空探索",
+      "宇航员",
+      "Q版",
+      "原创手办",
+      "静态模型"
+    ],
+    "subtitle": "Aster · Original Lunar Field Explorer",
+    "origin": "原创设计",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      -0.34,
+      0.13
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/lunar-field-explorer/src/model.js",
+    "glbUrl": "assets/lunar-field-explorer/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/lunar-field-explorer/preview.png",
+    "glbBytes": 4304916,
+    "stats": {
+      "triangles": 99818,
+      "meshes": 20,
+      "skins": 0
+    }
+  },
+  {
     "name": "发条邮车",
     "slug": "mail-van-chestnut",
     "category": "载具 / 玩具风",
