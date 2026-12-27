@@ -1,0 +1,59 @@
+{
+  "slug": "vintage-folding-bellows-camera",
+  "sourceTriangles": 56920,
+  "sourceMeshes": 18,
+  "geometry": {
+    "finiteErrors": 0,
+    "badNormals": 0,
+    "degenerate": 0
+  },
+  "bounds": [
+    4.364410346746444,
+    4.450500048324465,
+    6.051294201612473
+  ],
+  "rawBytes": 1065252,
+  "glbBytes": 234756,
+  "sha256": "177ed7328cb7a7639e4bea6d20d3c3b34e857815505fa70a7b7774ee7da8fa8e",
+  "validator": "2.0.0-dev.3.10",
+  "rawErrors": 0,
+  "rawWarnings": 0,
+  "errors": 0,
+  "warnings": 0,
+  "decodedErrors": 0,
+  "decodedWarnings": 0,
+  "primitiveCount": 18,
+  "maximumAabbErrorInSourceUnits": 1.3113021850585938e-06,
+  "stats": {
+    "triangles": 56920,
+    "meshes": 18,
+    "skins": 0
+  },
+  "browser": {
+    "slug": "vintage-folding-bellows-camera",
+    "passed": true,
+    "stats": [
+      {
+        "mode": "src",
+        "dimensions": "4.364 × 4.451 × 6.051",
+        "triangles": 56920,
+        "meshes": 18,
+        "vertices": "29,468"
+      },
+      {
+        "mode": "glb",
+        "dimensions": "4.364 × 4.45 × 6.051",
+        "triangles": 56920,
+        "meshes": 18,
+        "vertices": "29,468"
+      }
+    ],
+    "views": 3,
+    "errors": []
+  },
+  "renderMAE": 0.021124267578125,
+  "renderSize": [
+    640,
+    960
+  ]
+}

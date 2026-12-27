@@ -1,0 +1,59 @@
+{
+  "slug": "three-blade-wind-turbine",
+  "sourceTriangles": 9580,
+  "sourceMeshes": 9,
+  "geometry": {
+    "finiteErrors": 0,
+    "badNormals": 0,
+    "degenerate": 0
+  },
+  "bounds": [
+    3.4134693825244904,
+    6.079307079532742,
+    2.233799958229065
+  ],
+  "rawBytes": 200260,
+  "glbBytes": 47160,
+  "sha256": "cecc4f9afcb769991d787596383ff714629abd2eb47deaa0b2fb12038aa44ccd",
+  "validator": "2.0.0-dev.3.10",
+  "rawErrors": 0,
+  "rawWarnings": 0,
+  "errors": 0,
+  "warnings": 0,
+  "decodedErrors": 0,
+  "decodedWarnings": 0,
+  "primitiveCount": 9,
+  "maximumAabbErrorInSourceUnits": 2.2649765014648438e-06,
+  "stats": {
+    "triangles": 9580,
+    "meshes": 9,
+    "skins": 0
+  },
+  "browser": {
+    "slug": "three-blade-wind-turbine",
+    "passed": true,
+    "stats": [
+      {
+        "mode": "src",
+        "dimensions": "3.413 × 6.079 × 2.234",
+        "triangles": 9580,
+        "meshes": 9,
+        "vertices": "5,570"
+      },
+      {
+        "mode": "glb",
+        "dimensions": "3.413 × 6.079 × 2.234",
+        "triangles": 9580,
+        "meshes": 9,
+        "vertices": "5,570"
+      }
+    ],
+    "views": 3,
+    "errors": []
+  },
+  "renderMAE": 0.005774739583333333,
+  "renderSize": [
+    640,
+    960
+  ]
+}

@@ -1054,6 +1054,41 @@
     }
   },
   {
+    "name": "协和式民用超音速客机（外部）",
+    "slug": "concorde-airliner",
+    "category": "载具 / 民用交通",
+    "tags": [
+      "载具",
+      "民用交通",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Historic Concorde · Civil Exterior",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.52,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/concorde-airliner/src/model.js",
+    "glbUrl": "assets/concorde-airliner/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/concorde-airliner/preview.png",
+    "glbBytes": 136556,
+    "stats": {
+      "triangles": 38032,
+      "meshes": 14,
+      "skins": 0
+    }
+  },
+  {
     "name": "混凝土路障",
     "slug": "concrete-road-barrier",
     "category": "树木山石",
@@ -1132,6 +1167,41 @@
     "stats": {
       "triangles": 23822,
       "meshes": 1,
+      "skins": 0
+    }
+  },
+  {
+    "name": "复兴号CR400AF高铁车头",
+    "slug": "cr400af-train-front",
+    "category": "载具 / 民用交通",
+    "tags": [
+      "载具",
+      "民用交通",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "CR400AF Fuxing · Head Car",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.52,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/cr400af-train-front/src/model.js",
+    "glbUrl": "assets/cr400af-train-front/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/cr400af-train-front/preview.png",
+    "glbBytes": 159360,
+    "stats": {
+      "triangles": 40384,
+      "meshes": 19,
       "skins": 0
     }
   },
@@ -3245,6 +3315,42 @@
     }
   },
   {
+    "name": "水平轴三叶风力发电机",
+    "slug": "three-blade-wind-turbine",
+    "category": "机械 / 工程设备",
+    "tags": [
+      "机械工程",
+      "工程设备",
+      "工业设计",
+      "静态模型",
+      "原创建模"
+    ],
+    "subtitle": "Original Horizontal-Axis Wind Turbine",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.52,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/three-blade-wind-turbine/src/model.js",
+    "glbUrl": "assets/three-blade-wind-turbine/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/three-blade-wind-turbine/preview.png",
+    "glbBytes": 47160,
+    "stats": {
+      "triangles": 9580,
+      "meshes": 9,
+      "skins": 0
+    }
+  },
+  {
     "name": "北京天安门城楼",
     "slug": "tiananmen",
     "category": "建筑 / 中国古建",
@@ -3283,6 +3389,42 @@
     "stats": {
       "triangles": 170801,
       "meshes": 14,
+      "skins": 0
+    }
+  },
+  {
+    "name": "复古折叠皮腔相机（原创外观）",
+    "slug": "vintage-folding-bellows-camera",
+    "category": "器物 / 生活设计",
+    "tags": [
+      "器物",
+      "生活设计",
+      "复古",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Original Vintage Folding Bellows Camera",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.52,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/vintage-folding-bellows-camera/src/model.js",
+    "glbUrl": "assets/vintage-folding-bellows-camera/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/vintage-folding-bellows-camera/preview.png",
+    "glbBytes": 234756,
+    "stats": {
+      "triangles": 56920,
+      "meshes": 18,
       "skins": 0
     }
   },

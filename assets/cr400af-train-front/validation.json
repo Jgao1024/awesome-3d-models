@@ -1,0 +1,59 @@
+{
+  "slug": "cr400af-train-front",
+  "sourceTriangles": 40384,
+  "sourceMeshes": 19,
+  "geometry": {
+    "finiteErrors": 0,
+    "badNormals": 0,
+    "degenerate": 0
+  },
+  "bounds": [
+    1.0044000077247621,
+    1.2042000109434128,
+    5.67
+  ],
+  "rawBytes": 799008,
+  "glbBytes": 159360,
+  "sha256": "0d1c02b281df1f490e439a95bfea900154edf53ae45c19194b85c831cf74f246",
+  "validator": "2.0.0-dev.3.10",
+  "rawErrors": 0,
+  "rawWarnings": 0,
+  "errors": 0,
+  "warnings": 0,
+  "decodedErrors": 0,
+  "decodedWarnings": 0,
+  "primitiveCount": 19,
+  "maximumAabbErrorInSourceUnits": 4.76837158203125e-06,
+  "stats": {
+    "triangles": 40384,
+    "meshes": 19,
+    "skins": 0
+  },
+  "browser": {
+    "slug": "cr400af-train-front",
+    "passed": true,
+    "stats": [
+      {
+        "mode": "src",
+        "dimensions": "1.004 × 1.204 × 5.67",
+        "triangles": 40384,
+        "meshes": 19,
+        "vertices": "22,406"
+      },
+      {
+        "mode": "glb",
+        "dimensions": "1.004 × 1.204 × 5.67",
+        "triangles": 40384,
+        "meshes": 19,
+        "vertices": "22,408"
+      }
+    ],
+    "views": 3,
+    "errors": []
+  },
+  "renderMAE": 0.008350016276041667,
+  "renderSize": [
+    640,
+    960
+  ]
+}

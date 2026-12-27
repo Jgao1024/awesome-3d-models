@@ -1,0 +1,59 @@
+{
+  "slug": "concorde-airliner",
+  "sourceTriangles": 38032,
+  "sourceMeshes": 14,
+  "geometry": {
+    "finiteErrors": 0,
+    "badNormals": 0,
+    "degenerate": 0
+  },
+  "bounds": [
+    2.706560969352722,
+    1.725100032389164,
+    5.94100022315979
+  ],
+  "rawBytes": 748324,
+  "glbBytes": 136556,
+  "sha256": "ae275b74ae18802d4fef673884fb9f1b41db5f40dac4551f520af231123cee57",
+  "validator": "2.0.0-dev.3.10",
+  "rawErrors": 0,
+  "rawWarnings": 0,
+  "errors": 0,
+  "warnings": 0,
+  "decodedErrors": 0,
+  "decodedWarnings": 0,
+  "primitiveCount": 14,
+  "maximumAabbErrorInSourceUnits": 4.0531158447265625e-06,
+  "stats": {
+    "triangles": 38032,
+    "meshes": 14,
+    "skins": 0
+  },
+  "browser": {
+    "slug": "concorde-airliner",
+    "passed": true,
+    "stats": [
+      {
+        "mode": "src",
+        "dimensions": "2.707 × 1.725 × 5.941",
+        "triangles": 38032,
+        "meshes": 14,
+        "vertices": "21,093"
+      },
+      {
+        "mode": "glb",
+        "dimensions": "2.707 × 1.725 × 5.941",
+        "triangles": 38032,
+        "meshes": 14,
+        "vertices": "21,093"
+      }
+    ],
+    "views": 3,
+    "errors": []
+  },
+  "renderMAE": 0.0021272786458333332,
+  "renderSize": [
+    640,
+    960
+  ]
+}
