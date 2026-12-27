@@ -1,0 +1,27 @@
+{
+  "name": "履带挖掘机（民用工程）",
+  "slug": "crawler-excavator",
+  "category": "机械 / 工程设备",
+  "tags": [
+    "载具",
+    "机械工程",
+    "工程设备",
+    "工业设计",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Original Civil Crawler Excavator",
+  "origin": "原创设计 · 公开实物外观参考",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.5,
+    0.2
+  ],
+  "actionViews": {}
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "racing-kart",
+  "sourceTriangles": 49340,
+  "sourceMeshes": 24,
+  "geometry": {
+    "finiteErrors": 0,
+    "badNormals": 0,
+    "degenerate": 0
+  },
+  "bounds": [
+    4.336164064407349,
+    2.1823200619965792,
+    5.2325372672081
+  ],
+  "rawBytes": 959668,
+  "glbBytes": 208836,
+  "sha256": "46742035232e5aeff5071535f95aceec03b5a53ac96e5dfce1fe931991efd80f",
+  "validator": "2.0.0-dev.3.10",
+  "rawErrors": 0,
+  "rawWarnings": 0,
+  "errors": 0,
+  "warnings": 0,
+  "decodedErrors": 0,
+  "decodedWarnings": 0,
+  "primitiveCount": 24,
+  "maximumAabbErrorInSourceUnits": 7.748603820800781e-07,
+  "stats": {
+    "triangles": 49340,
+    "meshes": 24,
+    "skins": 0
+  },
+  "browser": {
+    "slug": "racing-kart",
+    "passed": true,
+    "stats": [
+      {
+        "mode": "src",
+        "dimensions": "4.336 × 2.182 × 5.233",
+        "triangles": 49340,
+        "meshes": 24,
+        "vertices": "26,720"
+      },
+      {
+        "mode": "glb",
+        "dimensions": "4.336 × 2.182 × 5.233",
+        "triangles": 49340,
+        "meshes": 24,
+        "vertices": "26,720"
+      }
+    ],
+    "views": 3,
+    "errors": []
+  },
+  "renderMAE": 0.00675537109375,
+  "renderSize": [
+    640,
+    960
+  ]
+}

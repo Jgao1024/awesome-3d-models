@@ -1061,6 +1061,43 @@
     }
   },
   {
+    "name": "履带挖掘机（民用工程）",
+    "slug": "crawler-excavator",
+    "category": "机械 / 工程设备",
+    "tags": [
+      "载具",
+      "机械工程",
+      "工程设备",
+      "工业设计",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Original Civil Crawler Excavator",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.5,
+      0.2
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/crawler-excavator/src/model.js",
+    "glbUrl": "assets/crawler-excavator/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/crawler-excavator/preview.png",
+    "glbBytes": 401836,
+    "stats": {
+      "triangles": 103008,
+      "meshes": 20,
+      "skins": 0
+    }
+  },
+  {
     "name": "橡皮鸭",
     "slug": "duck",
     "category": "官方测试模型",
@@ -1365,6 +1402,43 @@
     "stats": {
       "triangles": 202252,
       "meshes": 41,
+      "skins": 0
+    }
+  },
+  {
+    "name": "工厂六轴工业机械臂",
+    "slug": "industrial-six-axis-arm",
+    "category": "机械 / 工程设备",
+    "tags": [
+      "载具",
+      "机械工程",
+      "工程设备",
+      "工业设计",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Original Industrial Articulated Arm",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.5,
+      0.2
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/industrial-six-axis-arm/src/model.js",
+    "glbUrl": "assets/industrial-six-axis-arm/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/industrial-six-axis-arm/preview.png",
+    "glbBytes": 112212,
+    "stats": {
+      "triangles": 22688,
+      "meshes": 21,
       "skins": 0
     }
   },
@@ -1701,6 +1775,43 @@
       "triangles": 28106,
       "meshes": 1,
       "skins": 1
+    }
+  },
+  {
+    "name": "现代开轮方程式赛车（原创）",
+    "slug": "modern-open-wheel-formula-car",
+    "category": "载具 / 汽车赛车",
+    "tags": [
+      "载具",
+      "汽车赛车",
+      "赛车",
+      "原创建模",
+      "静态模型",
+      "原创设计"
+    ],
+    "subtitle": "Saffron Gulf · Original Formula-Inspired Racer",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.5,
+      0.2
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/modern-open-wheel-formula-car/src/model.js",
+    "glbUrl": "assets/modern-open-wheel-formula-car/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/modern-open-wheel-formula-car/preview.png",
+    "glbBytes": 183772,
+    "stats": {
+      "triangles": 44224,
+      "meshes": 21,
+      "skins": 0
     }
   },
   {
@@ -2046,6 +2157,43 @@
     "stats": {
       "triangles": 322996,
       "meshes": 26,
+      "skins": 0
+    }
+  },
+  {
+    "name": "竞技卡丁车（原创）",
+    "slug": "racing-kart",
+    "category": "载具 / 汽车赛车",
+    "tags": [
+      "载具",
+      "汽车赛车",
+      "赛车",
+      "原创建模",
+      "静态模型",
+      "原创设计"
+    ],
+    "subtitle": "Original Redline Racing Kart",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.5,
+      0.2
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/racing-kart/src/model.js",
+    "glbUrl": "assets/racing-kart/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/racing-kart/preview.png",
+    "glbBytes": 208836,
+    "stats": {
+      "triangles": 49340,
+      "meshes": 24,
       "skins": 0
     }
   },

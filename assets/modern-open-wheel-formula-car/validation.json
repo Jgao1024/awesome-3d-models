@@ -1,0 +1,59 @@
+{
+  "slug": "modern-open-wheel-formula-car",
+  "sourceTriangles": 44224,
+  "sourceMeshes": 21,
+  "geometry": {
+    "finiteErrors": 0,
+    "badNormals": 0,
+    "degenerate": 0
+  },
+  "bounds": [
+    2.36714412689209,
+    1.274399935808033,
+    5.408235111236573
+  ],
+  "rawBytes": 880088,
+  "glbBytes": 183772,
+  "sha256": "b77b60efb9d30c0b963e5adea17ca06c43183e817332b5228d6e32806b09e2c8",
+  "validator": "2.0.0-dev.3.10",
+  "rawErrors": 0,
+  "rawWarnings": 0,
+  "errors": 0,
+  "warnings": 0,
+  "decodedErrors": 0,
+  "decodedWarnings": 0,
+  "primitiveCount": 21,
+  "maximumAabbErrorInSourceUnits": 2.2649765014648438e-06,
+  "stats": {
+    "triangles": 44224,
+    "meshes": 21,
+    "skins": 0
+  },
+  "browser": {
+    "slug": "modern-open-wheel-formula-car",
+    "passed": true,
+    "stats": [
+      {
+        "mode": "src",
+        "dimensions": "2.367 × 1.274 × 5.408",
+        "triangles": 44224,
+        "meshes": 21,
+        "vertices": "24,766"
+      },
+      {
+        "mode": "glb",
+        "dimensions": "2.367 × 1.274 × 5.408",
+        "triangles": 44224,
+        "meshes": 21,
+        "vertices": "24,830"
+      }
+    ],
+    "views": 3,
+    "errors": []
+  },
+  "renderMAE": 0.004859619140625,
+  "renderSize": [
+    640,
+    960
+  ]
+}

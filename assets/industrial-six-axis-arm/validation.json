@@ -1,0 +1,59 @@
+{
+  "slug": "industrial-six-axis-arm",
+  "sourceTriangles": 22688,
+  "sourceMeshes": 21,
+  "geometry": {
+    "finiteErrors": 0,
+    "badNormals": 0,
+    "degenerate": 0
+  },
+  "bounds": [
+    1.7835000276565551,
+    4.075447504073382,
+    4.161499920487404
+  ],
+  "rawBytes": 509652,
+  "glbBytes": 112212,
+  "sha256": "207f4dc33ff44874d1f63d290a964a88fd271c1da213ce36fce0e095c32a5270",
+  "validator": "2.0.0-dev.3.10",
+  "rawErrors": 0,
+  "rawWarnings": 0,
+  "errors": 0,
+  "warnings": 0,
+  "decodedErrors": 0,
+  "decodedWarnings": 0,
+  "primitiveCount": 21,
+  "maximumAabbErrorInSourceUnits": 9.5367431640625e-07,
+  "stats": {
+    "triangles": 22688,
+    "meshes": 21,
+    "skins": 0
+  },
+  "browser": {
+    "slug": "industrial-six-axis-arm",
+    "passed": true,
+    "stats": [
+      {
+        "mode": "src",
+        "dimensions": "1.784 × 4.075 × 4.161",
+        "triangles": 22688,
+        "meshes": 21,
+        "vertices": "14,742"
+      },
+      {
+        "mode": "glb",
+        "dimensions": "1.784 × 4.075 × 4.161",
+        "triangles": 22688,
+        "meshes": 21,
+        "vertices": "14,742"
+      }
+    ],
+    "views": 3,
+    "errors": []
+  },
+  "renderMAE": 0.012329508463541666,
+  "renderSize": [
+    640,
+    960
+  ]
+}

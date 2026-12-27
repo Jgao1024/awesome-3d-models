@@ -1,0 +1,27 @@
+{
+  "name": "现代开轮方程式赛车（原创）",
+  "slug": "modern-open-wheel-formula-car",
+  "category": "载具 / 汽车赛车",
+  "tags": [
+    "载具",
+    "汽车赛车",
+    "赛车",
+    "原创建模",
+    "静态模型",
+    "原创设计"
+  ],
+  "subtitle": "Saffron Gulf · Original Formula-Inspired Racer",
+  "origin": "原创设计 · 公开实物外观参考",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.5,
+    0.2
+  ],
+  "actionViews": {}
+}
