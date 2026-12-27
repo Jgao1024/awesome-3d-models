@@ -1,0 +1,17 @@
+{
+  "name": "泰坦尼克号（1912）",
+  "slug": "rms-titanic",
+  "category": "船舶航海",
+  "tags": ["载具", "船舶航海", "远洋邮轮", "原创建模", "静态模型", "泰坦尼克号", "Titanic", "白星航运", "北爱尔兰", "1912"],
+  "subtitle": "RMS Titanic · North Atlantic liner, April 1912",
+  "origin": "英国 · 贝尔法斯特，哈兰德与沃尔夫船厂 401 号",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [-0.46, 0.24],
+  "actionViews": {}
+}
