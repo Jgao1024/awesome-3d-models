@@ -1,0 +1,29 @@
+{
+  "name": "应县木塔 · 佛宫寺释迦塔",
+  "slug": "yingxian-wooden-pagoda",
+  "category": "建筑 / 中国古建",
+  "tags": [
+    "建筑城市",
+    "木塔",
+    "辽代",
+    "斗拱",
+    "山西",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Wooden Pagoda of Yingxian",
+  "origin": "中国 · 山西｜现存外观原创近似",
+  "sourceUrl": "https://english.www.gov.cn/news/202408/20/content_WS66c4549bc6d0868f4e8ea17f.html",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.47,
+    0.17
+  ],
+  "actionViews": {}
+}

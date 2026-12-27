@@ -2569,6 +2569,45 @@
     }
   },
   {
+    "name": "雅典卫城帕特农神庙",
+    "slug": "parthenon-ruin",
+    "category": "建筑 / 世界历史建筑",
+    "tags": [
+      "建筑城市",
+      "多立克柱",
+      "雅典",
+      "卫城",
+      "古希腊",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Parthenon · present ruins",
+    "origin": "希腊 · 雅典｜现存外部遗址原创近似",
+    "sourceUrl": "https://www.ysma.gr/en/monuments/parthenon/",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.78,
+      0.29
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/parthenon-ruin/src/model.js",
+    "glbUrl": "assets/parthenon-ruin/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/parthenon-ruin/preview.png",
+    "glbBytes": 977332,
+    "stats": {
+      "triangles": 350877,
+      "meshes": 3,
+      "skins": 0
+    }
+  },
+  {
     "name": "Momo 海盐圆石机器人",
     "slug": "pebble-helper-robot",
     "category": "玩具 / 原创手办",
@@ -2603,6 +2642,45 @@
     "stats": {
       "triangles": 77620,
       "meshes": 13,
+      "skins": 0
+    }
+  },
+  {
+    "name": "苍松盆景",
+    "slug": "pine-bonsai-diorama",
+    "category": "景观 / 微缩景观",
+    "tags": [
+      "自然景观",
+      "盆景",
+      "松树",
+      "微缩",
+      "植物",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Original miniature mature pine bonsai",
+    "origin": "原创自然主题｜非某现存标本",
+    "sourceUrl": "https://arboretum.harvard.edu/collections/bonsai-and-penjing-collection/",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.43,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/pine-bonsai-diorama/src/model.js",
+    "glbUrl": "assets/pine-bonsai-diorama/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/pine-bonsai-diorama/preview.png",
+    "glbBytes": 1831600,
+    "stats": {
+      "triangles": 230940,
+      "meshes": 7,
       "skins": 0
     }
   },
@@ -3341,6 +3419,45 @@
     }
   },
   {
+    "name": "颐和园佛香阁",
+    "slug": "summer-palace-tower-of-buddhist-incense",
+    "category": "建筑 / 中国古建",
+    "tags": [
+      "建筑城市",
+      "清代",
+      "佛香阁",
+      "颐和园",
+      "琉璃瓦",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Tower of Buddhist Incense, Summer Palace",
+    "origin": "中国 · 北京｜佛香阁及万寿山前台地外观",
+    "sourceUrl": "https://english.beijing.gov.cn/specials/ticketing/parks/202407/t20240719_3753037.html",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.54,
+      0.28
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/summer-palace-tower-of-buddhist-incense/src/model.js",
+    "glbUrl": "assets/summer-palace-tower-of-buddhist-incense/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/summer-palace-tower-of-buddhist-incense/preview.png",
+    "glbBytes": 614264,
+    "stats": {
+      "triangles": 120996,
+      "meshes": 9,
+      "skins": 0
+    }
+  },
+  {
     "name": "悉尼歌剧院",
     "slug": "sydney-opera-house",
     "category": "建筑 / 世界地标",
@@ -3869,6 +3986,45 @@
     "stats": {
       "triangles": 530064,
       "meshes": 10,
+      "skins": 0
+    }
+  },
+  {
+    "name": "应县木塔 · 佛宫寺释迦塔",
+    "slug": "yingxian-wooden-pagoda",
+    "category": "建筑 / 中国古建",
+    "tags": [
+      "建筑城市",
+      "木塔",
+      "辽代",
+      "斗拱",
+      "山西",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Wooden Pagoda of Yingxian",
+    "origin": "中国 · 山西｜现存外观原创近似",
+    "sourceUrl": "https://english.www.gov.cn/news/202408/20/content_WS66c4549bc6d0868f4e8ea17f.html",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.47,
+      0.17
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/yingxian-wooden-pagoda/src/model.js",
+    "glbUrl": "assets/yingxian-wooden-pagoda/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/yingxian-wooden-pagoda/preview.png",
+    "glbBytes": 810836,
+    "stats": {
+      "triangles": 186004,
+      "meshes": 9,
       "skins": 0
     }
   }

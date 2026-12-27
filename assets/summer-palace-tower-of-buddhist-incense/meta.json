@@ -1,0 +1,29 @@
+{
+  "name": "颐和园佛香阁",
+  "slug": "summer-palace-tower-of-buddhist-incense",
+  "category": "建筑 / 中国古建",
+  "tags": [
+    "建筑城市",
+    "清代",
+    "佛香阁",
+    "颐和园",
+    "琉璃瓦",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Tower of Buddhist Incense, Summer Palace",
+  "origin": "中国 · 北京｜佛香阁及万寿山前台地外观",
+  "sourceUrl": "https://english.beijing.gov.cn/specials/ticketing/parks/202407/t20240719_3753037.html",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.54,
+    0.28
+  ],
+  "actionViews": {}
+}
