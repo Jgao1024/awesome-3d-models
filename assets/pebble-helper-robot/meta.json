@@ -1,0 +1,17 @@
+{
+ "name":"Momo 海盐圆石机器人",
+ "slug":"pebble-helper-robot",
+ "category":"玩具 / 原创手办",
+ "tags":["玩具风","角色","机器人","原创手办","科幻","圆润造型","静态模型"],
+ "subtitle":"Momo · Sea-glass Pebble Companion",
+ "origin":"原创设计",
+ "threeVersionLocked":"0.186.1",
+ "sourceEntry":"src/model.js",
+ "motionsFile":"",
+ "glbFile":"model.glb",
+ "factory":"createModel",
+ "defaultAction":"",
+ "animations":[],
+ "camera":[0.34,0.14],
+ "actionViews":{}
+}
