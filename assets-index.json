@@ -2385,5 +2385,47 @@
       "meshes": 1,
       "skins": 0
     }
+  },
+  {
+    "name": "纽约世界贸易中心原双子塔",
+    "slug": "world-trade-center-twin-towers",
+    "category": "建筑 / 城市地标",
+    "tags": [
+      "建筑城市",
+      "建筑",
+      "地标",
+      "美国",
+      "纽约",
+      "曼哈顿",
+      "双子塔",
+      "历史建筑",
+      "现代主义建筑",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Original World Trade Center Twin Towers · Architectural Study",
+    "origin": "美国 · 纽约",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      -0.34,
+      0.12
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/world-trade-center-twin-towers/src/model.js",
+    "glbUrl": "assets/world-trade-center-twin-towers/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/world-trade-center-twin-towers/preview.png",
+    "glbBytes": 5677760,
+    "stats": {
+      "triangles": 64286,
+      "meshes": 56,
+      "skins": 0
+    }
   }
 ]
