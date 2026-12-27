@@ -1,0 +1,17 @@
+{
+ "name":"印度泰姬陵",
+ "slug":"taj-mahal",
+ "category":"建筑 / 世界遗产",
+ "tags":["建筑城市","建筑","地标","印度","阿格拉","泰姬陵","世界遗产","莫卧儿建筑","原创建模","静态模型"],
+ "subtitle":"Taj Mahal · Agra",
+ "origin":"印度 · 阿格拉",
+ "threeVersionLocked":"0.186.1",
+ "sourceEntry":"src/model.js",
+ "motionsFile":"",
+ "glbFile":"model.glb",
+ "factory":"createModel",
+ "defaultAction":"",
+ "animations":[],
+ "camera":[0.13,0.25],
+ "actionViews":{}
+}
