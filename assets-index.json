@@ -1512,9 +1512,11 @@
       "程序化建模",
       "动态模型",
       "烟雾",
-      "蘑菇云"
+      "蘑菇云",
+      "炭黑烟云",
+      "余烬"
     ],
-    "subtitle": "Ash Crown · A cinematic cloud study",
+    "subtitle": "Ash Crown · Charcoal & ember",
     "origin": "原创 · 虚构云雾艺术习作",
     "threeVersionLocked": "0.186.1",
     "sourceEntry": "src/model.js",
@@ -1543,10 +1545,10 @@
     "glbUrl": "assets/mushroom-cloud/model.glb",
     "motionsUrl": "assets/mushroom-cloud/src/motions.js",
     "previewUrl": "assets/mushroom-cloud/preview.png",
-    "glbBytes": 3178308,
+    "glbBytes": 4415240,
     "stats": {
-      "triangles": 87667,
-      "meshes": 76,
+      "triangles": 127273,
+      "meshes": 74,
       "skins": 0
     }
   },

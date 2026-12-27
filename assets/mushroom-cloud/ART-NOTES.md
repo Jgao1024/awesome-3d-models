@@ -1,21 +1,31 @@
-# 蘑菇云 · 灰烬之冠 / Ash Crown
+# 蘑菇云 · 灰烬之冠 / Ash Crown V2
 
-一个虚构的、静音的烟云特效。画面只表现云冠翻卷、弯曲烟柱与贴地薄雾；没有具名事件、场地或物体。造型、灯光与播放节奏由美术设计决定，没有现实尺寸或时间换算。
+虚构、静音的云雾艺术习作。本版按实际观看反馈重做了色彩、体积和上下比例。素材没有现实场地、真实事件、现实尺寸或时间换算；动作时长只是播放器里的节奏。
 
-## 怎么看
+## 画面改动
 
-在图库搜「蘑菇云」或直接打开本地图库的 `/#/model/mushroom-cloud`。默认动作 **云冠翻卷（Billow）** 首尾连续；**烟柱舒展（Unfurl）** 从较小的一团长成展开的云冠，回放时会重新开始。两者都可暂停、拖进度、旋转、缩放。
+- **顶冠**：重新布局上层偏心隆起、翻卷外沿和下方悬垂烟瓣，局部挖出不连续凹槽，不再是一整团均匀受光的白云。
+- **下层**：把分散的薄雾改成有厚度、前后相接的宽烟堤。云冠和下烟堤都加宽，底层略宽于上层。主角度、相同相位、780 × 620 画幅的可见投影宽度如下；这些是画面像素，不是现实尺度。
 
-- **Three.js 源码模式**：真正采样三维密度，原始积云团块、褶皱噪声、笼罩烟柱的软阴影都可绕看。三个密度体叠加，云冠偏暖灰，颈部有弱铜色反照。桌面与窄视口使用不同的取样预算。
-- **GLB 模式 / 下载到其他查看器**：标准 glTF 动画、无光照材质、顶点 RGBA、内部遮挡网格与许多有空间朝向的柔边云片，无需自定义着色器或外部资源。它沿用源码的造型、照明与动作，但并不存储源码专有的三维纹理；放大时颗粒、边缘及透明排序会有别。线框下能看到这些近似网格，不是适合 3D 打印的密闭实体。
+  | 固定镜头的投影宽度 | 第一版 | 第二版 |
+  | --- | ---: | ---: |
+  | 云冠 | 386 px | 545 px |
+  | 下烟堤 | 382 px | 593 px |
 
-## 原创与参考
+  同一镜头，以各部件单独渲染后 Alpha > 64/255 的外界计算。第二版默认循环的这一相位下，底部比云冠宽 8.8%；改变动画相位或观察角度，比例会自然变化。
+- **明暗**：主材质改成炭黑、石墨灰及有限的冷灰轮廓光。暗红与浅橘只混入几段有遮挡的折缝。细节保持在三维材质里，绕到背面仍然存在；不是给截图套滤镜。暗部数据采用平方根编码后在着色器还原，以减少低亮度色阶断层。
 
-[世界气象组织《国际云图集》：积云](https://cloudatlas.wmo.int/en/clouds-genera-cumulus.html) 用于观察大小不一的云瓣、亮部和阴影关系，而非复制任何照片。全部几何、体积数据、材质、噪声和动作由确定性程序生成；没有采样照片、视频或音频。技术接口见 [Three.js AnimationClip](https://threejs.org/docs/pages/AnimationClip.html)、[GLTFExporter](https://threejs.org/docs/pages/GLTFExporter.html) 与 [Khronos glTF Validator](https://github.com/KhronosGroup/glTF-Validator)。
+## 播放与使用
 
-## 复现和验收
+图库搜「蘑菇云」或使用本地图库的 `/#/model/mushroom-cloud`。**云冠翻卷 / Billow** 是无缝循环；**烟柱舒展 / Unfurl** 展现从聚集到展开的动作，会从头回放。可暂停、拖进度条和绕看。
 
-- 运行 `node tools/export.mjs mushroom-cloud` 生成标准 GLB 并重建索引。用项目随附的 Three.js 版本；命令行需要支持仓库模块钩子的 Node。两份独立检出导出相同 SHA-256：`6f67b69e96a911dd6f3eabf4e5eeb0f481fbaf6eff9134be5b8cd04ab60f407b`。
-- 运行 `CHROME_PATH=/path/to/chrome node tools/render_previews.mjs mushroom-cloud` 刷新真实图库缩略图。源码工厂可显式选 `createModel({portable:true})` 生成便携表示，Node 导出默认走该路径。
-- GLB 3,178,308 字节，76 个网格、87,667 个三角面；2 个动画各 84 个轨道。Khronos 校验 0 错误、0 警告；已检查顶点、形变、索引、循环接缝和退化三角形。为降低重复叠色，下载版采用粗一级的内部遮挡网格，外围保留柔边。
-- 已在真实 Chromium / WebGL2 经图库入口载入两种模式、切动作、暂停、拖动进度；另取相同动作相位及反面、俯视角度实渲。390 × 650 的本地软件渲染仅作兼容性检查；没有在实体 iPhone、Mac Safari 或硬件 GPU 上给出帧率保证。
+- **Three.js 源码**：真正的 WebGL2 三维体积取样。云冠、烟柱、下烟堤共用空间照明，又可以分别翻卷。窄视口减少步数。推荐用这一模式看烟丝和低亮度细节。
+- **标准 GLB**：为 Blender 和通用查看器提供无需外部资源的几何近似，包含两套完整关键帧。内层遮挡网格减少不必要的透明叠色，外围采用不同朝向的柔边云片。不是截图公告牌，也不携带专有体积着色器，不能保证毛边、细小暗纹和源码逐像素一致；不适合当作闭合的打印件。
+
+## 创作参考与验收
+
+用[世界气象组织《国际云图集》：积云](https://cloudatlas.wmo.int/en/clouds-genera-cumulus.html)观察云体形状和明暗分层；[Blender Principled Volume 手册](https://docs.blender.org/manual/en/4.5/render/shader_nodes/shader/volume_principled.html)仅作为密度、散射色与局部发光可分开处理的美术参考。没有复制参考图片或录音。网格、纹理、颜色和动作均由原创、固定种子的程序生成。动画与导出接口见 [Three.js AnimationClip](https://threejs.org/docs/pages/AnimationClip.html) 和 [GLTFExporter](https://threejs.org/docs/pages/GLTFExporter.html)。
+
+- Node 按仓库约定运行 `node tools/export.mjs mushroom-cloud`。两份独立检出导出 SHA-256：`ef48497dad5f437ff4046c2585ce432861ddcf40857e407758fcc0a2ea09ae16`。需要图库缩略图时可运行 `CHROME_PATH=/path/to/chrome node tools/render_previews.mjs mushroom-cloud`。
+- GLB **4,415,240 字节**，74 个网格、127,273 个三角面；两个动作各 82 条轨道。Khronos Validator 0 错误、0 警告，网格没有非有限数据、越界索引或退化三角形。GLB 内部完全自包含。
+- 已走实际图库入口：切换源码 / GLB、切动作、暂停、拖进度、旋转与缩放；同机位采集两版的多个动作相位、背面与斜上视图。小视口采用 Chromium / ANGLE SwiftShader 的功能验收，不代表真实手机、Mac Safari 或硬件 GPU 的帧率。

@@ -18,8 +18,8 @@ function noise(x,y,z){
 }
 const lrgb=c=>{const a=c/255;return a<=.04045?a/12.92:((a+.055)/1.055)**2.4};
 const palette=[
-  [0,[41,43,49]], [.21,[67,67,70]], [.39,[101,100,100]], [.56,[143,139,132]],
-  [.73,[187,180,164]], [.88,[223,216,196]], [1,[243,236,214]]
+  [0,[19,22,26]], [.18,[32,34,39]], [.36,[48,50,55]], [.54,[70,70,72]],
+  [.70,[91,89,87]], [.85,[114,109,102]], [1,[151,144,133]]
 ];
 function ramps(x,tab=palette){x=sat(x);let i=1;while(x>tab[i][0]&&i<tab.length-1)i++;
   const a=tab[i-1],b=tab[i],u=(x-a[0])/(b[0]-a[0]);return a[1].map((v,c)=>mix(v,b[1][c],u));}
@@ -37,21 +37,22 @@ function design(part){
           rx*s*j(.85,1.15),ry*s*j(.87,1.23),rz*s*j(.82,1.19));}
  }
  if(part==='crown'){
-   blob(-.10,.01,-.09,1.52,.53,1.29);
-   flock(-.52,.49,-.20,.91,.70,.81,9,.94);
-   flock(.59,.31,-.13,.89,.60,.83,8,.91);
-   flock(-.14,.31,.62,.71,.47,.61,7,.91);
-   // An asymmetrically loaded collar; the underside tucks inward rather than ending flat.
-   const phase=-.30,N=12;
-   for(let i=0;i<N;i++){const a=phase+i*TAU/N+j(-.095,.095),q=j(.84,1.12);
-     const x=Math.cos(a)*(1.46+.11*Math.cos(3*a))-.06,z=Math.sin(a)*(1.16+.09*Math.sin(2*a));
-     flock(x,j(-.19,.10)+.11*Math.cos(a+1),z,j(.54,.78)*q,j(.41,.61)*q,j(.56,.78)*q,5,.82);
+   // Three tiers with discontinuous lobes: undercurl, overhang and a crest set back to the left.
+   blob(-.10,.08,-.08,1.85,.61,1.57);
+   flock(-.72,.57,-.29,1.02,.78,.92,8,.98);
+   flock(.51,.43,-.34,.96,.71,.87,7,.97);
+   flock(.12,.34,.58,.81,.62,.74,6,.9);
+   const phase=-.38,N=11;
+   for(let i=0;i<N;i++){
+     const a=phase+i*TAU/N+j(-.088,.088), q=j(.91,1.14);
+     const r=1.77+.16*Math.sin(3*a+.3)+.11*Math.cos(5*a-.1);
+     const x=-.07+Math.cos(a)*r,z=.89*Math.sin(a)*r-.05,yy=-.16+.21*Math.sin(a+1)+j(-.16,.16);
+     flock(x,yy,z,j(.58,.86)*q,j(.48,.65)*q,j(.62,.84)*q,7,.92);
+     if(i%3!==0){const b=a+.22;flock(Math.cos(b)*r*.88,yy-.23+j(-.05,.11),Math.sin(b)*r*.76-.02,.48,.35,.45,3,.87);}
    }
-   // Smaller growths break up the transition between crest and rim.
-   for(let i=0;i<17;i++){const a=i*2.3999+.16,r=j(.38,1.36);
-     const x=Math.cos(a)*r-.17,z=Math.sin(a)*r*.79-.03;
-     flock(x,.52+j(-.08,.21)-r*.13,z,j(.28,.51),j(.22,.46),j(.26,.47),3,.87);}
-   return {box:[-2.68,-1.07,-2.30,2.62,1.48,2.36],step:.073, k:.079, rough:.205,b};
+   for(let i=0;i<14;i++){const a=i*2.39996+.17,r=j(.53,1.57),x=Math.cos(a)*r-.24,z=.84*Math.sin(a)*r-.05;
+     flock(x,.69+j(-.14,.19)-r*.14,z,j(.34,.55),j(.25,.47),j(.32,.52),4,.92);}
+   return {box:[-3.18,-1.34,-2.85,3.18,1.82,2.85],step:.082, k:.074, rough:.237,b};
  }
  if(part==='column'){
    // A staggered gesture, with two off-axis curling shoulders, not a straight cylinder.
@@ -68,13 +69,19 @@ function design(part){
      blob(x,y,z,r,r*1.18,r*.89);}
    return {box:[-1.58,-.10,-1.42,1.52,3.94,1.45],step:.069, k:.068,rough:.155,b};
  }
- // An irregular, trailing skirt of raised dust, with tapered ends and room to see through gaps.
- flock(-.13,.24,-.07,.98,.41,.84,7,.75);
- const radial=[[-.11,1.72,.38],[.64,1.44,.34],[1.50,1.68,.31],[2.11,1.28,.33],[2.78,1.92,.30],[3.44,1.41,.34],[4.04,1.58,.29],[4.85,1.19,.33],[5.49,1.50,.31]];
- for(const [a,len,w] of radial){for(let k=0;k<3;k++){
-   const u=(k+1)/3,r=len*u,off=.16*Math.sin(k*1.5+a),ww=w*(1.3-.48*u);const x=r*Math.cos(a)+off,z=.89*r*Math.sin(a)-.09;
-   flock(x,.19+.12*(1-u)+.05*Math.cos(a),z,ww*j(.96,1.36),ww*j(.58,.94),ww*j(.9,1.23),3,.74);}}
- return {box:[-2.57,-.49,-2.04,2.40,1.06,2.06],step:.079,k:.057,rough:.12,b};
+ // A weight-bearing, continuous smoke bank, with layered shoulders and ragged low edges.
+ // The lobes overlap so the width does not come from a few disconnected tendrils.
+ blob(-.08,.35,-.08,2.02,.64,1.73);
+ flock(-.19,.46,-.16,1.24,.65,1.02,7,.84);
+ const N=13;for(let i=0;i<N;i++){
+   const a=-.32+TAU*i/N+j(-.082,.082),rl=2.14+.14*Math.sin(3*a-.6)+.10*Math.cos(a+1.7);
+   const x=rl*Math.cos(a)-.06,z=rl*.91*Math.sin(a)-.05,yy=.32+.095*Math.sin(2*a)+j(-.035,.085);
+   const w=j(.58,.77);flock(x,yy,z,w*j(.94,1.09),j(.32,.50),w*j(.91,1.12),6,.91);
+   if(i%4!==2){const ai=a+.21;flock(rl*.70*Math.cos(ai),yy+.17+j(-.08,.07),rl*.64*Math.sin(ai),j(.54,.78),j(.32,.52),j(.48,.73),4,.80);}
+ }
+ for(const [x,z,r] of [[-2.55,.50,.40],[2.53,-.48,.39],[1.61,1.80,.40],[-1.71,-1.72,.38]]){
+   flock(x,.25,z,r,.22,r*1.16,4,.9);}
+ return {box:[-3.52,-.38,-3.10,3.45,1.62,3.07],step:.09,k:.063,rough:.172,b};
 }
 
 function makeField(o,part) {
@@ -101,6 +108,13 @@ function makeField(o,part) {
    // Domain-warped fields: variable size billows with finer etched, broken rims.
    const broad=noise(a,b,c), med=noise(2.08*a+9,2.08*b+skew,2.08*c+12),fine=noise(4.31*a-13,4.31*b-7,4.31*c);
    f[k]+=o.rough*(.77*broad+.37*med+.15*fine+.20*(Math.abs(noise(1.4*a,1.55*b,1.5*c))-.43));
+   // Short uneven undercuts separate banks of smoke, rather than a continuous doughnut.
+   if(part==='crown'&&Y<.46&&Y>-.96){
+     for(const [cx,cy,cz,rx,ry,rz] of [[-.91,-.21,1.49,.48,.17,.41],[.49,-.25,1.78,.42,.19,.36],[1.76,-.27,.63,.40,.18,.38],[-1.76,-.19,-.42,.37,.20,.52],[-.14,-.23,-1.66,.51,.17,.32]]){
+       const qx=(X-cx)/rx,qy=(Y-cy-.057*med)/ry,qz=(Z-cz)/rz,cut=(1-Math.sqrt(qx*qx+qy*qy+qz*qz))*.25;
+       f[k]=Math.max(f[k],cut-.032);
+     }
+   }
    if(part==='column') f[k]=Math.max(f[k],.055-Y);
    if(part==='veil') f[k]=Math.max(f[k],-.045-Y); // a soft, shallow floor contact
  }
@@ -117,34 +131,53 @@ function makeField(o,part) {
 // mesh carries the same RGBA samples in common glTF viewers; no image atlas,
 // view-facing billboard or custom graphics extension is required.
 function artSample(field,part,all) {
- const {at}=field,off=part==='crown'?3.44:0;
+ const {at}=field,off=part==='crown'?3.44:0, L=[-.66,.69,-.30];
  const wd=(x,y,z)=>Math.min(all.crown.at(x+.03,y-3.44,z+.05),all.column.at(x,y,z),all.veil.at(x,y,z));
- const dens=d=>ease((.15-d)/.46),L=[-.62,.68,.39];
+ const dens=d=>ease((.17-d)/.44);
+ const gauss=(x,w)=>Math.exp(-x*x/(w*w));
  return (x,y,z)=>{
-   const d=at(x,y,z),wy=y+off,woX=x+(part==='crown'?-.03:0),woZ=z+(part==='crown'?-.05:0);
-   const n=noise(x*3.3-3,y*3.41,z*3.33+5), n2=noise(x*7.85,y*8.1-5,z*7.3);
-   const D=dens(d)*(.83+.17*n+.065*n2);
-   if(d>.24)return [0,0,0,0];
-   let att=0;
-   for(const [t,w] of [[.07,.115],[.19,.15],[.34,.18],[.54,.22],[.79,.28],[1.08,.31],[1.42,.36],[1.83,.41],[2.31,.50],[2.92,.57]]){
-    att+=w*dens(wd(woX+t*L[0],wy+t*L[1],woZ+t*L[2]));
+   const d=at(x,y,z);if(d>.23)return [0,0,0,0];
+   const wy=y+off,wx=x+(part==='crown'?-.03:0),wz=z+(part==='crown'?-.05:0),angle=Math.atan2(z,x),rr=Math.hypot(x,z*1.07);
+   const n=noise(x*2.85-3,y*3.21,z*2.85+5), f=noise(x*6.62,y*7.11-5,z*6.35), broad=noise(x*1.47+.32*n,y*1.85+7,z*1.57);
+   const curl=noise(x*4.27+1.24*broad,y*3.69+.84*n,z*4.43-.74*f),grain=.49+.34*n+.15*f+.08*curl;
+   const D=dens(d)*(.89+.15*broad+.10*n+.035*f);
+   let depth=0;
+   for(const [t,w] of [[.07,.108],[.18,.15],[.35,.18],[.55,.22],[.84,.29],[1.15,.33],[1.54,.39],[2.01,.46],[2.56,.53],[3.18,.60]]){
+     depth+=w*dens(wd(wx+t*L[0],wy+t*L[1],wz+t*L[2]));}
+   const sun=Math.exp(-2.40*depth), sky=ease(wy/4.9), facing=ease((at(x-.091,y+.089,z-.041)-d+.024)/.15);
+   // A rear-left key and low ambient exposure leave believable near-black pockets.
+   // Only the broken edge facing the key catches a cool ash-grey reflection.
+   const lum=sat(.052+.19*sky+.12*grain+.058*broad+.050*n+.055*curl+.46*sun*(.56+.44*facing)+.11*sun*facing);
+   const smoke=ramps(lum);
+   let ember=0,hot=0;
+   if(part==='crown'){
+     const gy=-.32+.14*Math.sin(2*angle+.58)+.09*Math.sin(4*angle-.52)+.126*n+.055*f;
+     const radial=gauss(rr-(1.89+.18*Math.cos(3*angle)),.79);
+     const bands=gauss(y-gy,.26)*radial;
+     const patch=ease(.61+.50*Math.sin(3*angle-.64)+.54*n+.26*broad);
+     const veins=gauss(y-(gy+.36),.15)*gauss(rr-1.79,.65)*ease(.24+.82*curl+.41*Math.sin(4*angle));
+     ember=sat(bands*(.24+1.01*patch)+veins*.77);
+     hot=sat(bands*ease(.32+.80*Math.cos(2*angle-2.10)+.65*broad+.4*f)+veins*.32);
+   }else if(part==='column'){
+     const channel=.97+.69*Math.sin(1.88*y-.74)+.38*n,arc=gauss(Math.sin((angle-channel)/2),.47);
+     const breakups=ease(.52+.58*Math.sin(3.17*y+.5)+.54*n+.36*curl);
+     ember=sat(gauss(rr-(.43+.13*Math.sin(y*2.4)),.44)*arc*(.34+.78*breakups)*(.35+.65*ease((y-.44)/1.74)));
+     hot=ember*ease(.35+.74*curl+.39*Math.sin(y*3.2-.8));
+   }else{
+     const gy=.30+.13*Math.sin(2.6*angle+.42)+.09*n;
+     const patch=ease(.32+.76*Math.sin(3*angle-.88)+.65*broad+.28*f);
+     ember=sat(gauss(y-gy,.21)*gauss(rr-1.98,.83)*(.20+.80*patch)*.88);
+     hot=ember*ease(.12+.77*curl+.49*Math.sin(2*angle-.2));
    }
-   const shadow=Math.exp(-2.05*att),height=ease(wy/4.4);
-   // Gentle ambient fill in the cloud self-shadow, richer below the crown;
-   // avoid contour highlights that read as painted stone on a hard surface.
-   const orient=.45+.55*ease((at(x-.075,y+.09,z+.053)-d+.035)/.14);
-   const recess=ease((d+.39)/.53);
-   const ff=noise(2.12*x+.51*n,2.14*y-.38*n,2.1*z+3);
-   const offset=noise(3.9*x+1.62*ff,4.1*y,3.85*z+1.3);
-   const curlSoft=noise(x*4.72+1.75*ff,y*4.32+1.36*offset,z*4.52-n*.61);
-   const lit=.035+.13*height+.085*ff+.093*n+.032*n2+.059*offset+.061*curlSoft+.036*recess+.715*shadow*(.61+.39*orient);
-   const c=ramps(lit);
-   let warm=0;
-   if(part==='column')warm=(.24+.53*ease((wy-.58)/2.37))*(.42+.58*ease(.51+.58*n+.26*n2))*(1-.65*shadow);
-   if(part==='crown')warm=.66*ease((.16-y)/.74)*(.30+.70*ease(.39+.62*n-.13*n2))*(1-.58*shadow);
-   if(part==='veil')warm=.19*(1-.53*shadow);
-   c[0]+=warm*67;c[1]+=warm*12;c[2]-=warm*15;
-   return [...c.map(v=>Math.round(255*lrgb(Math.max(0,Math.min(255,v))))),Math.max(0,D)];
+   const soot=ease(.55+.78*curl+.27*f);
+   ember*=.76+.24*soot;
+   hot*=.83+.17*soot;
+   const value=sat(.11+.59*ember+.54*hot+.12*f+.06*curl);
+   const coal=ramps(value,[[0,[88,28,24]],[.30,[130,34,26]],[.55,[174,46,28]],[.73,[210,73,34]],[.86,[231,119,57]],[1,[245,179,108]]]);
+   const glazing=sat(ember*(.64+.34*ease((-d+.01)/.32))*(.91+.14*grain));
+   // In linear-light mixtures even a thin amber edge can show through a dark fold.
+   const c=smoke.map((v,i)=>255*mix(lrgb(v),lrgb(coal[i]),glazing));
+   return [c[0],c[1],c[2],Math.max(0,D)];
  };
 }
 function artWarp(part,X,Y,Z){
@@ -185,7 +218,7 @@ function addVolume(group,part,F,all,name){
  // View-independent "volume confetti": small, feathered disks in different 3D
  // orientations (never screen-facing). Position/density and baked light come from
  // the same continuous field. Spatial bins help sort the blending from any angle.
- const bins=new Map(),step=part==='crown'?.172:part==='column'?.149:.163,counts=len.map(n=>Math.ceil(n/step));
+ const bins=new Map(),step=part==='crown'?.199:part==='column'?.153:.199,counts=len.map(n=>Math.ceil(n/step));
  const rc=(a,b)=>mix(a,b,rand()),vprod=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
  const norm=v=>{const k=Math.hypot(...v)||1;return v.map(a=>a/k)};
  

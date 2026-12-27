@@ -4,7 +4,7 @@
  * standard translucent geometry and can be viewed without this shader.
  */
 import * as T from 'three';
-const lo=new T.Vector3(-2.62,-.22,-2.34),hi=new T.Vector3(2.62,5.14,2.34);
+const lo=new T.Vector3(-3.68,-.23,-3.34),hi=new T.Vector3(3.68,5.55,3.34);
 // Original periodic Worley / noise tile supplies small folds even when the viewer zooms.
 function foldsTexture(){
  const n=40,bytes=new Uint8Array(n*n*n*4),wrap=(x,m)=>(x%m+m)%m;
@@ -24,12 +24,12 @@ function foldsTexture(){
 export function volumeModel(fields,shade){
  const root=new T.Group();root.name='AshCrown';root.userData={subject:'Original volumetric cloud artwork, no physical scale'};
  const rig={},U={cam:{value:new T.Vector3()},lo:{value:lo},hi:{value:hi},phase:{value:new T.Vector3()}};
- U.folds={value:foldsTexture()};U.budget={value:64};let seq=0;
+ U.folds={value:foldsTexture()};U.budget={value:64};U.sway={value:new T.Vector3()};let seq=0;
  for(const [part,name] of [['veil','GroundVeil'],['column','FoldedColumn'],['crown','RollingCrown']]){
    const f=fields[part],colour=shade(f,part,fields),{x0,y0,z0,nx,ny,nz,h}=f,rgba=new Uint8Array(nx*ny*nz*4);
    for(let z=0,k=0;z<nz;z++)for(let y=0;y<ny;y++)for(let x=0;x<nx;x++,k++){
      const d=f.f[k];if(d>.205)continue;
-     const c=colour(x0+x*h,y0+y*h,z0+z*h);rgba[k*4]=c[0];rgba[k*4+1]=c[1];rgba[k*4+2]=c[2];rgba[k*4+3]=Math.round(255*Math.min(1,c[3]));}
+     const c=colour(x0+x*h,y0+y*h,z0+z*h);for(let channel=0;channel<3;channel++)rgba[k*4+channel]=Math.round(Math.sqrt(Math.min(1,c[channel]/255))*255);rgba[k*4+3]=Math.round(255*Math.min(1,c[3]));}
    const tex=new T.Data3DTexture(rgba,nx,ny,nz);tex.format=T.RGBAFormat;tex.type=T.UnsignedByteType;tex.minFilter=tex.magFilter=T.LinearFilter;tex.unpackAlignment=1;tex.needsUpdate=true;
    const group=new T.Group();group.name=name;if(part==='crown')group.position.set(-.03,3.44,-.05);
    const dial=new T.Object3D();dial.name=name+'_PaintFlow';dial.morphTargetInfluences=[0];group.add(dial);rig[part]=group;root.add(group);
@@ -43,7 +43,7 @@ export function volumeModel(fields,shade){
  precision highp sampler3D;
  in vec3 endPoint;
  out vec4 outColor;
- uniform vec3 cam, lo, hi, phase, org0,org1,org2,size0,size1,size2;
+ uniform vec3 cam, lo, hi, phase, sway, org0,org1,org2,size0,size1,size2;
  uniform mat4 inv0,inv1,inv2;uniform sampler3D fog0,fog1,fog2,folds;uniform int budget;
  vec4 sampleCloud(sampler3D f,vec3 pos,vec3 org,vec3 size,float roll,int which) {
    vec3 p=pos;
@@ -58,13 +58,14 @@ export function volumeModel(fields,shade){
    // Warp and erode the softer edge using the same static 3D detail in all views.
    vec4 value=texture(f,uv);if(value.a<.012)return vec4(0.);
    float scale=which==2?.44:(which==1?.53:.61);
-   vec3 coord=p*scale+vec3(.26,.41,.08)+roll*vec3(.014,-.026,.018);
+   float drift=which==2?sway.z:(which==1?sway.y:sway.x);
+   vec3 coord=p*scale+vec3(.26,.41,.08)+roll*vec3(.031,-.058,.031)+drift*vec3(-.026,.022,.018);
    vec4 g=texture(folds,coord), g2=texture(folds,coord*2.18+vec3(.18,.47,.11)+.11*g.rgb);
-   vec3 warp=vec3(g.r-.54,g.b-.51,g.g-.35)*vec3(.21,.19,.18);
-   value=texture(f,uv+warp/size);
+   vec3 warp=vec3(g.r-.54,g.b-.51,g.g-.35)*vec3(.24,.20,.23);
+   value=texture(f,uv+warp/size);value.rgb*=value.rgb; // sqrt-encoded dark smoke keeps extra precision near black
    float micro=g.r*.50+g.g*.13+g2.r*.37;
    value.a=clamp(value.a*(.76+1.22*micro)-(.92-micro)*.28*(1.-.53*value.a),0.,1.);
-   float motif=(g.a-.5)*(.45+g.r*.42)+(g2.a-.5)*.28+(g2.g-.30)*.155;
+   float motif=(g.a-.5)*(.49+g.r*.44)+(g2.a-.5)*.28+(g2.g-.30)*.155;
    value.rgb*=clamp(.94+motif,.46,1.51);
    return value;
  }
@@ -81,7 +82,7 @@ export function volumeModel(fields,shade){
      vec4 v=sampleCloud(fog0,p0,org0,size0,phase.x,0);
      vec4 s=sampleCloud(fog1,p1,org1,size1,phase.y,1);
      vec4 c=sampleCloud(fog2,p2,org2,size2,phase.z,2);
-     vec3 w=vec3(v.a*4.3,s.a*6.0,c.a*6.65);float sum=w.x+w.y+w.z;
+     vec3 w=vec3(v.a*6.2,s.a*6.25,c.a*6.35);float sum=w.x+w.y+w.z;
      if(sum>.001){float op=1.-exp(-sum*ds);vec3 colour=(v.rgb*w.x+s.rgb*w.y+c.rgb*w.z)/sum;
        accum+=Tleft*op*colour;Tleft*=1.-op;if(Tleft<.012)break;}
      p0+=d0;p1+=d1;p2+=d2;
@@ -99,7 +100,7 @@ export function volumeModel(fields,shade){
  art.customDepthMaterial=new T.ShaderMaterial({vertexShader:'void main(){gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0);}',fragmentShader:'void main(){discard;}'});
  const invRoot=new T.Matrix4(),world=new T.Vector3();
  art.onBeforeRender=(_r,_s,cam)=>{invRoot.copy(root.matrixWorld).invert();cam.getWorldPosition(world);U.cam.value.copy(world).applyMatrix4(invRoot);
-   U.budget.value=_r.domElement.clientWidth<520?46:64;let n=0;for(const group of Object.values(rig)){U['inv'+n].value.copy(group.matrix).invert();U.phase.value.setComponent(n,group.children[0].morphTargetInfluences[0]);n++;}};
+   U.budget.value=_r.domElement.clientWidth<520?46:64;let n=0;for(const group of Object.values(rig)){U['inv'+n].value.copy(group.matrix).invert();U.phase.value.setComponent(n,group.children[0].morphTargetInfluences[0]);U.sway.value.setComponent(n,7.5*group.rotation.y);n++;}};
  // The viewer disposes textures it finds on materials; the volume also owns
  // uniforms and its depth material. Tie those to the ordinary dispose event.
  mat.addEventListener('dispose',()=>{for(let i=0;i<3;i++)U['fog'+i].value.dispose();U.folds.value.dispose();art.customDepthMaterial.dispose();});
