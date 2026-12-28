@@ -1,0 +1,29 @@
+{
+  "name": "泉州开元寺东西双塔",
+  "slug": "quanzhou-kaiyuan-twin-pagodas",
+  "category": "建筑 / 中国古建",
+  "tags": [
+    "建筑城市",
+    "泉州",
+    "宋代",
+    "石塔",
+    "双塔",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Kaiyuan Temple Twin Pagodas",
+  "origin": "中国 · 福建泉州｜双石塔与寺院外观原创近似",
+  "sourceUrl": "https://www.quanzhou.gov.cn/lyb/lytj/rmjdtj/202202/t20220224_2699974.htm",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.34,
+    0.24
+  ],
+  "actionViews": {}
+}

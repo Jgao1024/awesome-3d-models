@@ -1,0 +1,29 @@
+{
+  "name": "上海南浦大桥 · 螺旋引桥",
+  "slug": "shanghai-nanpu-bridge",
+  "category": "建筑 / 桥梁",
+  "tags": [
+    "建筑城市",
+    "上海",
+    "斜拉桥",
+    "黄浦江",
+    "螺旋引桥",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Nanpu Bridge · cable-stayed span and spiral approach",
+  "origin": "中国 · 上海｜代表性外观近似",
+  "sourceUrl": "https://www.guinnessworldrecords.com/world-records/113253-largest-spiral-access-to-a-bridge",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.62,
+    0.46
+  ],
+  "actionViews": {}
+}

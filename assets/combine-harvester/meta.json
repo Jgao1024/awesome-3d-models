@@ -1,0 +1,27 @@
+{
+  "name": "农业联合收割机",
+  "slug": "combine-harvester",
+  "category": "机械 / 工程设备",
+  "tags": [
+    "载具",
+    "机械工程",
+    "工程设备",
+    "工业设计",
+    "静态模型",
+    "原创建模"
+  ],
+  "subtitle": "Civil combine harvester exterior",
+  "origin": "原创设计 · 公开实物外观参考",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.52,
+    0.21
+  ],
+  "actionViews": {}
+}

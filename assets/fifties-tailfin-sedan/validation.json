@@ -1,0 +1,59 @@
+{
+  "slug": "fifties-tailfin-sedan",
+  "sourceTriangles": 144920,
+  "sourceMeshes": 20,
+  "geometry": {
+    "finiteErrors": 0,
+    "badNormals": 0,
+    "degenerate": 0
+  },
+  "bounds": [
+    2.0127887177467345,
+    1.6122041641920806,
+    5.601210157871247
+  ],
+  "rawBytes": 2703924,
+  "glbBytes": 559892,
+  "sha256": "5a1f3d0daacd064ed82913f85985754dbf9e00b658850de994c7e826058c89ba",
+  "validator": "2.0.0-dev.3.10",
+  "rawErrors": 0,
+  "rawWarnings": 0,
+  "errors": 0,
+  "warnings": 0,
+  "decodedErrors": 0,
+  "decodedWarnings": 0,
+  "primitiveCount": 20,
+  "maximumAabbErrorInSourceUnits": 2.5033950805664062e-06,
+  "stats": {
+    "triangles": 144920,
+    "meshes": 20,
+    "skins": 0
+  },
+  "browser": {
+    "slug": "fifties-tailfin-sedan",
+    "passed": true,
+    "stats": [
+      {
+        "mode": "src",
+        "dimensions": "2.013 × 1.612 × 5.601",
+        "triangles": 144920,
+        "meshes": 20,
+        "vertices": "75,590"
+      },
+      {
+        "mode": "glb",
+        "dimensions": "2.013 × 1.612 × 5.601",
+        "triangles": 144920,
+        "meshes": 20,
+        "vertices": "75,622"
+      }
+    ],
+    "views": 3,
+    "errors": []
+  },
+  "renderMAE": 0.011437581380208334,
+  "renderSize": [
+    640,
+    960
+  ]
+}

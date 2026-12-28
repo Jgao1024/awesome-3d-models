@@ -1,0 +1,27 @@
+{
+  "name": "古典天球仪",
+  "slug": "antique-armillary-sphere-display",
+  "category": "器物 / 科学仪器",
+  "tags": [
+    "室内设计",
+    "器物",
+    "自然景观",
+    "原创建模",
+    "静态模型",
+    "古典天球仪"
+  ],
+  "subtitle": "Antique Armillary Sphere · Display object",
+  "origin": "原创设计",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.58,
+    0.24
+  ],
+  "actionViews": {}
+}

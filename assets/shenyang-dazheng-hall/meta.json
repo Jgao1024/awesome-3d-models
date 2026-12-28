@@ -1,0 +1,29 @@
+{
+  "name": "沈阳故宫大政殿及十王亭",
+  "slug": "shenyang-dazheng-hall",
+  "category": "建筑 / 中国古建",
+  "tags": [
+    "建筑城市",
+    "沈阳故宫",
+    "八角重檐",
+    "清代",
+    "十王亭",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Dazheng Hall and Ten Pavilions, Mukden Palace",
+  "origin": "中国 · 辽宁沈阳｜清初宫殿外观原创近似",
+  "sourceUrl": "https://whly.ln.gov.cn/whly/wlzt/lnww/sjwhycd/BF3E60DFFEB54EEA9B2EAA13B7AB2A6E/",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.45,
+    0.35
+  ],
+  "actionViews": {}
+}

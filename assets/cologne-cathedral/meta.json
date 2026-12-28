@@ -1,0 +1,29 @@
+{
+  "name": "科隆大教堂",
+  "slug": "cologne-cathedral",
+  "category": "建筑 / 世界历史建筑",
+  "tags": [
+    "建筑城市",
+    "德国",
+    "哥特式",
+    "科隆",
+    "双塔",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Cologne Cathedral · Gothic twin spires",
+  "origin": "德国 · 科隆｜深色石材与双尖塔原创建模",
+  "sourceUrl": "https://www.koelner-dom.de/erleben/der-dom-in-zahlen",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.51,
+    0.2
+  ],
+  "actionViews": {}
+}

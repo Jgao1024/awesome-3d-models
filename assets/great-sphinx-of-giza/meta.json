@@ -1,0 +1,29 @@
+{
+  "name": "吉萨狮身人面像",
+  "slug": "great-sphinx-of-giza",
+  "category": "建筑 / 世界历史建筑",
+  "tags": [
+    "建筑城市",
+    "古埃及",
+    "吉萨",
+    "石雕",
+    "遗址",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Great Sphinx of Giza · weathered exterior",
+  "origin": "埃及 · 吉萨｜石灰岩残存现貌原创近似",
+  "sourceUrl": "https://egymonuments.gov.eg/monuments/the-great-sphinx/",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.62,
+    0.24
+  ],
+  "actionViews": {}
+}

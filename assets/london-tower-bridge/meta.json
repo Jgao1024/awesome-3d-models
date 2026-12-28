@@ -1,0 +1,29 @@
+{
+  "name": "伦敦塔桥",
+  "slug": "london-tower-bridge",
+  "category": "建筑 / 桥梁",
+  "tags": [
+    "建筑城市",
+    "伦敦",
+    "哥特式",
+    "塔桥",
+    "桥梁",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Tower Bridge, London · closed exterior",
+  "origin": "英国 · 伦敦｜桥塔外观原创",
+  "sourceUrl": "https://www.towerbridge.org.uk/stories/what-type-of-bridge-is-tower-bridge",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.32,
+    0.25
+  ],
+  "actionViews": {}
+}

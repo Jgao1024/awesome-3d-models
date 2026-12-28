@@ -1,0 +1,26 @@
+{
+  "name": "黄铜喇叭留声机（无声音）",
+  "slug": "brass-horn-gramophone",
+  "category": "器物 / 生活设计",
+  "tags": [
+    "器物",
+    "生活设计",
+    "复古",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Original Antique Brass Horn Gramophone",
+  "origin": "原创设计 · 公开实物外观参考",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.52,
+    0.21
+  ],
+  "actionViews": {}
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "classic-boxy-offroad-wagon",
+  "sourceTriangles": 147124,
+  "sourceMeshes": 20,
+  "geometry": {
+    "finiteErrors": 0,
+    "badNormals": 0,
+    "degenerate": 0
+  },
+  "bounds": [
+    2.3842998814582823,
+    2.5627316140662875,
+    5.0200251293182365
+  ],
+  "rawBytes": 2744484,
+  "glbBytes": 583432,
+  "sha256": "e3ffd27cd87603e6ebf1cd306b4f5bad7fb0741341ca65df4f0c5361df37dc1b",
+  "validator": "2.0.0-dev.3.10",
+  "rawErrors": 0,
+  "rawWarnings": 0,
+  "errors": 0,
+  "warnings": 0,
+  "decodedErrors": 0,
+  "decodedWarnings": 0,
+  "primitiveCount": 20,
+  "maximumAabbErrorInSourceUnits": 1.9073486328125e-06,
+  "stats": {
+    "triangles": 147124,
+    "meshes": 20,
+    "skins": 0
+  },
+  "browser": {
+    "slug": "classic-boxy-offroad-wagon",
+    "passed": true,
+    "stats": [
+      {
+        "mode": "src",
+        "dimensions": "2.384 × 2.563 × 5.02",
+        "triangles": 147124,
+        "meshes": 20,
+        "vertices": "76,748"
+      },
+      {
+        "mode": "glb",
+        "dimensions": "2.384 × 2.563 × 5.02",
+        "triangles": 147124,
+        "meshes": 20,
+        "vertices": "76,748"
+      }
+    ],
+    "views": 3,
+    "errors": []
+  },
+  "renderMAE": 0.009804280598958333,
+  "renderSize": [
+    640,
+    960
+  ]
+}

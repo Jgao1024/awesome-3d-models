@@ -1,0 +1,25 @@
+{
+  "name": "威尼斯贡多拉",
+  "slug": "venetian-gondola",
+  "category": "载具 / 民用交通",
+  "tags": [
+    "载具",
+    "民用交通",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Original Venetian Gondola",
+  "origin": "原创设计 · 公开实物外观参考",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.52,
+    0.21
+  ],
+  "actionViews": {}
+}

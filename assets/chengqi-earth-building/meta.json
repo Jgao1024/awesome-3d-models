@@ -1,0 +1,29 @@
+{
+  "name": "福建永定承启楼",
+  "slug": "chengqi-earth-building",
+  "category": "建筑 / 中国古建",
+  "tags": [
+    "建筑城市",
+    "福建",
+    "客家",
+    "土楼",
+    "传统民居",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Chengqi Lou, Fujian Tulou",
+  "origin": "中国 · 福建龙岩｜四圈客家土楼原创近似",
+  "sourceUrl": "https://whc.unesco.org/en/list/1113",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.58,
+    0.56
+  ],
+  "actionViews": {}
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "venetian-gondola",
+  "sourceTriangles": 20384,
+  "sourceMeshes": 9,
+  "geometry": {
+    "finiteErrors": 0,
+    "badNormals": 0,
+    "degenerate": 0
+  },
+  "bounds": [
+    1.629508149623871,
+    1.5549952824413777,
+    6.009260036945343
+  ],
+  "rawBytes": 388932,
+  "glbBytes": 89020,
+  "sha256": "e41d2e755c7c4294ecc38d4fdf5dcdf8f1f335a90edc08cfb7884399b7da4699",
+  "validator": "2.0.0-dev.3.10",
+  "rawErrors": 0,
+  "rawWarnings": 0,
+  "errors": 0,
+  "warnings": 0,
+  "decodedErrors": 0,
+  "decodedWarnings": 0,
+  "primitiveCount": 9,
+  "maximumAabbErrorInSourceUnits": 2.4437904357910156e-06,
+  "stats": {
+    "triangles": 20384,
+    "meshes": 9,
+    "skins": 0
+  },
+  "browser": {
+    "slug": "venetian-gondola",
+    "passed": true,
+    "stats": [
+      {
+        "mode": "src",
+        "dimensions": "1.63 × 1.555 × 6.009",
+        "triangles": 20384,
+        "meshes": 9,
+        "vertices": "10,720"
+      },
+      {
+        "mode": "glb",
+        "dimensions": "1.63 × 1.555 × 6.009",
+        "triangles": 20384,
+        "meshes": 9,
+        "vertices": "10,720"
+      }
+    ],
+    "views": 3,
+    "errors": []
+  },
+  "renderMAE": 0.002674560546875,
+  "renderSize": [
+    640,
+    960
+  ]
+}

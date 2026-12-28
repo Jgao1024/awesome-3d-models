@@ -1,0 +1,28 @@
+{
+  "name": "彩虹巨嘴鸟",
+  "slug": "keel-billed-toucan",
+  "category": "动物 / 鸟类",
+  "tags": [
+    "动物生物",
+    "写实动物",
+    "动物",
+    "自然",
+    "原创建模",
+    "静态模型",
+    "彩虹巨嘴鸟"
+  ],
+  "subtitle": "Keel-billed Toucan · Ramphastos sulfuratus",
+  "origin": "物种外观原创模型",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.31,
+    0.19
+  ],
+  "actionViews": {}
+}

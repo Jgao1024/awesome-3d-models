@@ -1,0 +1,29 @@
+{
+  "name": "纽约自由女神像",
+  "slug": "statue-of-liberty",
+  "category": "建筑 / 世界历史建筑",
+  "tags": [
+    "建筑城市",
+    "纽约",
+    "铜像",
+    "雕塑",
+    "自由女神",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Statue of Liberty · copper figure and pedestal",
+  "origin": "美国 · 纽约｜1886年公共领域雕塑原创外观近似",
+  "sourceUrl": "https://home.nps.gov/stli/learn/statue-of-liberty-facts.htm",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.42,
+    0.16
+  ],
+  "actionViews": {}
+}

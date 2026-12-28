@@ -1,0 +1,26 @@
+{
+  "name": "1960年代美式Fastback肌肉车（原创）",
+  "slug": "sixties-fastback-muscle-car",
+  "category": "载具 / 汽车赛车",
+  "tags": [
+    "载具",
+    "汽车赛车",
+    "赛车",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Original 1960s Fastback Muscle Car",
+  "origin": "原创设计 · 公开实物外观参考",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.52,
+    0.21
+  ],
+  "actionViews": {}
+}

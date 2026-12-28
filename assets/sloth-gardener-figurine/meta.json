@@ -1,0 +1,27 @@
+{
+  "name": "慢慢树懒园丁",
+  "slug": "sloth-gardener-figurine",
+  "category": "玩具 / 原创手办",
+  "tags": [
+    "玩具风",
+    "角色",
+    "原创手办",
+    "原创建模",
+    "静态模型",
+    "慢慢树懒园丁"
+  ],
+  "subtitle": "Sloth Gardener · Original collectible",
+  "origin": "原创设计",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.31,
+    0.18
+  ],
+  "actionViews": {}
+}

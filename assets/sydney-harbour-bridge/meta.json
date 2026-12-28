@@ -1,0 +1,29 @@
+{
+  "name": "悉尼海港大桥",
+  "slug": "sydney-harbour-bridge",
+  "category": "建筑 / 桥梁",
+  "tags": [
+    "建筑城市",
+    "悉尼",
+    "海港",
+    "拱桥",
+    "钢构",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Sydney Harbour Bridge · steel arch",
+  "origin": "澳大利亚 · 悉尼｜钢拱和花岗岩塔柱外观",
+  "sourceUrl": "https://www.transport.nsw.gov.au/",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.22,
+    0.22
+  ],
+  "actionViews": {}
+}

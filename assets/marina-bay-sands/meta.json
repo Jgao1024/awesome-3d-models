@@ -1,0 +1,29 @@
+{
+  "name": "新加坡滨海湾金沙",
+  "slug": "marina-bay-sands",
+  "category": "建筑 / 现代地标",
+  "tags": [
+    "建筑城市",
+    "新加坡",
+    "天际线",
+    "酒店",
+    "现代建筑",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Marina Bay Sands · hotel towers and SkyPark",
+  "origin": "新加坡｜天际游船式平台与三塔原创近似",
+  "sourceUrl": "https://www.marinabaysands.com/guides/exceptional-experiences/marina-bay-sands-architecture.html",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.41,
+    0.24
+  ],
+  "actionViews": {}
+}

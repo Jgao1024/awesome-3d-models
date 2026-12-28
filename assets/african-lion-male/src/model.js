@@ -1,0 +1,14 @@
+import * as T from 'three';import {surface,E,L,EL,loft,kit,terrain,eye,C,lerp,smooth,grain,H,TAU} from './sculpt.js';
+export function createModel(){
+ const root=new T.Group(),B=kit(root,{iris:[0xb28d3c,.27],pupil:[0x211d15,.18],shine:[0xf1deb6,.28],nose:[0x46372d,.50],mouth:[0x4e352a,.8],ear:[0x8f6545,.85],claw:[0x776451,.83],tuft:[0x543421,.90],grass:[0x8b8a49,.93,0,true],stone:[0x897f66,.92]});
+ terrain(root,B,1.74,.95,(x,z)=>lerp(C(0xb29a70),C(0x89834e),.3+.17*Math.sin(x*13+z*10)),{height:.14});
+ const S=[E([-.22,1.13,0],[.75,.42,.34]),E([.45,1.17,0],[.42,.45,.39]),E([-.74,1.08,0],[.37,.36,.32]),EL([.54,1.19,0],[.81,1.49,0],.29,.27,.11),E([.95,1.49,0],[.33,.31,.29]),E([1.17,1.41,0],[.235,.185,.19]),E([1.19,1.46,.10],[.157,.128,.125]),E([1.19,1.46,-.10],[.157,.128,.125])];
+ for(let s of [-1,1]){let z=s*.235,shift=s*.10;S.push(EL([.49,1.17,z],[.54,.65,z],.178,.14,.12),L([.54,.68,z],[.52+shift,.27,z],.096,.077),E([.59+shift,.218,z],[.15,.084,.12]),EL([-.75,1.04,z],[-.70,.66,z],.224,.18,.13),L([-.70,.70,z],[-.94+shift,.43,z],.12,.075),L([-.94+shift,.43,z],[-.79+shift,.25,z],.07,.073),E([-.70+shift,.219,z],[.159,.084,.119]));}
+ function fur(x,y,z){let c=lerp(C(0x9a6737),C(0xc69a61),.44+.075*grain(x,y,z)+.10*Math.sin(y*11));return c.lerp(C(0xdaccab),(1-smooth(.95,1.15,y))*(1-smooth(.18,.36,Math.abs(z)))*.62+smooth(1.10,1.31,x)*(1-smooth(1.42,1.54,y))*.54);}
+ surface(root,'Continuous male lion anatomy',S,{step:.034,blend:.065,fur:.0011,roughness:.86,bounds:[[-1.21,.12,-.49],[1.41,1.86,.49]]},fur);
+ let M=[E([.66,1.46,0],[.48,.57,.48]),E([.55,1.15,0],[.38,.36,.40]),E([.76,1.75,0],[.33,.31,.36])];for(let s of [-1,1])for(let i=0;i<16;i++){let a=TAU*i/16;let y=1.44+.41*Math.cos(a),z=s*(.31+.11*Math.sin(a)),x=.78-.18*Math.sin(a);M.push(EL([x-.20,y+.065,z*.72],[x+.085+.025*H(i,s),y-.11-.06*H(i,s,4),z],.119,.108,.055));}
+ surface(root,'Heavy flowing mane with long irregular tufts',M,{step:.031,blend:.049,fur:.0042,roughness:.92,bounds:[[.10,.75,-.57],[1.18,2.08,.57]],subtract:[E([1.09,1.49,0],[.42,.37,.295])]},(x,y,z)=>lerp(C(0x533322),C(0x94623d),.31+.13*Math.sin(y*15+z*8+x*5)+.035*grain(x,y,z)));
+ for(let s of [-1,1]){B.sph('ear',[.88,1.744,s*.24],[.109,.11,.069],[0,0,.18]);eye(B,[1.096,1.592,s*.225],[.31,.09,s],.046,'iris','pupil','shine',[1,.75,.59]);B.tube('mouth',[[1.18,1.397,s*.147],[1.31,1.379,s*.102],[1.37,1.408,s*.050]],.006,22);}
+ B.sph('nose',[1.365,1.477,0],[.062,.048,.095]);loft(root,'Long swaying lion tail',[[-1.02,1.22,0,.063,.061],[-1.35,1.04,.10,.04,.043],[-1.58,.78,.28,.03,.027],[-1.65,.60,.45,.027,.025]],[0,1,0],fur,{steps:43,sides:22});B.sph('tuft',[-1.66,.59,.46],[.075,.13,.065],[.35,0,-.36]);
+ for(let i=0;i<19;i++){let x=(H(i,8)-.5)*3.1,z=(H(i,4)-.5)*1.6;if(Math.abs(z)<.45)continue;for(let k=0;k<3;k++)B.leaf('grass',[x,.15,z],[x+.08*Math.cos(k*2),.28+.15*H(i,k),z+.08*Math.sin(k*2)],.011,.018);}B.finish();return root;
+}

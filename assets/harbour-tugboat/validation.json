@@ -1,0 +1,59 @@
+{
+  "slug": "harbour-tugboat",
+  "sourceTriangles": 40152,
+  "sourceMeshes": 19,
+  "geometry": {
+    "finiteErrors": 0,
+    "badNormals": 0,
+    "degenerate": 0
+  },
+  "bounds": [
+    2.2263188660144806,
+    3.563124993816018,
+    5.0731149315834045
+  ],
+  "rawBytes": 797472,
+  "glbBytes": 181048,
+  "sha256": "33305ba67239b5c2b18421becd16369e7f35b99c75463336a644d13b4298852a",
+  "validator": "2.0.0-dev.3.10",
+  "rawErrors": 0,
+  "rawWarnings": 0,
+  "errors": 0,
+  "warnings": 0,
+  "decodedErrors": 0,
+  "decodedWarnings": 0,
+  "primitiveCount": 19,
+  "maximumAabbErrorInSourceUnits": 1.7881393432617188e-06,
+  "stats": {
+    "triangles": 40152,
+    "meshes": 19,
+    "skins": 0
+  },
+  "browser": {
+    "slug": "harbour-tugboat",
+    "passed": true,
+    "stats": [
+      {
+        "mode": "src",
+        "dimensions": "2.226 × 3.563 × 5.073",
+        "triangles": 40152,
+        "meshes": 19,
+        "vertices": "22,410"
+      },
+      {
+        "mode": "glb",
+        "dimensions": "2.226 × 3.563 × 5.073",
+        "triangles": 40152,
+        "meshes": 19,
+        "vertices": "22,410"
+      }
+    ],
+    "views": 3,
+    "errors": []
+  },
+  "renderMAE": 0.005738932291666667,
+  "renderSize": [
+    640,
+    960
+  ]
+}

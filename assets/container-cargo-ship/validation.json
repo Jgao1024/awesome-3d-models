@@ -1,0 +1,59 @@
+{
+  "slug": "container-cargo-ship",
+  "sourceTriangles": 78372,
+  "sourceMeshes": 25,
+  "geometry": {
+    "finiteErrors": 0,
+    "badNormals": 0,
+    "degenerate": 0
+  },
+  "bounds": [
+    1.432824647426605,
+    2.556400060355663,
+    6.3070831084251395
+  ],
+  "rawBytes": 2258484,
+  "glbBytes": 316428,
+  "sha256": "47f92eb14881287ec52b2e926c1d6fe6c773e7f0bbbb9dccb7177d40ce2112c8",
+  "validator": "2.0.0-dev.3.10",
+  "rawErrors": 0,
+  "rawWarnings": 0,
+  "errors": 0,
+  "warnings": 0,
+  "decodedErrors": 0,
+  "decodedWarnings": 0,
+  "primitiveCount": 25,
+  "maximumAabbErrorInSourceUnits": 2.9802322387695312e-06,
+  "stats": {
+    "triangles": 78372,
+    "meshes": 25,
+    "skins": 0
+  },
+  "browser": {
+    "slug": "container-cargo-ship",
+    "passed": true,
+    "stats": [
+      {
+        "mode": "src",
+        "dimensions": "1.433 × 2.556 × 6.307",
+        "triangles": 78372,
+        "meshes": 25,
+        "vertices": "73,532"
+      },
+      {
+        "mode": "glb",
+        "dimensions": "1.433 × 2.556 × 6.307",
+        "triangles": 78372,
+        "meshes": 25,
+        "vertices": "73,532"
+      }
+    ],
+    "views": 3,
+    "errors": []
+  },
+  "renderMAE": 0.025087483723958335,
+  "renderSize": [
+    640,
+    960
+  ]
+}

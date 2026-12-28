@@ -1,0 +1,27 @@
+{
+  "name": "海盐水獭旅行者",
+  "slug": "sea-salt-otter-traveler",
+  "category": "玩具 / 原创手办",
+  "tags": [
+    "玩具风",
+    "角色",
+    "原创手办",
+    "原创建模",
+    "静态模型",
+    "海盐水獭旅行者"
+  ],
+  "subtitle": "Sea Salt Otter Traveler · Original collectible",
+  "origin": "原创设计",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.32,
+    0.15
+  ],
+  "actionViews": {}
+}

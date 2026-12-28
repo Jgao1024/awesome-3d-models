@@ -1,0 +1,15 @@
+import * as T from 'three';import {surface,E,L,EL,loft,kit,terrain,eye,C,lerp,smooth,grain,H,TAU} from './sculpt.js';
+export function createModel(){
+ const root=new T.Group(),B=kit(root,{iris:[0x70513a,.26],pupil:[0x1a1716,.19],shine:[0xdbd5c3,.27],hoof:[0x33312c,.80],nose:[0x4a4541,.54],mouth:[0x423b35,.79],ear:[0x6f6660,.85],mane:[0x282724,.9],grass:[0x82874a,.95,0,true]});
+ terrain(root,B,1.60,.85,(x,z)=>lerp(C(0xb09c78),C(0x92965d),.37+.16*Math.sin(x*15+z*11)),{height:.15});
+ const S=[E([-.20,1.38,0],[.73,.44,.35]),E([.45,1.42,0],[.40,.45,.37]),E([-.78,1.38,0],[.35,.35,.32]),EL([.46,1.46,0],[.85,1.99,0],.27,.24,.13),EL([.77,1.91,0],[1.03,2.33,0],.19,.18,.12),E([1.08,2.30,0],[.23,.25,.19]),EL([1.19,2.23,0],[1.39,1.96,0],.165,.136,.08),E([1.43,1.94,0],[.18,.131,.15])];
+ for(let s of [-1,1]){let z=s*.25,dx=s*.155;S.push(EL([.46,1.35,z],[.49,.80,z],.148,.12,.11),L([.49,.82,z],[.49+dx,.29,z],.077,.054),E([.49+dx,.29,z],[.075,.083,.069]),EL([-.77,1.38,z],[-.69,.88,z],.20,.16,.10),L([-.69,.92,z],[-.90+dx,.58,z],.11,.064),L([-.90+dx,.60,z],[-.80+dx,.29,z],.06,.055),E([-.80+dx,.29,z],[.075,.082,.068]));}
+ function stripes(x,y,z){let torso=x*24+Math.sin(y*6+z*7)*1.4+Math.sin(x*9+y*3)*.55,leg=y*31+Math.sin(x*13+z*8)*1.25,neck=(y-.95)*25+x*6+Math.cos(z*7)*.95,head=x*28+y*24+Math.cos(z*17)*.8;
+ const mask=p=>smooth(-.05,.05,Math.sin(p));let d=mask(torso);d=d*(1-smooth(.74,1.03,y))+mask(torso)*smooth(.74,1.03,y);if(y<.91)d=mask(leg);if(y>1.72&&x>.40)d=mask(neck);if(x>1.02&&y>1.88)d=mask(head);let c=lerp(C(0xe6e0d0),C(0x242826),d);if(x>1.39)c.lerp(C(0x625a51),smooth(1.39,1.57,x));return c.multiplyScalar(1+.018*grain(x,y,z));}
+ surface(root,'Equine continuous silhouette with flowing stripes',S,{step:.032,blend:.062,fur:.0005,roughness:.88,bounds:[[-1.18,.20,-.45],[1.64,2.61,.45]]},stripes);
+ for(let s of [-1,1]){let z=s*.25,dx=s*.155;for(let x of [.49+dx,-.80+dx])B.sph('hoof',[x+.025,.225,z],[.099,.078,.075]);loft(root,'Striped erect ears',[[1.0,2.47,s*.11,.072,.057],[.98,2.60,s*.15,.070,.047],[.94,2.72,s*.17,.042,.028],[.93,2.76,s*.17,.008,.006]],[1,0,0],stripes,{steps:24,sides:22});B.sph('ear',[1.03,2.62,s*.17],[.029,.095,.042],[0,0,.19]);eye(B,[1.18,2.325,s*.153],[.16,.05,s],.043,'iris','pupil','shine',[1,.8,.57]);B.sph('nose',[1.545,1.977,s*.075],[.028,.019,.024]);B.tube('mouth',[[1.29,1.915,s*.109],[1.44,1.889,s*.12],[1.55,1.913,s*.062]],.006,20);}
+ // The short upright mane is a continuous dark strip with alternate light hairs.
+ loft(root,'Upright zebra mane',[[.33,1.86,0,.062,.07],[.55,2.04,0,.086,.070],[.74,2.29,0,.075,.058],[.92,2.52,0,.044,.055]],[0,0,1],(x,y,z)=>lerp(C(0x252522),C(0xd1c9b8),smooth(.15,.6,Math.sin(y*31+x*9))),{steps:56,sides:22,roughness:.9});
+ loft(root,'Fine zebra tail',[[-1.06,1.49,0,.045,.047],[-1.20,1.12,.05,.032,.031],[-1.24,.80,.12,.024,.024],[-1.22,.64,.15,.018,.019]],[0,1,0],stripes,{steps:37,sides:22});B.sph('mane',[-1.22,.60,.15],[.055,.14,.048]);
+ for(let i=0;i<22;i++){let x=(H(i,6)-.5)*2.9,z=(H(i,9)-.5)*1.42;if(Math.abs(z)<.4)continue;for(let k=0;k<3;k++)B.leaf('grass',[x,.15,z],[x+.08*Math.cos(k*2),.23+.16*H(i,k),z+.08*Math.sin(k*2)],.010,.015);}B.finish();return root;
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "classic-beetle-car",
+  "sourceTriangles": 145392,
+  "sourceMeshes": 19,
+  "geometry": {
+    "finiteErrors": 0,
+    "badNormals": 0,
+    "degenerate": 0
+  },
+  "bounds": [
+    2.0534400224685667,
+    2.0315324964746835,
+    4.732249145507813
+  ],
+  "rawBytes": 2706400,
+  "glbBytes": 575688,
+  "sha256": "0e6a382e1adf49e3a367be7efaf86d60e71a757e1361f70b2105bf66b260fc7e",
+  "validator": "2.0.0-dev.3.10",
+  "rawErrors": 0,
+  "rawWarnings": 0,
+  "errors": 0,
+  "warnings": 0,
+  "decodedErrors": 0,
+  "decodedWarnings": 0,
+  "primitiveCount": 19,
+  "maximumAabbErrorInSourceUnits": 1.5497207641601562e-06,
+  "stats": {
+    "triangles": 145392,
+    "meshes": 19,
+    "skins": 0
+  },
+  "browser": {
+    "slug": "classic-beetle-car",
+    "passed": true,
+    "stats": [
+      {
+        "mode": "src",
+        "dimensions": "2.053 × 2.032 × 4.732",
+        "triangles": 145392,
+        "meshes": 19,
+        "vertices": "75,617"
+      },
+      {
+        "mode": "glb",
+        "dimensions": "2.053 × 2.032 × 4.732",
+        "triangles": 145392,
+        "meshes": 19,
+        "vertices": "75,621"
+      }
+    ],
+    "views": 3,
+    "errors": []
+  },
+  "renderMAE": 0.00714599609375,
+  "renderSize": [
+    640,
+    960
+  ]
+}

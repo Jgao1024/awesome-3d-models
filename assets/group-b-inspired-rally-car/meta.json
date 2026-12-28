@@ -1,0 +1,26 @@
+{
+  "name": "复古B组风格拉力车（原创）",
+  "slug": "group-b-inspired-rally-car",
+  "category": "载具 / 汽车赛车",
+  "tags": [
+    "载具",
+    "汽车赛车",
+    "赛车",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Original 1980s Group B Inspired Rally Car",
+  "origin": "原创设计 · 公开实物外观参考",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.52,
+    0.21
+  ],
+  "actionViews": {}
+}

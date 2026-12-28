@@ -1,0 +1,59 @@
+{
+  "slug": "historic-shanghai-tram",
+  "sourceTriangles": 56664,
+  "sourceMeshes": 24,
+  "geometry": {
+    "finiteErrors": 0,
+    "badNormals": 0,
+    "degenerate": 0
+  },
+  "bounds": [
+    1.831499973535538,
+    3.4187999149829156,
+    5.771999788284302
+  ],
+  "rawBytes": 1089920,
+  "glbBytes": 214116,
+  "sha256": "352ba2296e35d15d680bfd4211a41008836dba422a188062e4e5300f6d1b8bf5",
+  "validator": "2.0.0-dev.3.10",
+  "rawErrors": 0,
+  "rawWarnings": 0,
+  "errors": 0,
+  "warnings": 0,
+  "decodedErrors": 0,
+  "decodedWarnings": 0,
+  "primitiveCount": 24,
+  "maximumAabbErrorInSourceUnits": 2.1457672119140625e-06,
+  "stats": {
+    "triangles": 56664,
+    "meshes": 24,
+    "skins": 0
+  },
+  "browser": {
+    "slug": "historic-shanghai-tram",
+    "passed": true,
+    "stats": [
+      {
+        "mode": "src",
+        "dimensions": "1.831 × 3.419 × 5.772",
+        "triangles": 56664,
+        "meshes": 24,
+        "vertices": "30,326"
+      },
+      {
+        "mode": "glb",
+        "dimensions": "1.832 × 3.419 × 5.772",
+        "triangles": 56664,
+        "meshes": 24,
+        "vertices": "30,326"
+      }
+    ],
+    "views": 3,
+    "errors": []
+  },
+  "renderMAE": 0.017554524739583334,
+  "renderSize": [
+    640,
+    960
+  ]
+}

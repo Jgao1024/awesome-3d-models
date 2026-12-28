@@ -1,0 +1,59 @@
+{
+  "slug": "group-b-inspired-rally-car",
+  "sourceTriangles": 132892,
+  "sourceMeshes": 23,
+  "geometry": {
+    "finiteErrors": 0,
+    "badNormals": 0,
+    "degenerate": 0
+  },
+  "bounds": [
+    2.3303839111328126,
+    1.881516771167517,
+    4.950400085449219
+  ],
+  "rawBytes": 2462168,
+  "glbBytes": 522616,
+  "sha256": "f7892861c9b16725d72cd032a1dbd797a3257756a072ff86a42bd62f414fcb5e",
+  "validator": "2.0.0-dev.3.10",
+  "rawErrors": 0,
+  "rawWarnings": 0,
+  "errors": 0,
+  "warnings": 0,
+  "decodedErrors": 0,
+  "decodedWarnings": 0,
+  "primitiveCount": 23,
+  "maximumAabbErrorInSourceUnits": 2.0265579223632812e-06,
+  "stats": {
+    "triangles": 132892,
+    "meshes": 23,
+    "skins": 0
+  },
+  "browser": {
+    "slug": "group-b-inspired-rally-car",
+    "passed": true,
+    "stats": [
+      {
+        "mode": "src",
+        "dimensions": "2.33 × 1.882 × 4.95",
+        "triangles": 132892,
+        "meshes": 23,
+        "vertices": "68,434"
+      },
+      {
+        "mode": "glb",
+        "dimensions": "2.33 × 1.882 × 4.95",
+        "triangles": 132892,
+        "meshes": 23,
+        "vertices": "69,126"
+      }
+    ],
+    "views": 3,
+    "errors": []
+  },
+  "renderMAE": 0.014930013020833334,
+  "renderSize": [
+    640,
+    960
+  ]
+}

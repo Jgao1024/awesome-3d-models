@@ -1,0 +1,29 @@
+{
+  "name": "京都清水寺本堂及清水舞台",
+  "slug": "kiyomizu-dera-main-hall",
+  "category": "建筑 / 世界历史建筑",
+  "tags": [
+    "建筑城市",
+    "京都",
+    "木构",
+    "清水寺",
+    "日本古建",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Kiyomizu-dera Main Hall and stage",
+  "origin": "日本 · 京都｜音羽山本堂外观原创近似",
+  "sourceUrl": "https://www.kiyomizudera.or.jp/en/learn/",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.65,
+    0.26
+  ],
+  "actionViews": {}
+}

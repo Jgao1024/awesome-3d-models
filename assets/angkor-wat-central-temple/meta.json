@@ -1,0 +1,29 @@
+{
+  "name": "吴哥窟中央寺院",
+  "slug": "angkor-wat-central-temple",
+  "category": "建筑 / 世界历史建筑",
+  "tags": [
+    "建筑城市",
+    "吴哥窟",
+    "高棉",
+    "砂岩",
+    "遗产",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Angkor Wat · central five Khmer towers",
+  "origin": "柬埔寨 · 暹粒｜核心寺院外观近似",
+  "sourceUrl": "https://www.angkorenterprise.gov.kh/en/explore/685a10149b66c0d6db9be5d3",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.5,
+    0.32
+  ],
+  "actionViews": {}
+}

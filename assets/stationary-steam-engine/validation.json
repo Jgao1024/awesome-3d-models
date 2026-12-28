@@ -1,0 +1,59 @@
+{
+  "slug": "stationary-steam-engine",
+  "sourceTriangles": 15732,
+  "sourceMeshes": 16,
+  "geometry": {
+    "finiteErrors": 0,
+    "badNormals": 0,
+    "degenerate": 0
+  },
+  "bounds": [
+    2.3099998950958254,
+    2.7170000331103807,
+    5.334999895095826
+  ],
+  "rawBytes": 344224,
+  "glbBytes": 81544,
+  "sha256": "53588e7fce315d7f7ca02f2d343620da44d72cafc0130aead62e8d97324d856a",
+  "validator": "2.0.0-dev.3.10",
+  "rawErrors": 0,
+  "rawWarnings": 0,
+  "errors": 0,
+  "warnings": 0,
+  "decodedErrors": 0,
+  "decodedWarnings": 0,
+  "primitiveCount": 16,
+  "maximumAabbErrorInSourceUnits": 1.7881393432617188e-06,
+  "stats": {
+    "triangles": 15732,
+    "meshes": 16,
+    "skins": 0
+  },
+  "browser": {
+    "slug": "stationary-steam-engine",
+    "passed": true,
+    "stats": [
+      {
+        "mode": "src",
+        "dimensions": "2.31 × 2.717 × 5.335",
+        "triangles": 15732,
+        "meshes": 16,
+        "vertices": "9,790"
+      },
+      {
+        "mode": "glb",
+        "dimensions": "2.31 × 2.717 × 5.335",
+        "triangles": 15732,
+        "meshes": 16,
+        "vertices": "9,790"
+      }
+    ],
+    "views": 3,
+    "errors": []
+  },
+  "renderMAE": 0.015287272135416667,
+  "renderSize": [
+    640,
+    960
+  ]
+}

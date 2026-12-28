@@ -1,0 +1,59 @@
+{
+  "slug": "crawler-bulldozer",
+  "sourceTriangles": 99688,
+  "sourceMeshes": 22,
+  "geometry": {
+    "finiteErrors": 0,
+    "badNormals": 0,
+    "degenerate": 0
+  },
+  "bounds": [
+    2.4579799222946166,
+    2.806907161398558,
+    4.751723850965499
+  ],
+  "rawBytes": 1931620,
+  "glbBytes": 393584,
+  "sha256": "9e2fb4d6f283b8fb7063e9b55809188d3cb5a83bb875bc68185c2abda3ea36bc",
+  "validator": "2.0.0-dev.3.10",
+  "rawErrors": 0,
+  "rawWarnings": 0,
+  "errors": 0,
+  "warnings": 0,
+  "decodedErrors": 0,
+  "decodedWarnings": 0,
+  "primitiveCount": 22,
+  "maximumAabbErrorInSourceUnits": 1.1920928955078125e-06,
+  "stats": {
+    "triangles": 99688,
+    "meshes": 22,
+    "skins": 0
+  },
+  "browser": {
+    "slug": "crawler-bulldozer",
+    "passed": true,
+    "stats": [
+      {
+        "mode": "src",
+        "dimensions": "2.458 × 2.807 × 4.752",
+        "triangles": 99688,
+        "meshes": 22,
+        "vertices": "54,700"
+      },
+      {
+        "mode": "glb",
+        "dimensions": "2.458 × 2.807 × 4.752",
+        "triangles": 99688,
+        "meshes": 22,
+        "vertices": "54,700"
+      }
+    ],
+    "views": 3,
+    "errors": []
+  },
+  "renderMAE": 0.012024332682291666,
+  "renderSize": [
+    640,
+    960
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "重庆朝天门长江大桥",
+  "slug": "chaotianmen-yangtze-bridge",
+  "category": "建筑 / 桥梁",
+  "tags": [
+    "建筑城市",
+    "重庆",
+    "钢桁架",
+    "长江",
+    "桥梁",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Chaotianmen Yangtze Bridge · red steel arch",
+  "origin": "中国 · 重庆｜桥梁外观原创建模",
+  "sourceUrl": "https://english.cq.gov.cn/specials/explore/CapitalofBridges/202608/t20260812_15922756.html",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.22,
+    0.25
+  ],
+  "actionViews": {}
+}

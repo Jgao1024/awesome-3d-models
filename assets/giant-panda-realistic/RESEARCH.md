@@ -8,4 +8,10 @@
 - GLB 大小 2,967,808 字节；124,630 三角面，13 meshes；Khronos 错误 0、警告 0；无越界索引/非有限值/外部URI，极小面积三角形 0。
 - Linux Chrome-for-Testing + SwiftShader WebGL2：实际项目图库深链、源码/GLB切换、拖动旋转、滚轮缩放和重置通过；源码与GLB各3个真实渲染视角，同视角RGB像素对比 [{"view": "hero", "MAE": 0.0, "pixelsGT8Percent": 0.0}, {"view": "reverse", "MAE": 0.0, "pixelsGT8Percent": 0.0}, {"view": "detail", "MAE": 0.0, "pixelsGT8Percent": 0.0}]。
 - 自包含离线HTML：Chrome 直接 file:// 导入、三个相机视角、自动旋转通过；HTTP网络请求 0，运行异常 0。没有进行真实手机GPU或macOS测试。
-- SHA-256 GLB: `3572e64aaf82f81e241baf5bffc2045791ba110c73bcfcbc6ee8d89217b9621c`
+- SHA-256 GLB: `bcd89eccb56107bc64ddf09d68bdde1f632d71bcb39dea904564f3bcbee211ae`
+
+## 杆件端点系统修复（替换旧版）
+曾发现辅助函数将方向提前归一化后再计算中心，导致非单位长度圆柱中心偏移。已改为端点平均值作为中心，独立归一化仅用于旋转。此模型实际 17 根杆件、6 个共享端点连接全部逐顶点核验；最大旧版错位 0.368917758，修正后中心误差 1.110e-16，轴线误差 2.544e-16，长度误差 4.818e-08，端点误差 2.409e-08。
+- 旧版 GLB SHA-256（已替换）：`3572e64aaf82f81e241baf5bffc2045791ba110c73bcfcbc6ee8d89217b9621c`
+- 修复版 GLB SHA-256：`bcd89eccb56107bc64ddf09d68bdde1f632d71bcb39dea904564f3bcbee211ae`
+- 同机位修前/修后实渲与逐杆件 JSON 记录随包；重新走真实源码、GLB多角度与离线验收，不使用过期结果。

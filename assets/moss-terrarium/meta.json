@@ -1,0 +1,29 @@
+{
+  "name": "苔藓玻璃生态瓶",
+  "slug": "moss-terrarium",
+  "category": "景观 / 微缩景观",
+  "tags": [
+    "自然景观",
+    "苔藓",
+    "蕨类",
+    "玻璃",
+    "生态瓶",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Original moss and fern terrarium",
+  "origin": "原创微景观｜非某特定现成设计",
+  "sourceUrl": "https://www.rhs.org.uk/plants/types/houseplants/bottle-gardens-and-terrariums",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.49,
+    0.21
+  ],
+  "actionViews": {}
+}

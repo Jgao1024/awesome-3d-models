@@ -1,0 +1,29 @@
+{
+  "name": "纽约帝国大厦",
+  "slug": "empire-state-building",
+  "category": "建筑 / 现代地标",
+  "tags": [
+    "建筑城市",
+    "纽约",
+    "装饰艺术",
+    "摩天楼",
+    "帝国大厦",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Empire State Building · Art Deco exterior",
+  "origin": "美国 · 纽约｜外观及冠部原创建模",
+  "sourceUrl": "https://www.esbnyc.com/visit/faq",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.57,
+    0.1
+  ],
+  "actionViews": {}
+}

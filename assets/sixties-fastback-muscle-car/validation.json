@@ -1,0 +1,59 @@
+{
+  "slug": "sixties-fastback-muscle-car",
+  "sourceTriangles": 131876,
+  "sourceMeshes": 19,
+  "geometry": {
+    "finiteErrors": 0,
+    "badNormals": 0,
+    "degenerate": 0
+  },
+  "bounds": [
+    2.2005499601364136,
+    1.6929300553165378,
+    5.357000136375428
+  ],
+  "rawBytes": 2434364,
+  "glbBytes": 513260,
+  "sha256": "5f3938ae72e5d69e726bcce7d731958f997e64bc0a82b28f9f8e1597c61e436a",
+  "validator": "2.0.0-dev.3.10",
+  "rawErrors": 0,
+  "rawWarnings": 0,
+  "errors": 0,
+  "warnings": 0,
+  "decodedErrors": 0,
+  "decodedWarnings": 0,
+  "primitiveCount": 19,
+  "maximumAabbErrorInSourceUnits": 2.1457672119140625e-06,
+  "stats": {
+    "triangles": 131876,
+    "meshes": 19,
+    "skins": 0
+  },
+  "browser": {
+    "slug": "sixties-fastback-muscle-car",
+    "passed": true,
+    "stats": [
+      {
+        "mode": "src",
+        "dimensions": "2.201 × 1.693 × 5.357",
+        "triangles": 131876,
+        "meshes": 19,
+        "vertices": "67,676"
+      },
+      {
+        "mode": "glb",
+        "dimensions": "2.201 × 1.693 × 5.357",
+        "triangles": 131876,
+        "meshes": 19,
+        "vertices": "68,312"
+      }
+    ],
+    "views": 3,
+    "errors": []
+  },
+  "renderMAE": 0.009657389322916666,
+  "renderSize": [
+    640,
+    960
+  ]
+}

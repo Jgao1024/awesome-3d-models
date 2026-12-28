@@ -1,0 +1,29 @@
+{
+  "name": "巴黎卢浮宫玻璃金字塔",
+  "slug": "louvre-glass-pyramid",
+  "category": "建筑 / 现代地标",
+  "tags": [
+    "建筑城市",
+    "巴黎",
+    "透明玻璃",
+    "博物馆",
+    "贝聿铭",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Louvre Pyramid · Cour Napoléon",
+  "origin": "法国 · 巴黎｜贝聿铭玻璃金字塔原创建模",
+  "sourceUrl": "https://musee.louvre.fr/en/explore/the-palace/a-pyramid-for-a-symbol",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.53,
+    0.29
+  ],
+  "actionViews": {}
+}

@@ -1,0 +1,25 @@
+{
+  "name": "大型民用集装箱船",
+  "slug": "container-cargo-ship",
+  "category": "载具 / 民用交通",
+  "tags": [
+    "载具",
+    "民用交通",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Original Ocean Container Cargo Ship",
+  "origin": "原创设计 · 公开实物外观参考",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.52,
+    0.21
+  ],
+  "actionViews": {}
+}

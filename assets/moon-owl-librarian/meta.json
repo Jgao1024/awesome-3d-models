@@ -1,0 +1,27 @@
+{
+  "name": "月光猫头鹰图书员",
+  "slug": "moon-owl-librarian",
+  "category": "玩具 / 原创手办",
+  "tags": [
+    "玩具风",
+    "角色",
+    "原创手办",
+    "原创建模",
+    "静态模型",
+    "月光猫头鹰图书员"
+  ],
+  "subtitle": "Moon Owl Librarian · Original collectible",
+  "origin": "原创设计",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.34,
+    0.15
+  ],
+  "actionViews": {}
+}

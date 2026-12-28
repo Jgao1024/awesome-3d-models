@@ -80,7 +80,16 @@ export function kit(root,defs={}){
  const cyl=(k,pos,r0,r1,height,ang=[0,0,0],seg=24)=>add(new T.CylinderGeometry(r0,r1,height,seg),k,pos,Q(...ang));
  const tor=(k,pos,r,t,ang=[0,0,0],seg=32)=>add(new T.TorusGeometry(r,t,8,seg),k,pos,Q(...ang));
  const ball=(k,pos,r,ang=[0,0,0],detail=1)=>add(new T.IcosahedronGeometry(1,detail),k,pos,Q(...ang),r);
- function beam(k,p1,p2,r0,r1=r0,seg=12){let a=V(p1),b=V(p2),v=b.clone().sub(a),l=v.length();if(l<1e-7)return;let q=new T.Quaternion().setFromUnitVectors(new T.Vector3(0,1,0),v.normalize());add(new T.CylinderGeometry(r1,r0,l,seg),k,a.addScaledVector(v,.5).toArray(),q);}
+ function beam(k,p1,p2,r0,r1=r0,seg=12){
+  const a=V(p1),b=V(p2),v=b.clone().sub(a),l=v.length();if(l<1e-7)return;
+  const axis=v.clone().multiplyScalar(1/l),mid=a.clone().add(b).multiplyScalar(.5);
+  const q=new T.Quaternion().setFromUnitVectors(new T.Vector3(0,1,0),axis);
+  const g=new T.CylinderGeometry(r1,r0,l,seg);
+  // Opt-in test audit observes the same geometry and transform used by the final batched mesh.
+  const audit=globalThis[Symbol.for('original-sculpt.beam-audit')];
+  if(typeof audit==='function')audit({key:k,p1:[...p1],p2:[...p2],length:l,mid:mid.clone(),axis:axis.clone(),rotation:q.clone(),geometry:g});
+  add(g,k,mid.toArray(),q);
+ }
  function tube(k,points,r,seg=22){let c=new T.CatmullRomCurve3(points.map(V));add(new T.TubeGeometry(c,seg,r,7,false),k);}
  function leaf(k,a,b,w,bend=.06){let A=V(a),B=V(b),dir=B.clone().sub(A),v=new T.Vector3(0,1,0).cross(dir);if(v.lengthSq()<1e-7)v=new T.Vector3(1,0,0);v.normalize();let p=A.clone().lerp(B,.48).addScaledVector(v,w),q=A.clone().lerp(B,.48).addScaledVector(v,-w),m=A.clone().lerp(B,.5).add(new T.Vector3(0,bend,0)),P=[...A.toArray(),...p.toArray(),...B.toArray(),...q.toArray(),...m.toArray()];let g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(P,3));g.setIndex([0,1,4,1,2,4,2,3,4,3,0,4]);g.computeVertexNormals();add(g,k);}
  function finish(){for(const[k,b]of Object.entries(bins)){if(!mats[k])throw Error('missing material '+k);let g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(b.p,3));g.setAttribute('normal',new T.Float32BufferAttribute(b.n,3));g.setIndex(b.i);g.computeBoundingSphere();let m=new T.Mesh(g,mats[k]);m.name='Details / '+k;root.add(m);}}

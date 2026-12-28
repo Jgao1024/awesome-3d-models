@@ -1,0 +1,59 @@
+{
+  "slug": "brass-horn-gramophone",
+  "sourceTriangles": 89682,
+  "sourceMeshes": 12,
+  "geometry": {
+    "finiteErrors": 0,
+    "badNormals": 0,
+    "degenerate": 0
+  },
+  "bounds": [
+    3.7789805603027347,
+    5.408208612060546,
+    3.3836830139160154
+  ],
+  "rawBytes": 1647216,
+  "glbBytes": 350872,
+  "sha256": "461a06d3410f3a0b813dbdff4d2495c61c7f329b256a556da06b12fe5df4169d",
+  "validator": "2.0.0-dev.3.10",
+  "rawErrors": 0,
+  "rawWarnings": 0,
+  "errors": 0,
+  "warnings": 0,
+  "decodedErrors": 0,
+  "decodedWarnings": 0,
+  "primitiveCount": 12,
+  "maximumAabbErrorInSourceUnits": 7.748603820800781e-07,
+  "stats": {
+    "triangles": 89682,
+    "meshes": 12,
+    "skins": 0
+  },
+  "browser": {
+    "slug": "brass-horn-gramophone",
+    "passed": true,
+    "stats": [
+      {
+        "mode": "src",
+        "dimensions": "3.779 × 5.408 × 3.384",
+        "triangles": 89682,
+        "meshes": 12,
+        "vertices": "45,715"
+      },
+      {
+        "mode": "glb",
+        "dimensions": "3.779 × 5.408 × 3.384",
+        "triangles": 89682,
+        "meshes": 12,
+        "vertices": "45,715"
+      }
+    ],
+    "views": 3,
+    "errors": []
+  },
+  "renderMAE": 0.008848470052083333,
+  "renderSize": [
+    640,
+    960
+  ]
+}

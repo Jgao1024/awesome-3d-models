@@ -1,0 +1,29 @@
+{
+  "name": "恒山悬空寺",
+  "slug": "hanging-temple-hengshan",
+  "category": "建筑 / 中国古建",
+  "tags": [
+    "建筑城市",
+    "悬空寺",
+    "恒山",
+    "木构",
+    "山西",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Hanging Temple at Hengshan",
+  "origin": "中国 · 山西大同｜悬崖寺院外观原创",
+  "sourceUrl": "https://www.dt.gov.cn/english/placestovisit/202501/462779d3cdef476785e094810e2b8b54.shtml",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.35,
+    0.22
+  ],
+  "actionViews": {}
+}

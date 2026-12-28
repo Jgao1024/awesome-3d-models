@@ -1,0 +1,59 @@
+{
+  "slug": "three-mast-merchant-sailing-ship",
+  "sourceTriangles": 82504,
+  "sourceMeshes": 16,
+  "geometry": {
+    "finiteErrors": 0,
+    "badNormals": 0,
+    "degenerate": 0
+  },
+  "bounds": [
+    1.7417300152778625,
+    4.236536769494414,
+    5.7294834303855895
+  ],
+  "rawBytes": 1598432,
+  "glbBytes": 350604,
+  "sha256": "f82f9729aa9fd5ff243144d30be81eb87305c1ca2acbba3d1ab802536910d2db",
+  "validator": "2.0.0-dev.3.10",
+  "rawErrors": 0,
+  "rawWarnings": 0,
+  "errors": 0,
+  "warnings": 0,
+  "decodedErrors": 0,
+  "decodedWarnings": 0,
+  "primitiveCount": 16,
+  "maximumAabbErrorInSourceUnits": 2.6226043701171875e-06,
+  "stats": {
+    "triangles": 82504,
+    "meshes": 16,
+    "skins": 0
+  },
+  "browser": {
+    "slug": "three-mast-merchant-sailing-ship",
+    "passed": true,
+    "stats": [
+      {
+        "mode": "src",
+        "dimensions": "1.742 × 4.237 × 5.729",
+        "triangles": 82504,
+        "meshes": 16,
+        "vertices": "45,305"
+      },
+      {
+        "mode": "glb",
+        "dimensions": "1.742 × 4.237 × 5.729",
+        "triangles": 82504,
+        "meshes": 16,
+        "vertices": "48,451"
+      }
+    ],
+    "views": 3,
+    "errors": []
+  },
+  "renderMAE": 0.007342529296875,
+  "renderSize": [
+    640,
+    960
+  ]
+}

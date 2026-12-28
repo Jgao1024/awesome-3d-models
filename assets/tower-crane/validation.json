@@ -1,0 +1,59 @@
+{
+  "slug": "tower-crane",
+  "sourceTriangles": 18796,
+  "sourceMeshes": 17,
+  "geometry": {
+    "finiteErrors": 0,
+    "badNormals": 0,
+    "degenerate": 0
+  },
+  "bounds": [
+    1.0993500030040741,
+    4.380390042132139,
+    4.628327994346619
+  ],
+  "rawBytes": 487500,
+  "glbBytes": 89680,
+  "sha256": "943d3b3c0c6dba482fd6fd6bafb2d3e060781ec3cda9dd5f17821c6dafac7ce8",
+  "validator": "2.0.0-dev.3.10",
+  "rawErrors": 0,
+  "rawWarnings": 0,
+  "errors": 0,
+  "warnings": 0,
+  "decodedErrors": 0,
+  "decodedWarnings": 0,
+  "primitiveCount": 17,
+  "maximumAabbErrorInSourceUnits": 2.5033950805664062e-06,
+  "stats": {
+    "triangles": 18796,
+    "meshes": 17,
+    "skins": 0
+  },
+  "browser": {
+    "slug": "tower-crane",
+    "passed": true,
+    "stats": [
+      {
+        "mode": "src",
+        "dimensions": "1.099 × 4.38 × 4.628",
+        "triangles": 18796,
+        "meshes": 17,
+        "vertices": "14,945"
+      },
+      {
+        "mode": "glb",
+        "dimensions": "1.099 × 4.38 × 4.628",
+        "triangles": 18796,
+        "meshes": 17,
+        "vertices": "14,964"
+      }
+    ],
+    "views": 3,
+    "errors": []
+  },
+  "renderMAE": 0.012419840494791667,
+  "renderSize": [
+    640,
+    960
+  ]
+}

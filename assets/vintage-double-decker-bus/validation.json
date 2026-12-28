@@ -1,0 +1,59 @@
+{
+  "slug": "vintage-double-decker-bus",
+  "sourceTriangles": 149040,
+  "sourceMeshes": 28,
+  "geometry": {
+    "finiteErrors": 0,
+    "badNormals": 0,
+    "degenerate": 0
+  },
+  "bounds": [
+    1.92,
+    3.0822724530100825,
+    5.246399917602539
+  ],
+  "rawBytes": 2765392,
+  "glbBytes": 559172,
+  "sha256": "3abbbfc5fc0b671a076d57398f89ca0c8baf637211d71ea766c29ed289884aa3",
+  "validator": "2.0.0-dev.3.10",
+  "rawErrors": 0,
+  "rawWarnings": 0,
+  "errors": 0,
+  "warnings": 0,
+  "decodedErrors": 0,
+  "decodedWarnings": 0,
+  "primitiveCount": 28,
+  "maximumAabbErrorInSourceUnits": 2.1457672119140625e-06,
+  "stats": {
+    "triangles": 149040,
+    "meshes": 28,
+    "skins": 0
+  },
+  "browser": {
+    "slug": "vintage-double-decker-bus",
+    "passed": true,
+    "stats": [
+      {
+        "mode": "src",
+        "dimensions": "1.92 × 3.082 × 5.246",
+        "triangles": 149040,
+        "meshes": 28,
+        "vertices": "76,876"
+      },
+      {
+        "mode": "glb",
+        "dimensions": "1.92 × 3.082 × 5.246",
+        "triangles": 149040,
+        "meshes": 28,
+        "vertices": "76,876"
+      }
+    ],
+    "views": 3,
+    "errors": []
+  },
+  "renderMAE": 0.021741129557291666,
+  "renderSize": [
+    640,
+    960
+  ]
+}

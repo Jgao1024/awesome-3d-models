@@ -1,0 +1,29 @@
+{
+  "name": "江南中式园林微景观",
+  "slug": "chinese-garden-pond-diorama",
+  "category": "景观 / 微缩景观",
+  "tags": [
+    "自然景观",
+    "中国园林",
+    "月洞门",
+    "山石",
+    "荷花",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Original Jiangnan garden with pond and moon gate",
+  "origin": "原创园林｜非复刻现成庭院",
+  "sourceUrl": "https://www.metmuseum.org/ko/learn/educators/lesson-plans/the-chinese-garden-court",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.67,
+    0.55
+  ],
+  "actionViews": {}
+}

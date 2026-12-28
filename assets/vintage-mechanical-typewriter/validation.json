@@ -1,0 +1,59 @@
+{
+  "slug": "vintage-mechanical-typewriter",
+  "sourceTriangles": 26004,
+  "sourceMeshes": 14,
+  "geometry": {
+    "finiteErrors": 0,
+    "badNormals": 0,
+    "degenerate": 0
+  },
+  "bounds": [
+    4.041845712661743,
+    3.480399989902973,
+    3.8309568238258365
+  ],
+  "rawBytes": 647928,
+  "glbBytes": 117800,
+  "sha256": "60056728cb09593655bf9eb926db7b1f831cbfa07f15dbee09f03a114e72b44c",
+  "validator": "2.0.0-dev.3.10",
+  "rawErrors": 0,
+  "rawWarnings": 0,
+  "errors": 0,
+  "warnings": 0,
+  "decodedErrors": 0,
+  "decodedWarnings": 0,
+  "primitiveCount": 14,
+  "maximumAabbErrorInSourceUnits": 1.1920928955078125e-06,
+  "stats": {
+    "triangles": 26004,
+    "meshes": 14,
+    "skins": 0
+  },
+  "browser": {
+    "slug": "vintage-mechanical-typewriter",
+    "passed": true,
+    "stats": [
+      {
+        "mode": "src",
+        "dimensions": "4.042 × 3.48 × 3.831",
+        "triangles": 26004,
+        "meshes": 14,
+        "vertices": "19,920"
+      },
+      {
+        "mode": "glb",
+        "dimensions": "4.042 × 3.48 × 3.831",
+        "triangles": 26004,
+        "meshes": 14,
+        "vertices": "19,920"
+      }
+    ],
+    "views": 3,
+    "errors": []
+  },
+  "renderMAE": 0.0101123046875,
+  "renderSize": [
+    640,
+    960
+  ]
+}

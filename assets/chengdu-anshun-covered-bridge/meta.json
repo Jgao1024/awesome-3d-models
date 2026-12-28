@@ -1,0 +1,29 @@
+{
+  "name": "成都安顺廊桥",
+  "slug": "chengdu-anshun-covered-bridge",
+  "category": "建筑 / 中国古建",
+  "tags": [
+    "建筑城市",
+    "成都",
+    "锦江",
+    "廊桥",
+    "明清风格",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Anshun Covered Bridge · Jin River",
+  "origin": "中国 · 成都｜现代重建的明清风格廊桥外观",
+  "sourceUrl": "https://www.cdmedi.com/contents/36/471.html",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.24,
+    0.24
+  ],
+  "actionViews": {}
+}

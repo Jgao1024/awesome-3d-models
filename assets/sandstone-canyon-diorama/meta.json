@@ -1,0 +1,29 @@
+{
+  "name": "砂岩峡谷与河流微景观",
+  "slug": "sandstone-canyon-diorama",
+  "category": "景观 / 微缩景观",
+  "tags": [
+    "自然景观",
+    "峡谷",
+    "砂岩",
+    "地质",
+    "自然景观",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Original layered sandstone canyon terrain",
+  "origin": "原创峡谷｜非某实际峡谷地形测绘",
+  "sourceUrl": "https://www.nps.gov/grca/learn/nature/geologicformations.htm",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.58,
+    0.45
+  ],
+  "actionViews": {}
+}

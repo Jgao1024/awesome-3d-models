@@ -1,0 +1,27 @@
+{
+  "name": "手冲咖啡套装",
+  "slug": "pour-over-coffee-still-life",
+  "category": "器物 / 生活器具",
+  "tags": [
+    "室内设计",
+    "器物",
+    "自然景观",
+    "原创建模",
+    "静态模型",
+    "手冲咖啡套装"
+  ],
+  "subtitle": "Pour-over Coffee Still Life",
+  "origin": "原创设计",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.45,
+    0.34
+  ],
+  "actionViews": {}
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "combine-harvester",
+  "sourceTriangles": 141068,
+  "sourceMeshes": 25,
+  "geometry": {
+    "finiteErrors": 0,
+    "badNormals": 0,
+    "degenerate": 0
+  },
+  "bounds": [
+    3.234000036716461,
+    2.593578202463686,
+    4.169549970626831
+  ],
+  "rawBytes": 2691756,
+  "glbBytes": 546528,
+  "sha256": "92eedaf8415fe509796eb1ca4fceb734411d6b83c67803551cc3c83be2e00d6c",
+  "validator": "2.0.0-dev.3.10",
+  "rawErrors": 0,
+  "rawWarnings": 0,
+  "errors": 0,
+  "warnings": 0,
+  "decodedErrors": 0,
+  "decodedWarnings": 0,
+  "primitiveCount": 25,
+  "maximumAabbErrorInSourceUnits": 1.6689300537109375e-06,
+  "stats": {
+    "triangles": 141068,
+    "meshes": 25,
+    "skins": 0
+  },
+  "browser": {
+    "slug": "combine-harvester",
+    "passed": true,
+    "stats": [
+      {
+        "mode": "src",
+        "dimensions": "3.234 × 2.594 × 4.17",
+        "triangles": 141068,
+        "meshes": 25,
+        "vertices": "75,893"
+      },
+      {
+        "mode": "glb",
+        "dimensions": "3.234 × 2.594 × 4.17",
+        "triangles": 141068,
+        "meshes": 25,
+        "vertices": "75,938"
+      }
+    ],
+    "views": 3,
+    "errors": []
+  },
+  "renderMAE": 0.013211669921875,
+  "renderSize": [
+    640,
+    960
+  ]
+}

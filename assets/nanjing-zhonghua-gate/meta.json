@@ -1,0 +1,29 @@
+{
+  "name": "南京中华门 · 明代城砖瓮城",
+  "slug": "nanjing-zhonghua-gate",
+  "category": "建筑 / 中国古建",
+  "tags": [
+    "建筑城市",
+    "南京",
+    "明城墙",
+    "历史建筑",
+    "瓮城",
+    "原创建模",
+    "静态模型"
+  ],
+  "subtitle": "Zhonghua Gate, Nanjing",
+  "origin": "中国 · 南京｜现有城门外观与庭院原创近似",
+  "sourceUrl": "https://dfz.nanjing.gov.cn/gzdt/202404/t20240416_4209910.html",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.59,
+    0.49
+  ],
+  "actionViews": {}
+}

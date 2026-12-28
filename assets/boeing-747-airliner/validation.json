@@ -1,0 +1,59 @@
+{
+  "slug": "boeing-747-airliner",
+  "sourceTriangles": 53332,
+  "sourceMeshes": 18,
+  "geometry": {
+    "finiteErrors": 0,
+    "badNormals": 0,
+    "degenerate": 0
+  },
+  "bounds": [
+    6.228404030799865,
+    3.0094000518694517,
+    6.715800046920776
+  ],
+  "rawBytes": 1050804,
+  "glbBytes": 207536,
+  "sha256": "0a99f78b528a2b20dedc55d4eeb2198e12b288837632e822bbadd1f479e3fbea",
+  "validator": "2.0.0-dev.3.10",
+  "rawErrors": 0,
+  "rawWarnings": 0,
+  "errors": 0,
+  "warnings": 0,
+  "decodedErrors": 0,
+  "decodedWarnings": 0,
+  "primitiveCount": 18,
+  "maximumAabbErrorInSourceUnits": 2.86102294921875e-06,
+  "stats": {
+    "triangles": 53332,
+    "meshes": 18,
+    "skins": 0
+  },
+  "browser": {
+    "slug": "boeing-747-airliner",
+    "passed": true,
+    "stats": [
+      {
+        "mode": "src",
+        "dimensions": "6.228 × 3.009 × 6.716",
+        "triangles": 53332,
+        "meshes": 18,
+        "vertices": "29,680"
+      },
+      {
+        "mode": "glb",
+        "dimensions": "6.228 × 3.009 × 6.716",
+        "triangles": 53332,
+        "meshes": 18,
+        "vertices": "29,814"
+      }
+    ],
+    "views": 3,
+    "errors": []
+  },
+  "renderMAE": 0.011697184244791667,
+  "renderSize": [
+    640,
+    960
+  ]
+}

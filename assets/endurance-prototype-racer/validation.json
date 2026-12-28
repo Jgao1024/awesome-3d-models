@@ -1,0 +1,59 @@
+{
+  "slug": "endurance-prototype-racer",
+  "sourceTriangles": 58312,
+  "sourceMeshes": 19,
+  "geometry": {
+    "finiteErrors": 0,
+    "badNormals": 0,
+    "degenerate": 0
+  },
+  "bounds": [
+    2.290765905380249,
+    1.261400059390068,
+    5.257600040435792
+  ],
+  "rawBytes": 1104544,
+  "glbBytes": 244608,
+  "sha256": "a2e455bfd37df2a769c9c9a8f10f0d6c52f99d94f8c2b19f51518e91271606b0",
+  "validator": "2.0.0-dev.3.10",
+  "rawErrors": 0,
+  "rawWarnings": 0,
+  "errors": 0,
+  "warnings": 0,
+  "decodedErrors": 0,
+  "decodedWarnings": 0,
+  "primitiveCount": 19,
+  "maximumAabbErrorInSourceUnits": 2.0265579223632812e-06,
+  "stats": {
+    "triangles": 58312,
+    "meshes": 19,
+    "skins": 0
+  },
+  "browser": {
+    "slug": "endurance-prototype-racer",
+    "passed": true,
+    "stats": [
+      {
+        "mode": "src",
+        "dimensions": "2.291 × 1.261 × 5.258",
+        "triangles": 58312,
+        "meshes": 19,
+        "vertices": "30,658"
+      },
+      {
+        "mode": "glb",
+        "dimensions": "2.291 × 1.261 × 5.258",
+        "triangles": 58312,
+        "meshes": 19,
+        "vertices": "30,666"
+      }
+    ],
+    "views": 3,
+    "errors": []
+  },
+  "renderMAE": 0.005608723958333333,
+  "renderSize": [
+    640,
+    960
+  ]
+}

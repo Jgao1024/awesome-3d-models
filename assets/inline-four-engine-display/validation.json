@@ -1,0 +1,59 @@
+{
+  "slug": "inline-four-engine-display",
+  "sourceTriangles": 30844,
+  "sourceMeshes": 14,
+  "geometry": {
+    "finiteErrors": 0,
+    "badNormals": 0,
+    "degenerate": 0
+  },
+  "bounds": [
+    2.7974553537368774,
+    2.9411999650150538,
+    4.773000061511993
+  ],
+  "rawBytes": 607000,
+  "glbBytes": 132376,
+  "sha256": "586e6176d75b2456e735cf4f0cfd9c3918ef61c85a4b6962f97c41b8bc7b06d8",
+  "validator": "2.0.0-dev.3.10",
+  "rawErrors": 0,
+  "rawWarnings": 0,
+  "errors": 0,
+  "warnings": 0,
+  "decodedErrors": 0,
+  "decodedWarnings": 0,
+  "primitiveCount": 14,
+  "maximumAabbErrorInSourceUnits": 1.5497207641601562e-06,
+  "stats": {
+    "triangles": 30844,
+    "meshes": 14,
+    "skins": 0
+  },
+  "browser": {
+    "slug": "inline-four-engine-display",
+    "passed": true,
+    "stats": [
+      {
+        "mode": "src",
+        "dimensions": "2.797 × 2.941 × 4.773",
+        "triangles": 30844,
+        "meshes": 14,
+        "vertices": "17,026"
+      },
+      {
+        "mode": "glb",
+        "dimensions": "2.797 × 2.941 × 4.773",
+        "triangles": 30844,
+        "meshes": 14,
+        "vertices": "17,026"
+      }
+    ],
+    "views": 3,
+    "errors": []
+  },
+  "renderMAE": 0.004220377604166666,
+  "renderSize": [
+    640,
+    960
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "oval-stock-race-car",
+  "sourceTriangles": 58840,
+  "sourceMeshes": 19,
+  "geometry": {
+    "finiteErrors": 0,
+    "badNormals": 0,
+    "degenerate": 0
+  },
+  "bounds": [
+    2.2363360381126403,
+    1.4214,
+    5.102619996070862
+  ],
+  "rawBytes": 1111096,
+  "glbBytes": 244312,
+  "sha256": "30bb036345842e212c611ee6a0bc0108f14d3df54aa9e507a76a9195e8651e91",
+  "validator": "2.0.0-dev.3.10",
+  "rawErrors": 0,
+  "rawWarnings": 0,
+  "errors": 0,
+  "warnings": 0,
+  "decodedErrors": 0,
+  "decodedWarnings": 0,
+  "primitiveCount": 19,
+  "maximumAabbErrorInSourceUnits": 1.9073486328125e-06,
+  "stats": {
+    "triangles": 58840,
+    "meshes": 19,
+    "skins": 0
+  },
+  "browser": {
+    "slug": "oval-stock-race-car",
+    "passed": true,
+    "stats": [
+      {
+        "mode": "src",
+        "dimensions": "2.236 × 1.421 × 5.103",
+        "triangles": 58840,
+        "meshes": 19,
+        "vertices": "30,802"
+      },
+      {
+        "mode": "glb",
+        "dimensions": "2.236 × 1.421 × 5.103",
+        "triangles": 58840,
+        "meshes": 19,
+        "vertices": "31,494"
+      }
+    ],
+    "views": 3,
+    "errors": []
+  },
+  "renderMAE": 0.007829996744791666,
+  "renderSize": [
+    640,
+    960
+  ]
+}

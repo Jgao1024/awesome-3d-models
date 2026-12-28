@@ -1,0 +1,28 @@
+{
+  "name": "非洲雄狮",
+  "slug": "african-lion-male",
+  "category": "动物 / 野生动物",
+  "tags": [
+    "动物生物",
+    "写实动物",
+    "动物",
+    "自然",
+    "原创建模",
+    "静态模型",
+    "非洲雄狮"
+  ],
+  "subtitle": "African Lion · Panthera leo",
+  "origin": "物种外观原创模型",
+  "threeVersionLocked": "0.186.1",
+  "sourceEntry": "src/model.js",
+  "motionsFile": "",
+  "glbFile": "model.glb",
+  "factory": "createModel",
+  "defaultAction": "",
+  "animations": [],
+  "camera": [
+    0.55,
+    0.16
+  ],
+  "actionViews": {}
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "steam-locomotive-tender",
+  "sourceTriangles": 121328,
+  "sourceMeshes": 20,
+  "geometry": {
+    "finiteErrors": 0,
+    "badNormals": 0,
+    "degenerate": 0
+  },
+  "bounds": [
+    1.565200045108795,
+    2.0467998922258617,
+    6.3889401197433475
+  ],
+  "rawBytes": 2260008,
+  "glbBytes": 438696,
+  "sha256": "f356037b3903d4f5f35abd46650a9e8308ea234ebdc487efd6bf42e8aed116f7",
+  "validator": "2.0.0-dev.3.10",
+  "rawErrors": 0,
+  "rawWarnings": 0,
+  "errors": 0,
+  "warnings": 0,
+  "decodedErrors": 0,
+  "decodedWarnings": 0,
+  "primitiveCount": 20,
+  "maximumAabbErrorInSourceUnits": 3.337860107421875e-06,
+  "stats": {
+    "triangles": 121328,
+    "meshes": 20,
+    "skins": 0
+  },
+  "browser": {
+    "slug": "steam-locomotive-tender",
+    "passed": true,
+    "stats": [
+      {
+        "mode": "src",
+        "dimensions": "1.565 × 2.047 × 6.389",
+        "triangles": 121328,
+        "meshes": 20,
+        "vertices": "63,052"
+      },
+      {
+        "mode": "glb",
+        "dimensions": "1.565 × 2.047 × 6.389",
+        "triangles": 121328,
+        "meshes": 20,
+        "vertices": "63,204"
+      }
+    ],
+    "views": 3,
+    "errors": []
+  },
+  "renderMAE": 0.007901204427083334,
+  "renderSize": [
+    640,
+    960
+  ]
+}

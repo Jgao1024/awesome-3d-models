@@ -80,6 +80,44 @@
     }
   },
   {
+    "name": "非洲雄狮",
+    "slug": "african-lion-male",
+    "category": "动物 / 野生动物",
+    "tags": [
+      "动物生物",
+      "写实动物",
+      "动物",
+      "自然",
+      "原创建模",
+      "静态模型",
+      "非洲雄狮"
+    ],
+    "subtitle": "African Lion · Panthera leo",
+    "origin": "物种外观原创模型",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.55,
+      0.16
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/african-lion-male/src/model.js",
+    "glbUrl": "assets/african-lion-male/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/african-lion-male/preview.png",
+    "glbBytes": 2654404,
+    "stats": {
+      "triangles": 111091,
+      "meshes": 12,
+      "skins": 0
+    }
+  },
+  {
     "name": "琥珀小狐狸探索员",
     "slug": "amber-fox-explorer",
     "category": "玩具 / 原创手办",
@@ -113,6 +151,45 @@
     "stats": {
       "triangles": 75897,
       "meshes": 17,
+      "skins": 0
+    }
+  },
+  {
+    "name": "吴哥窟中央寺院",
+    "slug": "angkor-wat-central-temple",
+    "category": "建筑 / 世界历史建筑",
+    "tags": [
+      "建筑城市",
+      "吴哥窟",
+      "高棉",
+      "砂岩",
+      "遗产",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Angkor Wat · central five Khmer towers",
+    "origin": "柬埔寨 · 暹粒｜核心寺院外观近似",
+    "sourceUrl": "https://www.angkorenterprise.gov.kh/en/explore/685a10149b66c0d6db9be5d3",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.5,
+      0.32
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/angkor-wat-central-temple/src/model.js",
+    "glbUrl": "assets/angkor-wat-central-temple/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/angkor-wat-central-temple/preview.png",
+    "glbBytes": 1087616,
+    "stats": {
+      "triangles": 242980,
+      "meshes": 7,
       "skins": 0
     }
   },
@@ -294,6 +371,43 @@
     "stats": {
       "triangles": 19342,
       "meshes": 1,
+      "skins": 0
+    }
+  },
+  {
+    "name": "古典天球仪",
+    "slug": "antique-armillary-sphere-display",
+    "category": "器物 / 科学仪器",
+    "tags": [
+      "室内设计",
+      "器物",
+      "自然景观",
+      "原创建模",
+      "静态模型",
+      "古典天球仪"
+    ],
+    "subtitle": "Antique Armillary Sphere · Display object",
+    "origin": "原创设计",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.58,
+      0.24
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/antique-armillary-sphere-display/src/model.js",
+    "glbUrl": "assets/antique-armillary-sphere-display/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/antique-armillary-sphere-display/preview.png",
+    "glbBytes": 1197624,
+    "stats": {
+      "triangles": 53376,
+      "meshes": 7,
       "skins": 0
     }
   },
@@ -701,6 +815,41 @@
     }
   },
   {
+    "name": "波音747民用客机（外部）",
+    "slug": "boeing-747-airliner",
+    "category": "载具 / 民用交通",
+    "tags": [
+      "载具",
+      "民用交通",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Historic Boeing 747 Civil Exterior",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.52,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/boeing-747-airliner/src/model.js",
+    "glbUrl": "assets/boeing-747-airliner/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/boeing-747-airliner/preview.png",
+    "glbBytes": 207536,
+    "stats": {
+      "triangles": 53332,
+      "meshes": 18,
+      "skins": 0
+    }
+  },
+  {
     "name": "宽吻海豚",
     "slug": "bottlenose-dolphin",
     "category": "动物 / 海洋生物",
@@ -776,6 +925,42 @@
     "stats": {
       "triangles": 66122,
       "meshes": 1,
+      "skins": 0
+    }
+  },
+  {
+    "name": "黄铜喇叭留声机（无声音）",
+    "slug": "brass-horn-gramophone",
+    "category": "器物 / 生活设计",
+    "tags": [
+      "器物",
+      "生活设计",
+      "复古",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Original Antique Brass Horn Gramophone",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.52,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/brass-horn-gramophone/src/model.js",
+    "glbUrl": "assets/brass-horn-gramophone/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/brass-horn-gramophone/preview.png",
+    "glbBytes": 350872,
+    "stats": {
+      "triangles": 89682,
+      "meshes": 12,
       "skins": 0
     }
   },
@@ -988,6 +1173,123 @@
     }
   },
   {
+    "name": "重庆朝天门长江大桥",
+    "slug": "chaotianmen-yangtze-bridge",
+    "category": "建筑 / 桥梁",
+    "tags": [
+      "建筑城市",
+      "重庆",
+      "钢桁架",
+      "长江",
+      "桥梁",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Chaotianmen Yangtze Bridge · red steel arch",
+    "origin": "中国 · 重庆｜桥梁外观原创建模",
+    "sourceUrl": "https://english.cq.gov.cn/specials/explore/CapitalofBridges/202608/t20260812_15922756.html",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.22,
+      0.25
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/chaotianmen-yangtze-bridge/src/model.js",
+    "glbUrl": "assets/chaotianmen-yangtze-bridge/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/chaotianmen-yangtze-bridge/preview.png",
+    "glbBytes": 76392,
+    "stats": {
+      "triangles": 23248,
+      "meshes": 6,
+      "skins": 0
+    }
+  },
+  {
+    "name": "成都安顺廊桥",
+    "slug": "chengdu-anshun-covered-bridge",
+    "category": "建筑 / 中国古建",
+    "tags": [
+      "建筑城市",
+      "成都",
+      "锦江",
+      "廊桥",
+      "明清风格",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Anshun Covered Bridge · Jin River",
+    "origin": "中国 · 成都｜现代重建的明清风格廊桥外观",
+    "sourceUrl": "https://www.cdmedi.com/contents/36/471.html",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.24,
+      0.24
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/chengdu-anshun-covered-bridge/src/model.js",
+    "glbUrl": "assets/chengdu-anshun-covered-bridge/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/chengdu-anshun-covered-bridge/preview.png",
+    "glbBytes": 501108,
+    "stats": {
+      "triangles": 142560,
+      "meshes": 8,
+      "skins": 0
+    }
+  },
+  {
+    "name": "福建永定承启楼",
+    "slug": "chengqi-earth-building",
+    "category": "建筑 / 中国古建",
+    "tags": [
+      "建筑城市",
+      "福建",
+      "客家",
+      "土楼",
+      "传统民居",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Chengqi Lou, Fujian Tulou",
+    "origin": "中国 · 福建龙岩｜四圈客家土楼原创近似",
+    "sourceUrl": "https://whc.unesco.org/en/list/1113",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.58,
+      0.56
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/chengqi-earth-building/src/model.js",
+    "glbUrl": "assets/chengqi-earth-building/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/chengqi-earth-building/preview.png",
+    "glbBytes": 706268,
+    "stats": {
+      "triangles": 194178,
+      "meshes": 9,
+      "skins": 0
+    }
+  },
+  {
     "name": "Q版动漫少年手办",
     "slug": "chibi-anime-boy-figurine",
     "category": "二次元人物",
@@ -1126,6 +1428,45 @@
     }
   },
   {
+    "name": "江南中式园林微景观",
+    "slug": "chinese-garden-pond-diorama",
+    "category": "景观 / 微缩景观",
+    "tags": [
+      "自然景观",
+      "中国园林",
+      "月洞门",
+      "山石",
+      "荷花",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Original Jiangnan garden with pond and moon gate",
+    "origin": "原创园林｜非复刻现成庭院",
+    "sourceUrl": "https://www.metmuseum.org/ko/learn/educators/lesson-plans/the-chinese-garden-court",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.67,
+      0.55
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/chinese-garden-pond-diorama/src/model.js",
+    "glbUrl": "assets/chinese-garden-pond-diorama/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/chinese-garden-pond-diorama/preview.png",
+    "glbBytes": 428692,
+    "stats": {
+      "triangles": 50084,
+      "meshes": 9,
+      "skins": 0
+    }
+  },
+  {
     "name": "重庆洪崖洞（江岸吊脚楼群）",
     "slug": "chongqing-hongyadong",
     "category": "建筑 / 中国地标",
@@ -1163,6 +1504,191 @@
     "stats": {
       "triangles": 470073,
       "meshes": 85,
+      "skins": 0
+    }
+  },
+  {
+    "name": "经典大众甲壳虫（早期造型）",
+    "slug": "classic-beetle-car",
+    "category": "载具 / 汽车赛车",
+    "tags": [
+      "载具",
+      "汽车赛车",
+      "赛车",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Classic Beetle Type Automobile",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.52,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/classic-beetle-car/src/model.js",
+    "glbUrl": "assets/classic-beetle-car/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/classic-beetle-car/preview.png",
+    "glbBytes": 575688,
+    "stats": {
+      "triangles": 145392,
+      "meshes": 19,
+      "skins": 0
+    }
+  },
+  {
+    "name": "复古方形越野旅行车（原创）",
+    "slug": "classic-boxy-offroad-wagon",
+    "category": "载具 / 汽车赛车",
+    "tags": [
+      "载具",
+      "汽车赛车",
+      "赛车",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Original Classic Civil Overland Wagon",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.52,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/classic-boxy-offroad-wagon/src/model.js",
+    "glbUrl": "assets/classic-boxy-offroad-wagon/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/classic-boxy-offroad-wagon/preview.png",
+    "glbBytes": 583432,
+    "stats": {
+      "triangles": 147124,
+      "meshes": 20,
+      "skins": 0
+    }
+  },
+  {
+    "name": "云朵鲸鱼",
+    "slug": "cloud-whale-figurine",
+    "category": "玩具 / 原创手办",
+    "tags": [
+      "玩具风",
+      "角色",
+      "原创手办",
+      "原创建模",
+      "静态模型",
+      "云朵鲸鱼"
+    ],
+    "subtitle": "Cloud Whale · Original collectible",
+    "origin": "原创设计",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.45,
+      0.17
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/cloud-whale-figurine/src/model.js",
+    "glbUrl": "assets/cloud-whale-figurine/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/cloud-whale-figurine/preview.png",
+    "glbBytes": 2476964,
+    "stats": {
+      "triangles": 103430,
+      "meshes": 15,
+      "skins": 0
+    }
+  },
+  {
+    "name": "科隆大教堂",
+    "slug": "cologne-cathedral",
+    "category": "建筑 / 世界历史建筑",
+    "tags": [
+      "建筑城市",
+      "德国",
+      "哥特式",
+      "科隆",
+      "双塔",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Cologne Cathedral · Gothic twin spires",
+    "origin": "德国 · 科隆｜深色石材与双尖塔原创建模",
+    "sourceUrl": "https://www.koelner-dom.de/erleben/der-dom-in-zahlen",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.51,
+      0.2
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/cologne-cathedral/src/model.js",
+    "glbUrl": "assets/cologne-cathedral/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/cologne-cathedral/preview.png",
+    "glbBytes": 1773592,
+    "stats": {
+      "triangles": 347940,
+      "meshes": 5,
+      "skins": 0
+    }
+  },
+  {
+    "name": "农业联合收割机",
+    "slug": "combine-harvester",
+    "category": "机械 / 工程设备",
+    "tags": [
+      "载具",
+      "机械工程",
+      "工程设备",
+      "工业设计",
+      "静态模型",
+      "原创建模"
+    ],
+    "subtitle": "Civil combine harvester exterior",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.52,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/combine-harvester/src/model.js",
+    "glbUrl": "assets/combine-harvester/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/combine-harvester/preview.png",
+    "glbBytes": 546528,
+    "stats": {
+      "triangles": 141068,
+      "meshes": 25,
       "skins": 0
     }
   },
@@ -1284,6 +1810,115 @@
     }
   },
   {
+    "name": "大型民用集装箱船",
+    "slug": "container-cargo-ship",
+    "category": "载具 / 民用交通",
+    "tags": [
+      "载具",
+      "民用交通",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Original Ocean Container Cargo Ship",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.52,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/container-cargo-ship/src/model.js",
+    "glbUrl": "assets/container-cargo-ship/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/container-cargo-ship/preview.png",
+    "glbBytes": 316428,
+    "stats": {
+      "triangles": 78372,
+      "meshes": 25,
+      "skins": 0
+    }
+  },
+  {
+    "name": "柯基面包师",
+    "slug": "corgi-baker-figurine",
+    "category": "玩具 / 原创手办",
+    "tags": [
+      "玩具风",
+      "角色",
+      "原创手办",
+      "原创建模",
+      "静态模型",
+      "柯基面包师"
+    ],
+    "subtitle": "Corgi Baker · Original collectible",
+    "origin": "原创设计",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.29,
+      0.16
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/corgi-baker-figurine/src/model.js",
+    "glbUrl": "assets/corgi-baker-figurine/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/corgi-baker-figurine/preview.png",
+    "glbBytes": 1972472,
+    "stats": {
+      "triangles": 84078,
+      "meshes": 16,
+      "skins": 0
+    }
+  },
+  {
+    "name": "平衡重式叉车",
+    "slug": "counterbalance-forklift",
+    "category": "机械 / 工程设备",
+    "tags": [
+      "载具",
+      "机械工程",
+      "工程设备",
+      "工业设计",
+      "静态模型",
+      "原创建模"
+    ],
+    "subtitle": "Counterbalance forklift exterior",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.52,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/counterbalance-forklift/src/model.js",
+    "glbUrl": "assets/counterbalance-forklift/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/counterbalance-forklift/preview.png",
+    "glbBytes": 464300,
+    "stats": {
+      "triangles": 114640,
+      "meshes": 24,
+      "skins": 0
+    }
+  },
+  {
     "name": "复兴号CR400AF高铁车头",
     "slug": "cr400af-train-front",
     "category": "载具 / 民用交通",
@@ -1315,6 +1950,43 @@
     "stats": {
       "triangles": 40384,
       "meshes": 19,
+      "skins": 0
+    }
+  },
+  {
+    "name": "重型推土机",
+    "slug": "crawler-bulldozer",
+    "category": "机械 / 工程设备",
+    "tags": [
+      "载具",
+      "机械工程",
+      "工程设备",
+      "工业设计",
+      "静态模型",
+      "原创建模"
+    ],
+    "subtitle": "Civil crawler dozer",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.52,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/crawler-bulldozer/src/model.js",
+    "glbUrl": "assets/crawler-bulldozer/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/crawler-bulldozer/preview.png",
+    "glbBytes": 393584,
+    "stats": {
+      "triangles": 99688,
+      "meshes": 22,
       "skins": 0
     }
   },
@@ -1352,6 +2024,42 @@
     "stats": {
       "triangles": 103008,
       "meshes": 20,
+      "skins": 0
+    }
+  },
+  {
+    "name": "宽体漂移双门赛车（原创）",
+    "slug": "drift-widebody-coupe",
+    "category": "载具 / 汽车赛车",
+    "tags": [
+      "载具",
+      "汽车赛车",
+      "赛车",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Original Widebody Drift Coupe",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.52,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/drift-widebody-coupe/src/model.js",
+    "glbUrl": "assets/drift-widebody-coupe/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/drift-widebody-coupe/preview.png",
+    "glbBytes": 257044,
+    "stats": {
+      "triangles": 62220,
+      "meshes": 22,
       "skins": 0
     }
   },
@@ -1491,6 +2199,81 @@
     }
   },
   {
+    "name": "纽约帝国大厦",
+    "slug": "empire-state-building",
+    "category": "建筑 / 现代地标",
+    "tags": [
+      "建筑城市",
+      "纽约",
+      "装饰艺术",
+      "摩天楼",
+      "帝国大厦",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Empire State Building · Art Deco exterior",
+    "origin": "美国 · 纽约｜外观及冠部原创建模",
+    "sourceUrl": "https://www.esbnyc.com/visit/faq",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.57,
+      0.1
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/empire-state-building/src/model.js",
+    "glbUrl": "assets/empire-state-building/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/empire-state-building/preview.png",
+    "glbBytes": 539316,
+    "stats": {
+      "triangles": 226664,
+      "meshes": 8,
+      "skins": 0
+    }
+  },
+  {
+    "name": "耐力原型赛车（原创）",
+    "slug": "endurance-prototype-racer",
+    "category": "载具 / 汽车赛车",
+    "tags": [
+      "载具",
+      "汽车赛车",
+      "赛车",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Original Endurance Prototype Racer",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.52,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/endurance-prototype-racer/src/model.js",
+    "glbUrl": "assets/endurance-prototype-racer/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/endurance-prototype-racer/preview.png",
+    "glbBytes": 244608,
+    "stats": {
+      "triangles": 58312,
+      "meshes": 19,
+      "skins": 0
+    }
+  },
+  {
     "name": "女骑士",
     "slug": "female-knight-in-armor",
     "category": "角色人物",
@@ -1532,6 +2315,42 @@
     "stats": {
       "triangles": 19508,
       "meshes": 1,
+      "skins": 0
+    }
+  },
+  {
+    "name": "1950年代美式尾鳍轿车（原创）",
+    "slug": "fifties-tailfin-sedan",
+    "category": "载具 / 汽车赛车",
+    "tags": [
+      "载具",
+      "汽车赛车",
+      "赛车",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Original 1950s Tailfin Sedan",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.52,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/fifties-tailfin-sedan/src/model.js",
+    "glbUrl": "assets/fifties-tailfin-sedan/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/fifties-tailfin-sedan/preview.png",
+    "glbBytes": 559892,
+    "stats": {
+      "triangles": 144920,
+      "meshes": 20,
       "skins": 0
     }
   },
@@ -1694,6 +2513,83 @@
     }
   },
   {
+    "name": "吉萨狮身人面像",
+    "slug": "great-sphinx-of-giza",
+    "category": "建筑 / 世界历史建筑",
+    "tags": [
+      "建筑城市",
+      "古埃及",
+      "吉萨",
+      "石雕",
+      "遗址",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Great Sphinx of Giza · weathered exterior",
+    "origin": "埃及 · 吉萨｜石灰岩残存现貌原创近似",
+    "sourceUrl": "https://egymonuments.gov.eg/monuments/the-great-sphinx/",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.62,
+      0.24
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/great-sphinx-of-giza/src/model.js",
+    "glbUrl": "assets/great-sphinx-of-giza/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/great-sphinx-of-giza/preview.png",
+    "glbBytes": 466096,
+    "stats": {
+      "triangles": 116240,
+      "meshes": 3,
+      "skins": 0
+    }
+  },
+  {
+    "name": "大红鹳（火烈鸟）",
+    "slug": "greater-flamingo",
+    "category": "动物 / 鸟类",
+    "tags": [
+      "动物生物",
+      "写实动物",
+      "动物",
+      "自然",
+      "原创建模",
+      "静态模型",
+      "大红鹳（火烈鸟）"
+    ],
+    "subtitle": "Greater Flamingo · Phoenicopterus roseus",
+    "origin": "物种外观原创模型",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.15,
+      0.1
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/greater-flamingo/src/model.js",
+    "glbUrl": "assets/greater-flamingo/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/greater-flamingo/preview.png",
+    "glbBytes": 1622336,
+    "stats": {
+      "triangles": 70650,
+      "meshes": 13,
+      "skins": 0
+    }
+  },
+  {
     "name": "绿海龟",
     "slug": "green-sea-turtle",
     "category": "动物 / 海洋生物",
@@ -1728,6 +2624,42 @@
     "stats": {
       "triangles": 95476,
       "meshes": 16,
+      "skins": 0
+    }
+  },
+  {
+    "name": "复古B组风格拉力车（原创）",
+    "slug": "group-b-inspired-rally-car",
+    "category": "载具 / 汽车赛车",
+    "tags": [
+      "载具",
+      "汽车赛车",
+      "赛车",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Original 1980s Group B Inspired Rally Car",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.52,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/group-b-inspired-rally-car/src/model.js",
+    "glbUrl": "assets/group-b-inspired-rally-car/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/group-b-inspired-rally-car/preview.png",
+    "glbBytes": 522616,
+    "stats": {
+      "triangles": 132892,
+      "meshes": 23,
       "skins": 0
     }
   },
@@ -1819,6 +2751,80 @@
     }
   },
   {
+    "name": "恒山悬空寺",
+    "slug": "hanging-temple-hengshan",
+    "category": "建筑 / 中国古建",
+    "tags": [
+      "建筑城市",
+      "悬空寺",
+      "恒山",
+      "木构",
+      "山西",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Hanging Temple at Hengshan",
+    "origin": "中国 · 山西大同｜悬崖寺院外观原创",
+    "sourceUrl": "https://www.dt.gov.cn/english/placestovisit/202501/462779d3cdef476785e094810e2b8b54.shtml",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.35,
+      0.22
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/hanging-temple-hengshan/src/model.js",
+    "glbUrl": "assets/hanging-temple-hengshan/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/hanging-temple-hengshan/preview.png",
+    "glbBytes": 633996,
+    "stats": {
+      "triangles": 159860,
+      "meshes": 8,
+      "skins": 0
+    }
+  },
+  {
+    "name": "港口拖轮（民用）",
+    "slug": "harbour-tugboat",
+    "category": "载具 / 民用交通",
+    "tags": [
+      "载具",
+      "民用交通",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Original Civil Harbour Tugboat",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.52,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/harbour-tugboat/src/model.js",
+    "glbUrl": "assets/harbour-tugboat/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/harbour-tugboat/preview.png",
+    "glbBytes": 181048,
+    "stats": {
+      "triangles": 40152,
+      "meshes": 19,
+      "skins": 0
+    }
+  },
+  {
     "name": "榛果小熊 · 原创手办",
     "slug": "hazel-bear",
     "category": "角色 / 原创手办",
@@ -1860,6 +2866,80 @@
     }
   },
   {
+    "name": "上海老式有轨电车（历史外观）",
+    "slug": "historic-shanghai-tram",
+    "category": "载具 / 民用交通",
+    "tags": [
+      "载具",
+      "民用交通",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Historic Shanghai Street Tram Inspired 1920s",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.52,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/historic-shanghai-tram/src/model.js",
+    "glbUrl": "assets/historic-shanghai-tram/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/historic-shanghai-tram/preview.png",
+    "glbBytes": 214116,
+    "stats": {
+      "triangles": 56664,
+      "meshes": 24,
+      "skins": 0
+    }
+  },
+  {
+    "name": "布达佩斯匈牙利国会大厦",
+    "slug": "hungarian-parliament",
+    "category": "建筑 / 世界历史建筑",
+    "tags": [
+      "建筑城市",
+      "布达佩斯",
+      "国会",
+      "新哥特式",
+      "多瑙河",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Hungarian Parliament Building · Danube exterior",
+    "origin": "匈牙利 · 布达佩斯｜新哥特式历史建筑外观",
+    "sourceUrl": "https://whc.unesco.org/en/list/400",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.45,
+      0.2
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/hungarian-parliament/src/model.js",
+    "glbUrl": "assets/hungarian-parliament/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/hungarian-parliament/preview.png",
+    "glbBytes": 3401032,
+    "stats": {
+      "triangles": 671676,
+      "meshes": 8,
+      "skins": 0
+    }
+  },
+  {
     "name": "工厂六轴工业机械臂",
     "slug": "industrial-six-axis-arm",
     "category": "机械 / 工程设备",
@@ -1893,6 +2973,42 @@
     "stats": {
       "triangles": 22688,
       "meshes": 21,
+      "skins": 0
+    }
+  },
+  {
+    "name": "直列四缸发动机（展品外观半剖）",
+    "slug": "inline-four-engine-display",
+    "category": "机械 / 工程设备",
+    "tags": [
+      "机械工程",
+      "工程设备",
+      "工业设计",
+      "静态模型",
+      "原创建模"
+    ],
+    "subtitle": "Original Four Cylinder Engine Museum Exhibit",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.52,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/inline-four-engine-display/src/model.js",
+    "glbUrl": "assets/inline-four-engine-display/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/inline-four-engine-display/preview.png",
+    "glbBytes": 132376,
+    "stats": {
+      "triangles": 30844,
+      "meshes": 14,
       "skins": 0
     }
   },
@@ -1940,6 +3056,121 @@
     }
   },
   {
+    "name": "彩虹巨嘴鸟",
+    "slug": "keel-billed-toucan",
+    "category": "动物 / 鸟类",
+    "tags": [
+      "动物生物",
+      "写实动物",
+      "动物",
+      "自然",
+      "原创建模",
+      "静态模型",
+      "彩虹巨嘴鸟"
+    ],
+    "subtitle": "Keel-billed Toucan · Ramphastos sulfuratus",
+    "origin": "物种外观原创模型",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.31,
+      0.19
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/keel-billed-toucan/src/model.js",
+    "glbUrl": "assets/keel-billed-toucan/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/keel-billed-toucan/preview.png",
+    "glbBytes": 1520868,
+    "stats": {
+      "triangles": 65694,
+      "meshes": 12,
+      "skins": 0
+    }
+  },
+  {
+    "name": "京都清水寺本堂及清水舞台",
+    "slug": "kiyomizu-dera-main-hall",
+    "category": "建筑 / 世界历史建筑",
+    "tags": [
+      "建筑城市",
+      "京都",
+      "木构",
+      "清水寺",
+      "日本古建",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Kiyomizu-dera Main Hall and stage",
+    "origin": "日本 · 京都｜音羽山本堂外观原创近似",
+    "sourceUrl": "https://www.kiyomizudera.or.jp/en/learn/",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.65,
+      0.26
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/kiyomizu-dera-main-hall/src/model.js",
+    "glbUrl": "assets/kiyomizu-dera-main-hall/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/kiyomizu-dera-main-hall/preview.png",
+    "glbBytes": 843264,
+    "stats": {
+      "triangles": 132930,
+      "meshes": 7,
+      "skins": 0
+    }
+  },
+  {
+    "name": "树枝上的考拉",
+    "slug": "koala-on-branch",
+    "category": "动物 / 野生动物",
+    "tags": [
+      "动物生物",
+      "写实动物",
+      "动物",
+      "自然",
+      "原创建模",
+      "静态模型",
+      "树枝上的考拉"
+    ],
+    "subtitle": "Koala · Phascolarctos cinereus",
+    "origin": "物种外观原创模型",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.35,
+      0.16
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/koala-on-branch/src/model.js",
+    "glbUrl": "assets/koala-on-branch/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/koala-on-branch/preview.png",
+    "glbBytes": 1460576,
+    "stats": {
+      "triangles": 60928,
+      "meshes": 13,
+      "skins": 0
+    }
+  },
+  {
     "name": "提灯",
     "slug": "lantern",
     "category": "官方测试模型",
@@ -1982,6 +3213,44 @@
     "stats": {
       "triangles": 5394,
       "meshes": 3,
+      "skins": 0
+    }
+  },
+  {
+    "name": "叶海龙",
+    "slug": "leafy-seadragon",
+    "category": "动物 / 海洋生物",
+    "tags": [
+      "动物生物",
+      "写实动物",
+      "动物",
+      "自然",
+      "原创建模",
+      "静态模型",
+      "叶海龙"
+    ],
+    "subtitle": "Leafy Seadragon · Phycodurus eques",
+    "origin": "物种外观原创模型",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.25,
+      0.15
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/leafy-seadragon/src/model.js",
+    "glbUrl": "assets/leafy-seadragon/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/leafy-seadragon/preview.png",
+    "glbBytes": 1808212,
+    "stats": {
+      "triangles": 73252,
+      "meshes": 39,
       "skins": 0
     }
   },
@@ -2065,6 +3334,84 @@
     "stats": {
       "triangles": 84352,
       "meshes": 16,
+      "skins": 0
+    }
+  },
+  {
+    "name": "伦敦塔桥",
+    "slug": "london-tower-bridge",
+    "category": "建筑 / 桥梁",
+    "tags": [
+      "建筑城市",
+      "伦敦",
+      "哥特式",
+      "塔桥",
+      "桥梁",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Tower Bridge, London · closed exterior",
+    "origin": "英国 · 伦敦｜桥塔外观原创",
+    "sourceUrl": "https://www.towerbridge.org.uk/stories/what-type-of-bridge-is-tower-bridge",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.32,
+      0.25
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/london-tower-bridge/src/model.js",
+    "glbUrl": "assets/london-tower-bridge/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/london-tower-bridge/preview.png",
+    "glbBytes": 265180,
+    "stats": {
+      "triangles": 82852,
+      "meshes": 7,
+      "skins": 0
+    }
+  },
+  {
+    "name": "巴黎卢浮宫玻璃金字塔",
+    "slug": "louvre-glass-pyramid",
+    "category": "建筑 / 现代地标",
+    "tags": [
+      "建筑城市",
+      "巴黎",
+      "透明玻璃",
+      "博物馆",
+      "贝聿铭",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Louvre Pyramid · Cour Napoléon",
+    "origin": "法国 · 巴黎｜贝聿铭玻璃金字塔原创建模",
+    "sourceUrl": "https://musee.louvre.fr/en/explore/the-palace/a-pyramid-for-a-symbol",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.53,
+      0.29
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/louvre-glass-pyramid/src/model.js",
+    "glbUrl": "assets/louvre-glass-pyramid/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/louvre-glass-pyramid/preview.png",
+    "glbBytes": 53224,
+    "stats": {
+      "triangles": 17960,
+      "meshes": 4,
       "skins": 0
     }
   },
@@ -2219,6 +3566,45 @@
     }
   },
   {
+    "name": "新加坡滨海湾金沙",
+    "slug": "marina-bay-sands",
+    "category": "建筑 / 现代地标",
+    "tags": [
+      "建筑城市",
+      "新加坡",
+      "天际线",
+      "酒店",
+      "现代建筑",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Marina Bay Sands · hotel towers and SkyPark",
+    "origin": "新加坡｜天际游船式平台与三塔原创近似",
+    "sourceUrl": "https://www.marinabaysands.com/guides/exceptional-experiences/marina-bay-sands-architecture.html",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.41,
+      0.24
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/marina-bay-sands/src/model.js",
+    "glbUrl": "assets/marina-bay-sands/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/marina-bay-sands/preview.png",
+    "glbBytes": 561904,
+    "stats": {
+      "triangles": 125380,
+      "meshes": 7,
+      "skins": 0
+    }
+  },
+  {
     "name": "Michelle",
     "slug": "michelle",
     "category": "角色人物",
@@ -2267,6 +3653,43 @@
       "triangles": 28106,
       "meshes": 1,
       "skins": 1
+    }
+  },
+  {
+    "name": "薄荷蜗牛邮差",
+    "slug": "mint-snail-postman",
+    "category": "玩具 / 原创手办",
+    "tags": [
+      "玩具风",
+      "角色",
+      "原创手办",
+      "原创建模",
+      "静态模型",
+      "薄荷蜗牛邮差"
+    ],
+    "subtitle": "Mint Snail Postman · Original collectible",
+    "origin": "原创设计",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.55,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/mint-snail-postman/src/model.js",
+    "glbUrl": "assets/mint-snail-postman/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/mint-snail-postman/preview.png",
+    "glbBytes": 1259624,
+    "stats": {
+      "triangles": 53845,
+      "meshes": 15,
+      "skins": 0
     }
   },
   {
@@ -2344,6 +3767,120 @@
     "stats": {
       "triangles": 89232,
       "meshes": 20,
+      "skins": 0
+    }
+  },
+  {
+    "name": "海月水母",
+    "slug": "moon-jellyfish",
+    "category": "动物 / 海洋生物",
+    "tags": [
+      "动物生物",
+      "写实动物",
+      "动物",
+      "自然",
+      "原创建模",
+      "静态模型",
+      "海月水母"
+    ],
+    "subtitle": "Moon Jelly · Aurelia aurita",
+    "origin": "物种外观原创模型",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.4,
+      0.35
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/moon-jellyfish/src/model.js",
+    "glbUrl": "assets/moon-jellyfish/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/moon-jellyfish/preview.png",
+    "glbBytes": 1087096,
+    "stats": {
+      "triangles": 47352,
+      "meshes": 11,
+      "skins": 0
+    }
+  },
+  {
+    "name": "月光猫头鹰图书员",
+    "slug": "moon-owl-librarian",
+    "category": "玩具 / 原创手办",
+    "tags": [
+      "玩具风",
+      "角色",
+      "原创手办",
+      "原创建模",
+      "静态模型",
+      "月光猫头鹰图书员"
+    ],
+    "subtitle": "Moon Owl Librarian · Original collectible",
+    "origin": "原创设计",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.34,
+      0.15
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/moon-owl-librarian/src/model.js",
+    "glbUrl": "assets/moon-owl-librarian/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/moon-owl-librarian/preview.png",
+    "glbBytes": 1617928,
+    "stats": {
+      "triangles": 68105,
+      "meshes": 12,
+      "skins": 0
+    }
+  },
+  {
+    "name": "苔藓玻璃生态瓶",
+    "slug": "moss-terrarium",
+    "category": "景观 / 微缩景观",
+    "tags": [
+      "自然景观",
+      "苔藓",
+      "蕨类",
+      "玻璃",
+      "生态瓶",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Original moss and fern terrarium",
+    "origin": "原创微景观｜非某特定现成设计",
+    "sourceUrl": "https://www.rhs.org.uk/plants/types/houseplants/bottle-gardens-and-terrariums",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.49,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/moss-terrarium/src/model.js",
+    "glbUrl": "assets/moss-terrarium/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/moss-terrarium/preview.png",
+    "glbBytes": 485676,
+    "stats": {
+      "triangles": 51628,
+      "meshes": 8,
       "skins": 0
     }
   },
@@ -2485,6 +4022,45 @@
     }
   },
   {
+    "name": "南京中华门 · 明代城砖瓮城",
+    "slug": "nanjing-zhonghua-gate",
+    "category": "建筑 / 中国古建",
+    "tags": [
+      "建筑城市",
+      "南京",
+      "明城墙",
+      "历史建筑",
+      "瓮城",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Zhonghua Gate, Nanjing",
+    "origin": "中国 · 南京｜现有城门外观与庭院原创近似",
+    "sourceUrl": "https://dfz.nanjing.gov.cn/gzdt/202404/t20240416_4209910.html",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.59,
+      0.49
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/nanjing-zhonghua-gate/src/model.js",
+    "glbUrl": "assets/nanjing-zhonghua-gate/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/nanjing-zhonghua-gate/preview.png",
+    "glbBytes": 532220,
+    "stats": {
+      "triangles": 172552,
+      "meshes": 6,
+      "skins": 0
+    }
+  },
+  {
     "name": "巴黎圣母院",
     "slug": "notre-dame-de-paris",
     "category": "建筑 / 欧洲地标",
@@ -2528,6 +4104,44 @@
     }
   },
   {
+    "name": "眼斑双锯鱼（小丑鱼）",
+    "slug": "ocellaris-clownfish-realistic",
+    "category": "动物 / 海洋生物",
+    "tags": [
+      "动物生物",
+      "写实动物",
+      "动物",
+      "自然",
+      "原创建模",
+      "静态模型",
+      "眼斑双锯鱼（小丑鱼）"
+    ],
+    "subtitle": "Ocellaris Clownfish · Amphiprion ocellaris",
+    "origin": "物种外观原创模型",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.22,
+      0.15
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/ocellaris-clownfish-realistic/src/model.js",
+    "glbUrl": "assets/ocellaris-clownfish-realistic/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/ocellaris-clownfish-realistic/preview.png",
+    "glbBytes": 1134664,
+    "stats": {
+      "triangles": 46960,
+      "meshes": 14,
+      "skins": 0
+    }
+  },
+  {
     "name": "上海东方明珠广播电视塔",
     "slug": "oriental-pearl-tower",
     "category": "建筑 / 中国地标",
@@ -2565,6 +4179,42 @@
     "stats": {
       "triangles": 147328,
       "meshes": 44,
+      "skins": 0
+    }
+  },
+  {
+    "name": "椭圆赛道库存赛车（原创）",
+    "slug": "oval-stock-race-car",
+    "category": "载具 / 汽车赛车",
+    "tags": [
+      "载具",
+      "汽车赛车",
+      "赛车",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Original Oval Track Stock Race Car",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.52,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/oval-stock-race-car/src/model.js",
+    "glbUrl": "assets/oval-stock-race-car/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/oval-stock-race-car/preview.png",
+    "glbBytes": 244312,
+    "stats": {
+      "triangles": 58840,
+      "meshes": 19,
       "skins": 0
     }
   },
@@ -2642,6 +4292,45 @@
     "stats": {
       "triangles": 77620,
       "meshes": 13,
+      "skins": 0
+    }
+  },
+  {
+    "name": "吉隆坡石油双塔",
+    "slug": "petronas-twin-towers",
+    "category": "建筑 / 现代地标",
+    "tags": [
+      "建筑城市",
+      "吉隆坡",
+      "双塔",
+      "钢玻幕墙",
+      "高楼",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "PETRONAS Twin Towers",
+    "origin": "马来西亚 · 吉隆坡｜双塔及天桥原创建模",
+    "sourceUrl": "https://www.petronastwintowers.com.my/the-towers/design-structure/",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.4,
+      0.14
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/petronas-twin-towers/src/model.js",
+    "glbUrl": "assets/petronas-twin-towers/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/petronas-twin-towers/preview.png",
+    "glbBytes": 412488,
+    "stats": {
+      "triangles": 127968,
+      "meshes": 6,
       "skins": 0
     }
   },
@@ -2729,6 +4418,44 @@
     }
   },
   {
+    "name": "平原斑马",
+    "slug": "plains-zebra",
+    "category": "动物 / 野生动物",
+    "tags": [
+      "动物生物",
+      "写实动物",
+      "动物",
+      "自然",
+      "原创建模",
+      "静态模型",
+      "平原斑马"
+    ],
+    "subtitle": "Plains Zebra · Equus quagga",
+    "origin": "物种外观原创模型",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.5,
+      0.15
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/plains-zebra/src/model.js",
+    "glbUrl": "assets/plains-zebra/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/plains-zebra/preview.png",
+    "glbBytes": 2129240,
+    "stats": {
+      "triangles": 89608,
+      "meshes": 15,
+      "skins": 0
+    }
+  },
+  {
     "name": "拉萨布达拉宫",
     "slug": "potala-palace",
     "category": "建筑 / 中国古建",
@@ -2768,6 +4495,82 @@
     "stats": {
       "triangles": 322996,
       "meshes": 26,
+      "skins": 0
+    }
+  },
+  {
+    "name": "手冲咖啡套装",
+    "slug": "pour-over-coffee-still-life",
+    "category": "器物 / 生活器具",
+    "tags": [
+      "室内设计",
+      "器物",
+      "自然景观",
+      "原创建模",
+      "静态模型",
+      "手冲咖啡套装"
+    ],
+    "subtitle": "Pour-over Coffee Still Life",
+    "origin": "原创设计",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.45,
+      0.34
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/pour-over-coffee-still-life/src/model.js",
+    "glbUrl": "assets/pour-over-coffee-still-life/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/pour-over-coffee-still-life/preview.png",
+    "glbBytes": 642368,
+    "stats": {
+      "triangles": 28084,
+      "meshes": 14,
+      "skins": 0
+    }
+  },
+  {
+    "name": "泉州开元寺东西双塔",
+    "slug": "quanzhou-kaiyuan-twin-pagodas",
+    "category": "建筑 / 中国古建",
+    "tags": [
+      "建筑城市",
+      "泉州",
+      "宋代",
+      "石塔",
+      "双塔",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Kaiyuan Temple Twin Pagodas",
+    "origin": "中国 · 福建泉州｜双石塔与寺院外观原创近似",
+    "sourceUrl": "https://www.quanzhou.gov.cn/lyb/lytj/rmjdtj/202202/t20220224_2699974.htm",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.34,
+      0.24
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/quanzhou-kaiyuan-twin-pagodas/src/model.js",
+    "glbUrl": "assets/quanzhou-kaiyuan-twin-pagodas/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/quanzhou-kaiyuan-twin-pagodas/preview.png",
+    "glbBytes": 936916,
+    "stats": {
+      "triangles": 219024,
+      "meshes": 7,
       "skins": 0
     }
   },
@@ -2854,6 +4657,44 @@
     }
   },
   {
+    "name": "丹顶鹤",
+    "slug": "red-crowned-crane",
+    "category": "动物 / 鸟类",
+    "tags": [
+      "动物生物",
+      "写实动物",
+      "动物",
+      "自然",
+      "原创建模",
+      "静态模型",
+      "丹顶鹤"
+    ],
+    "subtitle": "Red-crowned Crane · Grus japonensis",
+    "origin": "物种外观原创模型",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.56,
+      0.13
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/red-crowned-crane/src/model.js",
+    "glbUrl": "assets/red-crowned-crane/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/red-crowned-crane/preview.png",
+    "glbBytes": 1317792,
+    "stats": {
+      "triangles": 56919,
+      "meshes": 12,
+      "skins": 0
+    }
+  },
+  {
     "name": "赤狐",
     "slug": "red-fox-realistic",
     "category": "动物 / 野生动物",
@@ -2887,6 +4728,44 @@
     "glbBytes": 1857360,
     "stats": {
       "triangles": 76467,
+      "meshes": 13,
+      "skins": 0
+    }
+  },
+  {
+    "name": "红袋鼠",
+    "slug": "red-kangaroo",
+    "category": "动物 / 野生动物",
+    "tags": [
+      "动物生物",
+      "写实动物",
+      "动物",
+      "自然",
+      "原创建模",
+      "静态模型",
+      "红袋鼠"
+    ],
+    "subtitle": "Red Kangaroo · Osphranter rufus",
+    "origin": "物种外观原创模型",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.55,
+      0.15
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/red-kangaroo/src/model.js",
+    "glbUrl": "assets/red-kangaroo/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/red-kangaroo/preview.png",
+    "glbBytes": 1873440,
+    "stats": {
+      "triangles": 79086,
       "meshes": 13,
       "skins": 0
     }
@@ -3017,6 +4896,160 @@
     }
   },
   {
+    "name": "罗马万神殿",
+    "slug": "rome-pantheon",
+    "category": "建筑 / 世界历史建筑",
+    "tags": [
+      "建筑城市",
+      "罗马",
+      "古罗马",
+      "穹顶",
+      "神庙",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Pantheon of Rome · portico and dome",
+    "origin": "意大利 · 罗马｜现存建筑外部近似",
+    "sourceUrl": "https://direzionemuseiroma.cultura.gov.it/en/pantheon/",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.55,
+      0.29
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/rome-pantheon/src/model.js",
+    "glbUrl": "assets/rome-pantheon/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/rome-pantheon/preview.png",
+    "glbBytes": 310404,
+    "stats": {
+      "triangles": 75466,
+      "meshes": 6,
+      "skins": 0
+    }
+  },
+  {
+    "name": "莫斯科圣瓦西里主教座堂",
+    "slug": "saint-basils-cathedral",
+    "category": "建筑 / 世界历史建筑",
+    "tags": [
+      "建筑城市",
+      "莫斯科",
+      "洋葱顶",
+      "红场",
+      "教堂",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Saint Basil's Cathedral · multi-coloured cupolas",
+    "origin": "俄罗斯 · 莫斯科｜多彩塔群原创近似",
+    "sourceUrl": "https://en.shm.ru/museum/hvb/",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.65,
+      0.24
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/saint-basils-cathedral/src/model.js",
+    "glbUrl": "assets/saint-basils-cathedral/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/saint-basils-cathedral/preview.png",
+    "glbBytes": 579064,
+    "stats": {
+      "triangles": 138188,
+      "meshes": 7,
+      "skins": 0
+    }
+  },
+  {
+    "name": "砂岩峡谷与河流微景观",
+    "slug": "sandstone-canyon-diorama",
+    "category": "景观 / 微缩景观",
+    "tags": [
+      "自然景观",
+      "峡谷",
+      "砂岩",
+      "地质",
+      "自然景观",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Original layered sandstone canyon terrain",
+    "origin": "原创峡谷｜非某实际峡谷地形测绘",
+    "sourceUrl": "https://www.nps.gov/grca/learn/nature/geologicformations.htm",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.58,
+      0.45
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/sandstone-canyon-diorama/src/model.js",
+    "glbUrl": "assets/sandstone-canyon-diorama/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/sandstone-canyon-diorama/preview.png",
+    "glbBytes": 540272,
+    "stats": {
+      "triangles": 71874,
+      "meshes": 5,
+      "skins": 0
+    }
+  },
+  {
+    "name": "海盐水獭旅行者",
+    "slug": "sea-salt-otter-traveler",
+    "category": "玩具 / 原创手办",
+    "tags": [
+      "玩具风",
+      "角色",
+      "原创手办",
+      "原创建模",
+      "静态模型",
+      "海盐水獭旅行者"
+    ],
+    "subtitle": "Sea Salt Otter Traveler · Original collectible",
+    "origin": "原创设计",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.32,
+      0.15
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/sea-salt-otter-traveler/src/model.js",
+    "glbUrl": "assets/sea-salt-otter-traveler/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/sea-salt-otter-traveler/preview.png",
+    "glbBytes": 1720728,
+    "stats": {
+      "triangles": 72610,
+      "meshes": 15,
+      "skins": 0
+    }
+  },
+  {
     "name": "半写实动漫少女",
     "slug": "semi-realistic-anime-girl",
     "category": "二次元人物",
@@ -3139,6 +5172,45 @@
     "stats": {
       "triangles": 317442,
       "meshes": 232,
+      "skins": 0
+    }
+  },
+  {
+    "name": "上海南浦大桥 · 螺旋引桥",
+    "slug": "shanghai-nanpu-bridge",
+    "category": "建筑 / 桥梁",
+    "tags": [
+      "建筑城市",
+      "上海",
+      "斜拉桥",
+      "黄浦江",
+      "螺旋引桥",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Nanpu Bridge · cable-stayed span and spiral approach",
+    "origin": "中国 · 上海｜代表性外观近似",
+    "sourceUrl": "https://www.guinnessworldrecords.com/world-records/113253-largest-spiral-access-to-a-bridge",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.62,
+      0.46
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/shanghai-nanpu-bridge/src/model.js",
+    "glbUrl": "assets/shanghai-nanpu-bridge/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/shanghai-nanpu-bridge/preview.png",
+    "glbBytes": 85104,
+    "stats": {
+      "triangles": 19800,
+      "meshes": 6,
       "skins": 0
     }
   },
@@ -3316,6 +5388,45 @@
     }
   },
   {
+    "name": "沈阳故宫大政殿及十王亭",
+    "slug": "shenyang-dazheng-hall",
+    "category": "建筑 / 中国古建",
+    "tags": [
+      "建筑城市",
+      "沈阳故宫",
+      "八角重檐",
+      "清代",
+      "十王亭",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Dazheng Hall and Ten Pavilions, Mukden Palace",
+    "origin": "中国 · 辽宁沈阳｜清初宫殿外观原创近似",
+    "sourceUrl": "https://whly.ln.gov.cn/whly/wlzt/lnww/sjwhycd/BF3E60DFFEB54EEA9B2EAA13B7AB2A6E/",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.45,
+      0.35
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/shenyang-dazheng-hall/src/model.js",
+    "glbUrl": "assets/shenyang-dazheng-hall/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/shenyang-dazheng-hall/preview.png",
+    "glbBytes": 537724,
+    "stats": {
+      "triangles": 139280,
+      "meshes": 8,
+      "skins": 0
+    }
+  },
+  {
     "name": "㵘㵘 · 泗泾第三小学",
     "slug": "sijing-manman",
     "category": "角色人物",
@@ -3354,6 +5465,117 @@
     "stats": {
       "triangles": 343196,
       "meshes": 17,
+      "skins": 0
+    }
+  },
+  {
+    "name": "梅花鹿",
+    "slug": "sika-deer",
+    "category": "动物 / 野生动物",
+    "tags": [
+      "动物生物",
+      "写实动物",
+      "动物",
+      "自然",
+      "原创建模",
+      "静态模型",
+      "梅花鹿"
+    ],
+    "subtitle": "Sika Deer · Cervus nippon",
+    "origin": "物种外观原创模型",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.48,
+      0.19
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/sika-deer/src/model.js",
+    "glbUrl": "assets/sika-deer/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/sika-deer/preview.png",
+    "glbBytes": 2095028,
+    "stats": {
+      "triangles": 88118,
+      "meshes": 21,
+      "skins": 0
+    }
+  },
+  {
+    "name": "1960年代美式Fastback肌肉车（原创）",
+    "slug": "sixties-fastback-muscle-car",
+    "category": "载具 / 汽车赛车",
+    "tags": [
+      "载具",
+      "汽车赛车",
+      "赛车",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Original 1960s Fastback Muscle Car",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.52,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/sixties-fastback-muscle-car/src/model.js",
+    "glbUrl": "assets/sixties-fastback-muscle-car/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/sixties-fastback-muscle-car/preview.png",
+    "glbBytes": 513260,
+    "stats": {
+      "triangles": 131876,
+      "meshes": 19,
+      "skins": 0
+    }
+  },
+  {
+    "name": "慢慢树懒园丁",
+    "slug": "sloth-gardener-figurine",
+    "category": "玩具 / 原创手办",
+    "tags": [
+      "玩具风",
+      "角色",
+      "原创手办",
+      "原创建模",
+      "静态模型",
+      "慢慢树懒园丁"
+    ],
+    "subtitle": "Sloth Gardener · Original collectible",
+    "origin": "原创设计",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.31,
+      0.18
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/sloth-gardener-figurine/src/model.js",
+    "glbUrl": "assets/sloth-gardener-figurine/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/sloth-gardener-figurine/preview.png",
+    "glbBytes": 1795624,
+    "stats": {
+      "triangles": 75665,
+      "meshes": 14,
       "skins": 0
     }
   },
@@ -3419,6 +5641,153 @@
     }
   },
   {
+    "name": "复古单缸固定式蒸汽机",
+    "slug": "stationary-steam-engine",
+    "category": "机械 / 工程设备",
+    "tags": [
+      "机械工程",
+      "工程设备",
+      "工业设计",
+      "静态模型",
+      "原创建模"
+    ],
+    "subtitle": "Original Museum Stationary Steam Engine",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.52,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/stationary-steam-engine/src/model.js",
+    "glbUrl": "assets/stationary-steam-engine/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/stationary-steam-engine/preview.png",
+    "glbBytes": 81544,
+    "stats": {
+      "triangles": 15732,
+      "meshes": 16,
+      "skins": 0
+    }
+  },
+  {
+    "name": "纽约自由女神像",
+    "slug": "statue-of-liberty",
+    "category": "建筑 / 世界历史建筑",
+    "tags": [
+      "建筑城市",
+      "纽约",
+      "铜像",
+      "雕塑",
+      "自由女神",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Statue of Liberty · copper figure and pedestal",
+    "origin": "美国 · 纽约｜1886年公共领域雕塑原创外观近似",
+    "sourceUrl": "https://home.nps.gov/stli/learn/statue-of-liberty-facts.htm",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.42,
+      0.16
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/statue-of-liberty/src/model.js",
+    "glbUrl": "assets/statue-of-liberty/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/statue-of-liberty/preview.png",
+    "glbBytes": 257344,
+    "stats": {
+      "triangles": 76160,
+      "meshes": 6,
+      "skins": 0
+    }
+  },
+  {
+    "name": "民用蒸汽机车与煤水车",
+    "slug": "steam-locomotive-tender",
+    "category": "载具 / 民用交通",
+    "tags": [
+      "载具",
+      "民用交通",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Historic Green Steam Locomotive and Tender",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.52,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/steam-locomotive-tender/src/model.js",
+    "glbUrl": "assets/steam-locomotive-tender/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/steam-locomotive-tender/preview.png",
+    "glbBytes": 438696,
+    "stats": {
+      "triangles": 121328,
+      "meshes": 20,
+      "skins": 0
+    }
+  },
+  {
+    "name": "草莓兔子糕点师",
+    "slug": "strawberry-rabbit-pastry-chef",
+    "category": "玩具 / 原创手办",
+    "tags": [
+      "玩具风",
+      "角色",
+      "原创手办",
+      "原创建模",
+      "静态模型",
+      "草莓兔子糕点师"
+    ],
+    "subtitle": "Strawberry Rabbit Pastry Chef · Original collectible",
+    "origin": "原创设计",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.26,
+      0.15
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/strawberry-rabbit-pastry-chef/src/model.js",
+    "glbUrl": "assets/strawberry-rabbit-pastry-chef/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/strawberry-rabbit-pastry-chef/preview.png",
+    "glbBytes": 2125288,
+    "stats": {
+      "triangles": 90312,
+      "meshes": 18,
+      "skins": 0
+    }
+  },
+  {
     "name": "颐和园佛香阁",
     "slug": "summer-palace-tower-of-buddhist-incense",
     "category": "建筑 / 中国古建",
@@ -3454,6 +5823,45 @@
     "stats": {
       "triangles": 120996,
       "meshes": 9,
+      "skins": 0
+    }
+  },
+  {
+    "name": "悉尼海港大桥",
+    "slug": "sydney-harbour-bridge",
+    "category": "建筑 / 桥梁",
+    "tags": [
+      "建筑城市",
+      "悉尼",
+      "海港",
+      "拱桥",
+      "钢构",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Sydney Harbour Bridge · steel arch",
+    "origin": "澳大利亚 · 悉尼｜钢拱和花岗岩塔柱外观",
+    "sourceUrl": "https://www.transport.nsw.gov.au/",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.22,
+      0.22
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/sydney-harbour-bridge/src/model.js",
+    "glbUrl": "assets/sydney-harbour-bridge/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/sydney-harbour-bridge/preview.png",
+    "glbBytes": 65084,
+    "stats": {
+      "triangles": 17800,
+      "meshes": 6,
       "skins": 0
     }
   },
@@ -3657,6 +6065,41 @@
     }
   },
   {
+    "name": "经典三桅商用帆船（不武装）",
+    "slug": "three-mast-merchant-sailing-ship",
+    "category": "载具 / 民用交通",
+    "tags": [
+      "载具",
+      "民用交通",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Original Unarmed Three Mast Merchant Clipper",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.52,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/three-mast-merchant-sailing-ship/src/model.js",
+    "glbUrl": "assets/three-mast-merchant-sailing-ship/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/three-mast-merchant-sailing-ship/preview.png",
+    "glbBytes": 350604,
+    "stats": {
+      "triangles": 82504,
+      "meshes": 16,
+      "skins": 0
+    }
+  },
+  {
     "name": "北京天安门城楼",
     "slug": "tiananmen",
     "category": "建筑 / 中国古建",
@@ -3695,6 +6138,188 @@
     "stats": {
       "triangles": 170801,
       "meshes": 14,
+      "skins": 0
+    }
+  },
+  {
+    "name": "苏州虎丘塔 · 云岩寺塔",
+    "slug": "tiger-hill-pagoda",
+    "category": "建筑 / 中国古建",
+    "tags": [
+      "建筑城市",
+      "苏州",
+      "古塔",
+      "斜塔",
+      "北宋",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Yunyan Temple Pagoda on Tiger Hill",
+    "origin": "中国 · 苏州｜砖塔现存外观原创近似",
+    "sourceUrl": "https://english.suzhou.gov.cn/szsenglish/szgt/201611/5e2a12729cfe4151ad21506c251487ee.shtml",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.53,
+      0.18
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/tiger-hill-pagoda/src/model.js",
+    "glbUrl": "assets/tiger-hill-pagoda/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/tiger-hill-pagoda/preview.png",
+    "glbBytes": 328100,
+    "stats": {
+      "triangles": 67192,
+      "meshes": 5,
+      "skins": 0
+    }
+  },
+  {
+    "name": "小恐龙古生物研究员",
+    "slug": "tiny-dino-paleontologist",
+    "category": "玩具 / 原创手办",
+    "tags": [
+      "玩具风",
+      "角色",
+      "原创手办",
+      "原创建模",
+      "静态模型",
+      "小恐龙古生物研究员"
+    ],
+    "subtitle": "Tiny Dino Paleontologist · Original collectible",
+    "origin": "原创设计",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.31,
+      0.18
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/tiny-dino-paleontologist/src/model.js",
+    "glbUrl": "assets/tiny-dino-paleontologist/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/tiny-dino-paleontologist/preview.png",
+    "glbBytes": 1763496,
+    "stats": {
+      "triangles": 73675,
+      "meshes": 15,
+      "skins": 0
+    }
+  },
+  {
+    "name": "建筑塔式起重机",
+    "slug": "tower-crane",
+    "category": "机械 / 工程设备",
+    "tags": [
+      "机械工程",
+      "工程设备",
+      "工业设计",
+      "静态模型",
+      "原创建模"
+    ],
+    "subtitle": "Civil top-slewing tower crane",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.52,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/tower-crane/src/model.js",
+    "glbUrl": "assets/tower-crane/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/tower-crane/preview.png",
+    "glbBytes": 89680,
+    "stats": {
+      "triangles": 18796,
+      "meshes": 17,
+      "skins": 0
+    }
+  },
+  {
+    "name": "威尼斯贡多拉",
+    "slug": "venetian-gondola",
+    "category": "载具 / 民用交通",
+    "tags": [
+      "载具",
+      "民用交通",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Original Venetian Gondola",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.52,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/venetian-gondola/src/model.js",
+    "glbUrl": "assets/venetian-gondola/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/venetian-gondola/preview.png",
+    "glbBytes": 89020,
+    "stats": {
+      "triangles": 20384,
+      "meshes": 9,
+      "skins": 0
+    }
+  },
+  {
+    "name": "复古双层城市巴士（原创）",
+    "slug": "vintage-double-decker-bus",
+    "category": "载具 / 民用交通",
+    "tags": [
+      "载具",
+      "民用交通",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Original Vintage Double Decker City Bus",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.52,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/vintage-double-decker-bus/src/model.js",
+    "glbUrl": "assets/vintage-double-decker-bus/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/vintage-double-decker-bus/preview.png",
+    "glbBytes": 559172,
+    "stats": {
+      "triangles": 149040,
+      "meshes": 28,
       "skins": 0
     }
   },
@@ -3780,6 +6405,42 @@
     }
   },
   {
+    "name": "机械打字机",
+    "slug": "vintage-mechanical-typewriter",
+    "category": "器物 / 生活设计",
+    "tags": [
+      "器物",
+      "生活设计",
+      "复古",
+      "原创建模",
+      "静态模型"
+    ],
+    "subtitle": "Original Vintage Mechanical Typewriter",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.52,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/vintage-mechanical-typewriter/src/model.js",
+    "glbUrl": "assets/vintage-mechanical-typewriter/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/vintage-mechanical-typewriter/preview.png",
+    "glbBytes": 117800,
+    "stats": {
+      "triangles": 26004,
+      "meshes": 14,
+      "skins": 0
+    }
+  },
+  {
     "name": "胡桃木阁楼藏书室",
     "slug": "walnut-loft-library",
     "category": "室内设计 / 书房",
@@ -3860,6 +6521,118 @@
     "stats": {
       "triangles": 4510,
       "meshes": 1,
+      "skins": 0
+    }
+  },
+  {
+    "name": "轮式装载机",
+    "slug": "wheel-loader",
+    "category": "机械 / 工程设备",
+    "tags": [
+      "载具",
+      "机械工程",
+      "工程设备",
+      "工业设计",
+      "静态模型",
+      "原创建模"
+    ],
+    "subtitle": "Civil wheel loader",
+    "origin": "原创设计 · 公开实物外观参考",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.52,
+      0.21
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/wheel-loader/src/model.js",
+    "glbUrl": "assets/wheel-loader/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/wheel-loader/preview.png",
+    "glbBytes": 553280,
+    "stats": {
+      "triangles": 139552,
+      "meshes": 27,
+      "skins": 0
+    }
+  },
+  {
+    "name": "白犀牛",
+    "slug": "white-rhinoceros",
+    "category": "动物 / 野生动物",
+    "tags": [
+      "动物生物",
+      "写实动物",
+      "动物",
+      "自然",
+      "原创建模",
+      "静态模型",
+      "白犀牛"
+    ],
+    "subtitle": "White Rhinoceros · Ceratotherium simum",
+    "origin": "物种外观原创模型",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.46,
+      0.19
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/white-rhinoceros/src/model.js",
+    "glbUrl": "assets/white-rhinoceros/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/white-rhinoceros/preview.png",
+    "glbBytes": 2944264,
+    "stats": {
+      "triangles": 124537,
+      "meshes": 15,
+      "skins": 0
+    }
+  },
+  {
+    "name": "雪夜木屋微缩景观",
+    "slug": "winter-cabin-diorama",
+    "category": "建筑 / 微缩景观",
+    "tags": [
+      "室内设计",
+      "器物",
+      "自然景观",
+      "原创建模",
+      "静态模型",
+      "雪夜木屋微缩景观"
+    ],
+    "subtitle": "Winter Cabin · Original diorama",
+    "origin": "原创设计",
+    "threeVersionLocked": "0.186.1",
+    "sourceEntry": "src/model.js",
+    "motionsFile": "",
+    "glbFile": "model.glb",
+    "factory": "createModel",
+    "defaultAction": "",
+    "animations": [],
+    "camera": [
+      0.56,
+      0.34
+    ],
+    "actionViews": {},
+    "srcUrl": "assets/winter-cabin-diorama/src/model.js",
+    "glbUrl": "assets/winter-cabin-diorama/model.glb",
+    "motionsUrl": null,
+    "previewUrl": "assets/winter-cabin-diorama/preview.png",
+    "glbBytes": 1038932,
+    "stats": {
+      "triangles": 26004,
+      "meshes": 14,
       "skins": 0
     }
   },
